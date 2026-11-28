@@ -1,28 +1,28 @@
 {
- "generado": "2026-11-28T09:24:22+00:00",
+ "generado": "2026-11-28T17:44:15+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "18-11-2026",
   "hasta": "28-11-2026"
  },
  "totales": {
-  "alertas": 68,
+  "alertas": 63,
   "sae": 0,
   "comunas": 0,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 49,
-   "AMARILLA": 14,
-   "ROJA": 5
+   "ATP": 44,
+   "ROJA": 5,
+   "AMARILLA": 14
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    35
+    32
    ],
    [
     "crecida de río",
-    9
+    8
    ],
    [
     "evento meteorológico",
@@ -33,12 +33,12 @@
     5
    ],
    [
-    "marejadas",
+    "desborde",
     4
    ],
    [
-    "desborde",
-    4
+    "marejadas",
+    3
    ],
    [
     "nevadas",
@@ -60,51 +60,6 @@
     "ts": "22-11",
     "comuna_link": "",
     "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "la araucania"
-   },
-   {
-    "lugar": "Región de Los Ríos",
-    "region": "Los Ríos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "los rios"
-   },
-   {
-    "lugar": "Región de Ñuble",
-    "region": "Ñuble",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "nuble"
-   },
-   {
-    "lugar": "Región de Biobío",
-    "region": "Biobío",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "biobio"
    },
    {
     "lugar": "Región de Libertador General Bernardo O'Higgins",
@@ -143,6 +98,51 @@
     "region_link": "los lagos"
    },
    {
+    "lugar": "Región de Ñuble",
+    "region": "Ñuble",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "18-11",
+    "comuna_link": "",
+    "region_link": "nuble"
+   },
+   {
+    "lugar": "Región de Biobío",
+    "region": "Biobío",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "19-11",
+    "comuna_link": "",
+    "region_link": "biobio"
+   },
+   {
+    "lugar": "Región de Los Ríos",
+    "region": "Los Ríos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "19-11",
+    "comuna_link": "",
+    "region_link": "los rios"
+   },
+   {
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "20-11",
+    "comuna_link": "",
+    "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "22-11",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
     "lugar": "Región de Arica y Parinacota",
     "region": "Arica y Parinacota",
     "nivel": "ATP",
@@ -172,15 +172,6 @@
     "region_link": "coquimbo"
    },
    {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
     "lugar": "Región de Valparaíso",
     "region": "Valparaíso",
     "nivel": "AMARILLA",
@@ -206,6 +197,15 @@
     "ts": "21-11",
     "comuna_link": "",
     "region_link": "tarapaca"
+   },
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "26-11",
+    "comuna_link": "",
+    "region_link": "atacama"
    }
   ],
   "evento meteorológico": [
@@ -266,26 +266,6 @@
     "region_link": "magallanes y de la antartica chilena"
    }
   ],
-  "marejadas": [
-   {
-    "lugar": "Región de Tarapacá",
-    "region": "Tarapacá",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "18-11",
-    "comuna_link": "",
-    "region_link": "tarapaca"
-   },
-   {
-    "lugar": "Región de Arica y Parinacota",
-    "region": "Arica y Parinacota",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "24-11",
-    "comuna_link": "",
-    "region_link": "arica y parinacota"
-   }
-  ],
   "desborde": [
    {
     "lugar": "Región de Atacama",
@@ -304,6 +284,26 @@
     "ts": "25-11",
     "comuna_link": "",
     "region_link": "coquimbo"
+   }
+  ],
+  "marejadas": [
+   {
+    "lugar": "Región de Tarapacá",
+    "region": "Tarapacá",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "22-11",
+    "comuna_link": "",
+    "region_link": "tarapaca"
+   },
+   {
+    "lugar": "Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "24-11",
+    "comuna_link": "",
+    "region_link": "arica y parinacota"
    }
   ],
   "nevadas": [
@@ -331,8 +331,8 @@
  },
  "vigentes": {
   "ROJA": 2,
-  "AMARILLA": 2,
-  "ATP": 5,
+  "AMARILLA": 3,
+  "ATP": 4,
   "regiones_roja": [
    "Atacama",
    "Coquimbo"
@@ -342,8 +342,8 @@
   {
    "fecha": "2026-11-18",
    "ROJA": 1,
-   "AMARILLA": 3,
-   "ATP": 11,
+   "AMARILLA": 2,
+   "ATP": 6,
    "sae": 0
   },
   {
@@ -408,6 +408,13 @@
    "AMARILLA": 1,
    "ATP": 4,
    "sae": 0
+  },
+  {
+   "fecha": "2026-11-28",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 0,
+   "sae": 0
   }
  ],
  "escalamientos": [
@@ -417,11 +424,6 @@
    "sae": false,
    "max": "ROJA",
    "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "20-11 19:48",
-     "estado": "VIGENTE"
-    },
     {
      "nivel": "AMARILLA",
      "ts": "22-11 13:16",
@@ -441,6 +443,11 @@
      "nivel": "ROJA",
      "ts": "27-11 18:13",
      "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "28-11 13:05",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -452,8 +459,8 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "18-11 07:50",
-     "estado": "VIGENTE"
+     "ts": "20-11 09:38",
+     "estado": "CANCELADA"
     },
     {
      "nivel": "ROJA",
@@ -521,7 +528,7 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "18-11 14:23",
+     "ts": "19-11 07:53",
      "estado": "VIGENTE"
     },
     {
@@ -533,6 +540,15 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "28-11 13:05",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Atacama",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-tormentas-electricas-2026-11-28-13-06-22"
+  },
   {
    "ts": "27-11 18:13",
    "nivel": "ROJA",
@@ -649,15 +665,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-11-22-13-22-34"
-  },
-  {
-   "ts": "25-11 21:05",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-11-22-17-57-09"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
