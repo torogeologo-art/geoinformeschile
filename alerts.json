@@ -1,13 +1,41 @@
 {
- "generado": "2026-11-28T22:58:04+00:00",
+ "generado": "2026-11-29T03:39:22+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 8,
+ "total_vigentes": 10,
  "alertas": [
+  {
+   "id": "7b59f3190703",
+   "nivel": "ATP",
+   "tipo": "crecida de río",
+   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), durante la presente jornada se han registrado incrementos de caudal en distintas estaciones de la cuenca del río Aconcagua. Es así, como la estación Río Aconcagua en Chacabuquito registró un aumento de caudal significativo llegando a 180,95 m³/s y un nivel de 2,45 m, superando sus umbrales amarillos referenciales de 150,70 m³/s y 2,25 m. justificando un cambio en su alertamiento pasando a Alerta Amarilla. No obstante, el resto de las estaciones mantienen sus valores bajo el umbral amarillo. Es así como a la",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-11-29T00:26:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "38748376b953",
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "titulo": "Se declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), la estación fluviométrica Río Aconcagua en Chacabuquito registró a las 23:00 horas de ayer, un caudal de 180,95 m³/s y un nivel de 2,45 m, superando los umbrales amarillos referenciales de la estación, correspondientes a 150,70 m³/s y 2,25 m, respectivamente. En consideración a estos antecedentes la Dirección Regional del SENAPRED Valparaíso declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida , vigente a contar de hoy y hasta que las condiciones así lo ameriten. Con la declaració",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-11-29T00:13:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "646bddaaec3e",
    "nivel": "AMARILLA",
@@ -1384,92 +1412,6 @@
    "url": "https://t.me/SenapredChile/1671",
    "origen": "telegram",
    "sae": true
-  },
-  {
-   "id": "b85c15e884d7",
-   "nivel": "ATP",
-   "tipo": "otros",
-   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para la Región de Valparaíso por alteración sanitaria",
-   "descripcion": "De acuerdo con lo informado por la Secretaría Regional Ministerial de Salud de la Región de Valparaíso, mediante la actualización de la minuta técnica sobre la información de Control del Vector Aedes Aegypti, se indica que a nivel nacional se mantiene libre de la transmisión autóctona de las enfermedades asociadas, asimismo se mantiene el riesgo de la circulación nativa de los patógenos en algunas regiones del país. Cabe destacar que, las regiones bajo observación se categorizan en diferentes tipos de territorio según la situación vectorial, ambiental y epidemiológica y según esto se realizan",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-29T19:34:45.4545-03:00",
-   "url": "https://senapred.cl/alerta/se-modifica-cobertura-de-alerta-temprana-preventiva-para-la-region-de-valparaiso-por-alteracion-sanitaria-2026-03-03-08-31-11",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "855b72c67937",
-   "nivel": "AMARILLA",
-   "tipo": "otros",
-   "titulo": "Se cancela Alerta Amarilla para la provincia de Los Andes por alteración sanitaria",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Valparaíso, la Secretaría Regional Ministerial de Salud mediante su minuta técnica elaborada a solicitud de SENAPRED, informa que la Región de Valparaíso (zona continental) se categoriza como región tipo 2, esto quiere decir que tiene la presencia del vector, pero no la circulación autóctona de alguna arbovirosis. Cabe destacar que, los hallazgos entre 2025-2026 se registraron 19 focos del vector Aedes Aegypti , de los cuales, 11 corresponden al año 2025, con 18 muestras positivas, mientras que durante el present",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-29T19:08:54.5454-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-exceptuando-las-provincias-de-los-andes-e-isla-de-pascua-y-la-comuna-de-juan-fernandez-por-alteracion-sanitaria",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "4d8c270e5dc1",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A591-3 Probables tormentas eléctricas asociadas con chubascos aislados en valle, precordillera y cordillera. 31-10 31-10 Abrir aquí En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de O´Higgins, la Dirección Regional del SENAPRED declara Alerta Temprana Preventiva Regional por evento meteorológico , vigente desde hoy y hasta",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-29T17:01:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-10-29-17-02-00",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "9000f62225e7",
-   "nivel": "ROJA",
-   "tipo": "remoción en masa",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Arauco por remoción en masa",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Biobío, respecto de la alta exposición y vulnerabilidad de la comunidad del sector de Villa El Mirador, en la comuna de Arauco, se informa que, la situación actual representa una amenaza para las viviendas, debido a la posibilidad de que una remoción en masa se desplace hacia dicho sector. Cabe destacar que, el 13 de octubre de 2026 se registró la rotura del pavimento debido al desplazamiento horizontal de la ladera, lo que obligó a realizar la evacuación preventiva de 33 personas. Asimismo, el 20 de octubre de",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "EXPIRADA",
-   "ts": "2026-10-29T13:30:55.5555-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "e8edc60c4b28",
-   "nivel": "ATP",
-   "tipo": "evento meteorológico",
-   "titulo": "Se cancela Alerta Temprana Preventiva para las provincias de Magallanes, Última Esperanza y Tierra del Fuego por altas temperaturas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Magallanes, debido al debilitamiento de las condiciones que lo originaron. Alertamiento Pronóstico Aviso A589 Altas temperaturas en Pampa Patagónica Norte y Pampa Patagónica Sur. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de Magallanes, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva por altas temperaturas para las provincias de Magallanes, Última Esperan",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-29T10:32:11.1111-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-10-26-12-48-46",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
-  },
-  {
-   "id": "c0e5901b8b0a",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región del Maule por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido actualizado el siguiente alertamiento meteorológico, quedando fuera de cobertura la Región del Maule: Alertamiento Pronóstico Aviso A591 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en valle, precordillera y cordillera. En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional del Maule, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva Regional por tormentas eléctricas , que se mantení",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-29T08:25:42.4242-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-tormentas-electricas-2026-10-27-19-36-46",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "749ce107ca3f",

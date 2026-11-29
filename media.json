@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-28T22:58:06+00:00",
- "desde": "2026-11-26T22:58:05Z",
+ "generado": "2026-11-29T03:39:24+00:00",
+ "desde": "2026-11-27T03:39:22Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -9,13 +9,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "IuuVGctnijc",
+     "url": "https://www.youtube.com/watch?v=IuuVGctnijc",
+     "titulo": "⚽🔴EN VIVO CALDERA VS DIEGO DE ALMAGRO Desde el Estadio la Caldera!",
+     "canal": "Radio Caldera Vision 92.7 Fm Caldera - Atacama",
+     "publicado": "2026-11-29T02:41:01Z",
+     "live": true,
+     "score": 7.92,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "Hn9kctOtVWg",
      "url": "https://www.youtube.com/watch?v=Hn9kctOtVWg",
      "titulo": "🔴 SISMOS EN VIVO HOY: M5.2 Argentina y M6.7 Rusia • Terremotos 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-11-28T19:42:06Z",
      "live": true,
-     "score": 4.73,
+     "score": 4.34,
      "verificado": false,
      "embeddable": true
     }
@@ -27,35 +38,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "JpcElETupN0",
-     "url": "https://www.youtube.com/watch?v=JpcElETupN0",
-     "titulo": "COQUIMBO UNIDO Vs DEPORTES LIMACHE - LIGA DE PRIMERA - SoloDeportes EN VIVO",
-     "canal": "SoloDeportes FM",
-     "publicado": "2026-11-28T20:33:44Z",
+     "id": "Hn9kctOtVWg",
+     "url": "https://www.youtube.com/watch?v=Hn9kctOtVWg",
+     "titulo": "🔴 SISMOS EN VIVO HOY: M5.2 Argentina y M6.7 Rusia • Terremotos 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-11-28T19:42:06Z",
      "live": true,
-     "score": 7.8,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "61_bn0egU-0",
-     "url": "https://www.youtube.com/watch?v=61_bn0egU-0",
-     "titulo": "COQUIMBO UNIDO VS DEPORTES LIMACHE",
-     "canal": "MI RADIO TV",
-     "publicado": "2026-11-28T20:12:32Z",
-     "live": true,
-     "score": 7.77,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "PxXqFZnRYU0",
-     "url": "https://www.youtube.com/watch?v=PxXqFZnRYU0",
-     "titulo": "Coquimbo Unido vs Deportes Limache - Campeonato Nacional 28 Noviembre | Radio Riquelme EN VIVO",
-     "canal": "Radio Riquelme",
-     "publicado": "2026-11-28T19:45:44Z",
-     "live": true,
-     "score": 7.73,
+     "score": 4.34,
      "verificado": false,
      "embeddable": true
     }
