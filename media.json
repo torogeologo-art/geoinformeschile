@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-29T20:57:10+00:00",
- "desde": "2026-11-27T20:57:09Z",
+ "generado": "2026-11-30T02:35:44+00:00",
+ "desde": "2026-11-28T02:35:43Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -15,7 +15,7 @@
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-11-29T19:22:43Z",
      "live": true,
-     "score": 4.87,
+     "score": 4.4,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +27,24 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "iYeIP_vhUvU",
-     "url": "https://www.youtube.com/watch?v=iYeIP_vhUvU",
-     "titulo": "🔴#EnVivo | Servicio General Domingo 29 de Noviembre - #IMPCHCoquimbo",
-     "canal": "IMPCH COQUIMBO",
-     "publicado": "2026-11-29T20:13:56Z",
+     "id": "G-v9H2hg9yE",
+     "url": "https://www.youtube.com/watch?v=G-v9H2hg9yE",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-11-30T01:54:05Z",
      "live": true,
      "score": 7.94,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "gElT_K2Ap44",
+     "url": "https://www.youtube.com/watch?v=gElT_K2Ap44",
+     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
+     "canal": "La Serena Drone",
+     "publicado": "2026-11-29T23:53:37Z",
+     "live": true,
+     "score": -2.23,
      "verificado": false,
      "embeddable": true
     }
