@@ -1,26 +1,8 @@
 {
- "generado": "2026-12-01T02:59:06+00:00",
- "desde": "2026-11-29T02:59:04Z",
+ "generado": "2026-12-01T20:48:45+00:00",
+ "desde": "2026-11-29T20:48:43Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "valparaiso": {
-   "comuna": "Valparaíso",
-   "region": "Valparaíso",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "vZmLNPVOMuo",
-     "url": "https://www.youtube.com/watch?v=vZmLNPVOMuo",
-     "titulo": "Viña del Mar EN VIVO 🇨🇱 Cámara urbana | Chile Live Webcam",
-     "canal": "Viña CAM",
-     "publicado": "2026-11-29T17:28:41Z",
-     "live": true,
-     "score": -4.79,
-     "verificado": false,
-     "embeddable": false
-    }
-   ]
-  },
   "coquimbo": {
    "comuna": "Coquimbo",
    "region": "Coquimbo",
@@ -33,7 +15,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-11-30T01:54:05Z",
      "live": true,
-     "score": 5.91,
+     "score": 5.0,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +26,7 @@
      "canal": "La Serena Drone",
      "publicado": "2026-11-30T20:23:27Z",
      "live": true,
-     "score": -2.55,
+     "score": -4.04,
      "verificado": false,
      "embeddable": true
     }
