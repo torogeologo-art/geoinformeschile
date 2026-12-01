@@ -1,7 +1,18 @@
 {
- "generado": "2026-12-01T02:58:57+00:00",
+ "generado": "2026-12-01T20:51:42+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
  "sectores": [
+  {
+   "nombre": "río Aconcagua",
+   "lat": -32.78876,
+   "lon": -70.87591,
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "sae": false,
+   "lugar": "Valparaíso",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+   "ts": "2026-12-01T11:08"
+  },
   {
    "nombre": "río Putaendo",
    "lat": -32.54749,
