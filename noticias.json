@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T02:36:56+00:00",
+ "generado": "2026-12-01T02:59:03+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1091,6 +1091,13 @@
    "comuna": "Alto del Carmen",
    "noticias": [
     {
+     "titulo": "Cuatro detenciones y siete días de patrullajes: la semana policial que dejó al descubierto distintos delitos en Alto del Carmen - Madero CL",
+     "medio": "Madero CL",
+     "fecha": "2026-11-30T11:40:45+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOTJxZ1BXMlpNN1B6dWFrUHctcFpDVm1aeVp4YmJqd3JsVXJybGdEYmdOTzYxN3JwQ0FzeDZHUHVHUHhmZXZRanVkd3NxV2hRUFNTNVdacVg3c1FibDZ0cDJNT2FySmFLMTkySWM0eEowLWxHR0JZRFRRQjRhTmZZU0xFbElLX2NfXzJJSkdyUU1VR1UtZkJqNUllVlltLXdmbjdlSDFNMmo1TE1HU0htUU9IdV9XTFhialRQOFhTY3B3bnRXLW85TElCOTd1bGtzZmM1dHV4azZmVm95WHc?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Seis personas fueron detenidas en distintos procedimientos policiales en Alto del Carmen y Chañaral - NOSTÁLGICA cl",
      "medio": "NOSTÁLGICA cl",
      "fecha": "2026-11-29T18:00:00+00:00",
@@ -1151,13 +1158,6 @@
      "medio": "NOSTÁLGICA cl",
      "fecha": "2026-11-18T23:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQlFwMFExdVZIWkltVGRGM254RzBMcjN2ZVU4X19fLXFHRTcwb2w1MUdBMk01YnRlYkRUVXBoTnFCaTdxTHdFalpCeGZwOHExZHpBbTA5T2VETENyZkRRRGVYX3lDbnRVRkJRbHY0elU2dGpySDZSTWZtN0JCZEs3NENKVEJza2JWZ3pMZTNUSGtzdEhxck9xd1hFVWVHZF8xaTl1Umxva0ZBR2RPQllSeDJLWUQ?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "La Roja cierra el 2026 con otra señal de alerta: cayó en Ranking FIFA y queda relegada en Sudamérica - Atacama Noticias",
-     "medio": "Atacama Noticias",
-     "fecha": "2026-11-18T17:44:43+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTFpjU2tjUFF3LVlRM2xDbW5DRVhVNmx6b0ZFbkhoQlhNVEMxTFUwV2sycER3T3BYSlhVazA4T3phS0RWREJRMU01UC1CdVp2WjluSU1jemZINHc3SWh2ZHlaNU1ZUkNqazdfQkh1b1I4R3hQckZLLVZJaERxaFBGeFNTeWx4ZGdjb2xTN2taSUczQ3k0ZDJmTU5oVnkwTEJtWXdQck11aUxBZ1lmXzN4djJTM0xFbmV1SGMyWU1ZRFdVcG5Ba2hfRDU1V2dLSkZHVks4bnZiZHNtQQ?oc=5",
      "sector": null
     }
    ]
@@ -4518,114 +4518,78 @@
    "comuna": "Valparaíso",
    "noticias": [
     {
-     "titulo": "Crecida del río Aconcagua: ¿qué comunas fueron declaradas en Alerta? - El Observador",
+     "titulo": "Modifican la Alerta Amarilla por crecida de ríos en la V Región: se amplía a las comunas de Concón, Quintero, Limache y Quillota - Puranoticia.cl",
+     "medio": "Puranoticia.cl",
+     "fecha": "2026-12-01T02:36:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFdzcTU5NmhkQ2xyckF4QkRHb0lzUGJOaGVYUXE5V0tXQU14dEo4RHhuQWlaM0VBYXBnNXczSnA4OFFDakxvOWwtbWN1NFpKSWctVktxbnVMTjg2cnRudDdocW9sak5xRkpmUTBBakdhRkhBQTFIbWlyMmRrdUJ1UmdOZHlHMjhDcDBPWGpLcUpEYnEtaFRyNUlfSTl3dUtjdEFQcHFnbHUzNnpBcjh5NllmUkJIbFpvUkE?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Alerta Roja en Putaendo por riesgo de desborde - Canal VTV Los Andes",
+     "medio": "Canal VTV Los Andes",
+     "fecha": "2026-11-30T21:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFR3NWV4LWJtVUh3QzlkNnd6a1JSQ1FiS1ppQ0JTUDZibzhxZUNLMHFQSDBYNG1FbmhaOFM3TGc1OFBTZnFZdGh1eHY5eHlmeE1pT2x0ZkprbUYzUmdlNTRVdGtqSVhyMVZyd296QXlNX2JVZXRMX21NTG1aSDFuQ0Jzb2dHNTN1?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Crecida de ríos en Valparaíso: SENAPRED mantiene alerta roja en Putaendo pese a disminución de algunos caudales - G5noticias",
+     "medio": "G5noticias",
+     "fecha": "2026-11-30T18:03:48+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUxvak95QVk3TnB2RlNJR2ZZeWg4aVNuX0Z6RXhsbkg0NjZhV2ctTWdiSFU4bk5TVUNkYzgwY2Q0dmJoeGpKWnVyRkNVdElQeTZWQW5XSkpDeWJreXk3dVBnZU9ZVUdvN0VrN0R4bjhBY216MjdVZS1yU0ZlcldYazVlRVNzbkg2bUFiRHd0Zy1md1ZPS2piZFB2NmUxUWFacWRZU0JHRUhvbG5raXpKT2tSRFJGVlV2UmRYNWNwblhIZDlNMGxBdXRoVjVqeGxQMC1PN2R0Slh2SnV6RGFoSzRPcHc?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Río Putaendo supera umbral y activa Alerta Roja: SENAPRED modifica alertas en la Región de Valparaíso - El Martutino",
+     "medio": "El Martutino",
+     "fecha": "2026-11-30T17:05:19+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNEJNbXNhX3N3TVZOSGNOTVdpVlNIRU9rMnBLV2ZFT2YxeTFMajQwUHh1bzY3bzRTVFVjWlpiSnVYeENTcjhSU1AxTXhNZmdmWmJVYjZoSEx1cV9Wb0NEQXl1UG1zUS1VSG1wa3lPLXFmR2FSeVZMbjhrWFRZcUc1WGVfa1FqTkF1RUlNaW9DUWU3UHJDZmNzUi1jN1JRV3BqRVRzcTdHczlvWVFlc2JubXdiUklJbUxoSmltZnBONzVoS3o3WGc?oc=5",
+     "sector": {
+      "nombre": "río Putaendo",
+      "lat": -32.54749,
+      "lon": -70.66508
+     }
+    },
+    {
+     "titulo": "Senapred declaró Alerta Roja en Putaendo por crecida de río - Cooperativa",
+     "medio": "Cooperativa",
+     "fecha": "2026-11-30T14:43:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3I2VkVjd1VhUWtNZ2dPOVRvNDV0NEIteWF6cFJ1R1d5STB1WkhvUGxxTUIxSDduMWk1aGtwcHZCSGRpNGc2VHNlR3liNXVxR0NmX3Y2aUs4bjRMX04yZ210Rm9sWXZUYmNQSnFmVTZXSjhacmJqMU40cTF2WENlVi1GNGZHLUNZRzVmQkFSWGtvRVhiZUJlYnV2WjktVC15aGhMRVlIeTJrRU9JVk1ERkJEbzBMWnZxNDlUVDE5aTFNU2UtYWg1ZF9ER1VNT3llb2Jmc1p1eERwSTRl0gGMAUFVX3lxTE1wZzZaR0dkdnNQRU9TaDRsMXlmUzRnVF9UWlV0MWt1dC1uajBUT1BPVmJzWU9rYlVWYW5qSlpzc2kydThHeHJPV2xVS3J6Ulh0QU56RlZlSmdHNGxqdDFPUF9BcGRRTE9yUXdTbXhSdDFlY0hHYnE5d29teFpXRUFROENHcjlFaU9YTmF4?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Putaendo queda bajo Alerta Roja por crecida del río y riesgo de desborde - SoyChile.cl",
+     "medio": "SoyChile.cl",
+     "fecha": "2026-11-30T12:46:41+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkNjbjlSSWpBVUhqOU1HbzZRMzlRbFl3MDlxMzZvNnRyVldkb2hvT05JcW1rUFdQTWJ1ai04QU1aU3lZS0VQX3E1Y05USkh6M3M1ekFMQTFPRkVCNFNMbURiWFNsT25OUHp2SUQyeDJ4RktHMk9zd3ZydGItTkxSSXQ5Q1JRQUNBNGx1WA?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Declaran Alerta Roja en Putaendo por riesgo de desborde del río tras importante crecida - Puranoticia.cl",
+     "medio": "Puranoticia.cl",
+     "fecha": "2026-11-30T11:51:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnhzTjhOTTA2X3BQMmVmZ29PdXllOGxNS2JNY29QSGFsYzVUNUNIbXU0aGoyV1d5aDBhUEdOY1luYV9aek9NbTRuN3hwT3FvbHVmMGVDTVVMMEhGQ0NwWThMYzJpS3RNa0F3V1dpSnFabmVxUEE4VzExT2pDTG9zWDliY3lhbzNmUmJGcnBPVW1TVDdyX1VSRlVJN05zcEtFMWVIWkxkcTg2enlkZDhQcC0tWQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Aumenta riesgo de desbordes del Aconcagua: Putaendo entra en Alerta Roja - El Observador",
      "medio": "El Observador",
-     "fecha": "2026-11-29T15:50:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JWHZlaG5IR1ZtbjhUcmRWbF8weE5iRnVneS1IUERIcjgwYUhuTGo3NzVMN2llS3BoOXdJcGl4b3gtZmNLOUVyUllCaXJvbHlDSnpyR01Lc25RY1AzTFhiaDc1aEtVSldGUlFDRkZPb09sQQ?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
+     "fecha": "2026-11-30T11:16:10+00:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vQmhsX19jX3dqQW9OVHVRb2pQeVFGVlpPc3p5R0NDandOa1pOeFc1bFFaeFZzYl9tUjVhVng2aFg5R1prN3BMT1FiQXVjTGdIY01hcktUYTJVc1FlZzhjVDBiMlNlVDJDbWFmaGpVV0JRUEE?oc=5",
+     "sector": null
     },
     {
-     "titulo": "Senapred declara alerta amarilla por crecida del río Aconcagua en Los Andes y San Esteban - SoyChile.cl",
-     "medio": "SoyChile.cl",
-     "fecha": "2026-11-29T12:56:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGx6WjlvczE5cGZlUDRWQmF5V3c1U0VGVnlBSnFVbGdRdi12cHpfUXBUTEcza1c3SHl2TDJiRHMtSXgzMTZhMUpqamw3cGc1UkJKdGI3cEJzbTVVSG9EMXp5a0ExcTNYZ3BIcDdLbFdBSm90eVF3ak1IZGNKOEtpWmQxd3RocHY4aEU0Vk0tMjhXZUItWk5Nc0Z6VUxISXdPb2p5M29aZTF6aEUz?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Declaran alerta amarilla en dos comunas de la Región de Valparaíso por crecida del río Aconcagua - La Tercera",
-     "medio": "La Tercera",
-     "fecha": "2026-11-29T04:15:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWFOdzlSTjBSd0hoeVZ3QUZNV0RVb0ZScEJjUWxPbW9HUVVNLXVLMWJqLUh5QUZ3MnlqVmxINmFoR2pWank1WEowQnFnY1JpVnFFcXo2VTYwSHB0ZFdVdzNaNHJZX0NIQXBZZnAyNmZKVmVHeFVkR3I3R1Y2OEhwTzNuTmRndktPTEpqWEREWGJSVkUxdl9DRXpXcnZYRElkQTlKcUZjbE0wbWxlSWoyTTJ0UG92MnVockhaSlNuYWFOcXl6MC03NE5Ya2Y4WTlxYTQzRVZBTdIB-AFBVV95cUxPTmpZYXJzenBpcDBOdk9ENExkM3A0eUFvbWFIM1FjaWxMdkxhcUZLRTl1LTVOUTBobWN4RUtFeG5Ic3piYWtrVFVfZ0Y1b2VXSjVESFRaSDhhZmZTc2pnUFV3U2JiQlZDZk4zNVdaRnl4X1BxbUQ0LTliWlZ4S0N0X3FOZ2NfR3p6NnBNVVJmc2lGUzU2cmY1TTQtMEZWbnMwQVh2Q3hXNmhqRGZ6eTVqMURTek4yOG5Ubk9Xb3NqUlFyTmk2VW0yUFRDbW42TFUyN3NMQVVPbV8yZUVIRVFOOGhZVF82bVlnaE5Rd19yT29wd0tWV19mMw?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Senapred activa alerta preventiva por crecida del río Aconcagua en Valparaíso - Enfoque Digital TV",
-     "medio": "Enfoque Digital TV",
-     "fecha": "2026-11-29T02:53:35+00:00",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUdRWXRHMjd6d3Y3S09NN25Wb2pWTlVUVVBlTzlWYU0tOFdUYnRRbEZhRXJObkxVX20xREJuYi1NZ2hxalhOczJ2dnRqZ1l2VG1DWEpTT3QzWEtDRENKbkZENkw2VllTVEJpSUZod3lzYTVyVGoxeE90aG1HNHBFSTBVRm45aC1rUjVNcTRVRk0xbVFKc3hUSldRV3JjYWlWbXY4cWlaZw?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Crecida del río Aconcagua preocupa en Valparaíso: Senapred refuerza monitoreo de sectores ribereños - Radio Agricultura",
+     "titulo": "Senapred modifica Alerta Amarilla en tres comunas de Valparaíso por crecida de ríos - Radio Agricultura",
      "medio": "Radio Agricultura",
-     "fecha": "2026-11-29T02:49:24+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkljWW04cGdmTXBTZFpFSFRnVm5PUWZRVzdTMDh1VVUxSFJTOG5sYWh3NlRHVlhmNXNIZ2ZhOUxTQkFwSE1XUk56VmotWkFIYnZnRTI3ZHNsa1R4b1RWMWZVdFc3UnhlN3VUVUtrS0lUYjVmZGZHYVBsb1NPb05wYllSeXpWakdmRk5zMWEzVXhma05fWmJJWkRxeElSa1Z6WlRiTjBQMVI1cFk4?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
+     "fecha": "2026-11-30T11:11:18+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFJjOURwUWl4cG9WN0J2NHV0c2ZIOHVQR25PN3diYUllWkV1NVFKLVRHblNIN2pkSlBRY0I3MnpEY3R4VTBGSDNCdUJvMm5tZ3dpNnczUi11aG9XZkFLT2s5a1E4YjNHajhyX0N3TG5QWmNmRGtZdGYxa1ZxUlVaTHQ2a21yZnlEMXY4SnltbUxqNlFiTEppVjJEX0xZaFhQWkY3eEtJaF81OGgybG5iSTF1YkhXb0NwamhHT2hYRDJhS0NKa2ZzclpBcmxTaDVNX3dvMHJ0VFg4RVE?oc=5",
+     "sector": null
     },
     {
-     "titulo": "Senapred declara alerta preventiva por crecida del río Aconcagua en sectores de la Región de Valparaíso - La Tercera",
-     "medio": "La Tercera",
-     "fecha": "2026-11-29T02:04:22+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXVHTGFiWEFlbHh6dm1JcjA2Q3VGNjJTN2FDc0pHV2pCcjhMeTBDQzhydFE4QXY3OFVTajR0OFE4SDFRcjliSGE1SHBBUFJGYXFjU2xjbE1UWGdyUXMtOGZqSnJzdVZrSHd4X1BpYVhxWXU5UTlsWmxuRnplbUlhLVZiMnNFZjg3N3BZZEdZc2N6c2lpOTdMaUN3eXFJZUQ5TUtXNEtYRFlVZGcxVzlnZ3FUcTNBdkpoY3kwamxmZWxGU05KdHBFcmI1ankyUm_SAfABQVVfeXFMTU9hSS1tQl9ZRjVDR2VSaGhfUTIwUTk3VnJQZEpRNkhRdW9tdjNaeTk4dDctZWt2SGZ6WWtxTEpBLVUzWXlnUkhRT3RkT293Z3liaEx5RE1fMHF6SWw0LVFoMEY5cTN1amc5UUMxM0ZKYUJURkFRejNWb2tGem83aEVIME1NajhHVEhTRV9Oc3JmWExnVC05WFNPUU1wblFicGNpSWxNRXEzREpXTklJZzhzUFJUQ2taNV9HY0RrbWY1Tk94UV8yZVN2UEhDdjJaLXR1ZkQ2RE9JdENPZ3FjTkZFdTNxd2xVTnhhakVhV1NQ?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Senapred declara Alerta Temprana Preventiva por crecida del río Aconcagua en la región de Valparaíso - BioBioChile",
-     "medio": "BioBioChile",
-     "fecha": "2026-11-29T02:02:55+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVEtZaUNVVWtFXzdVVDkyRkZPUU03UVBRTmVoQU41ZkVDVGRudUx1SzBOXzUxRW1YeWpHaWJRZmNBWUNXTlZpVTFyRHRJMXJ0cG1QUl9iN2NnWEtGcGsxbm5wSER0bnhLVXlESlo4bTRkdzAzcklFZU8zM00zZjVwM0dOMTJKWTRYX19ZQ092OFhfT1VQQTdwdUx1cVpBOS13TGFYejZvSXhJMDFCMXdCVE1HcEN3TGhaUjVySnZVdmNsQlBRUzVlSGZmTS1jNkhCT2IwYzFNNWpzWGpvOEZDVEUzUUJaMFhobEpEdlh3WTJ4VXhuUjl5c1JkdEVHZ0YwUlhsSnJnVU9xZw?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Río Aconcagua bajo vigilancia: cuatro comunas de Valparaíso permanecen en Alerta Roja por riesgo de desborde - Publimicro",
-     "medio": "Publimicro",
-     "fecha": "2026-11-17T09:41:42+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUZkMENaR25PQVAzaFJDOGUwZzVyZlg2Yl9OR0JTVE5OYk1PMWlEdXZIMXJvaVBXckVNa0lhZ2xtdXhNN1JjeVBEWUpfSzl1MEMwMnBtazhoTEY5dkVHRTNnamJueE1CSWxwWG9QMnBWLUVIWTdaYXdPY01VekJTN3VLU2hybVpZVlJBOF9yS0lYN1QwZW9LaV9tR1c5bmk1bEZHaGJrODJpMDRxYUtXN1dmZ19qSEtEcmRSZ19peFZSclBDNmxZQUhn?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Cancelan Alerta Roja en 4 comunas de la Región de Valparaíso por desborde del río Aconcagua - SoyChile.cl",
-     "medio": "SoyChile.cl",
-     "fecha": "2026-11-16T15:13:05+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXlmRnE4ZnpwUXFHTnZVY1lmSzBYSGNHaWxMTEFlcWJ3RVlieWl2a28xMWZVZXBrc1NDaUJfLWVXZ1JVdWsyamhPNnVRd1BoMGpjZHdRV1R6SEwzY0otYjB2OHJjWVQwLURZV2VPekpNel9fVEd5N2VQNXVJaWRsWVoxMWpZY3VaUWFDNURjZTJfaHhydHcyajhXb01qTGF1cGcxc0dFMDllb0JHd1E?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
-    },
-    {
-     "titulo": "Alerta Roja en Valparaíso por río Aconcagua: comunas afectadas y falla en sensor de monitoreo - Radio Pauta 100.5",
-     "medio": "Radio Pauta 100.5",
-     "fecha": "2026-11-16T12:33:30+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcnJVWUpBUUhCQWRoYklYSS1tbWRneHRPTS1iSDNvS2pneExZRUl0cUdUd3VnbGpLMi1FZ0w2Qk5DYVhCckg0ZzI5RDlXdzUtcGNqdWR6blZ1Q1k1aV9OVk5hVFM2MWRsT3RMYlpOYUtJcHZUVlQzVFJDX0hJVUlPWDJHTUQ2MnFzOUJoLTFPVFpSS2N0RDZhQ0dic3ZwS3FGc2NaUVNKU284ejVIQWRjemJOaE1oVmc3OVNIRzFBVkNLdmZvMzhqU1FLSlMtZXJNYldXWE44SnA5akxOSmlGNC12QQ?oc=5",
-     "sector": {
-      "nombre": "río Aconcagua",
-      "lat": -32.78876,
-      "lon": -70.87591
-     }
+     "titulo": "Declaran Alerta Roja en Putaendo por riesgo de desborde de río - El Reporte Diario",
+     "medio": "El Reporte Diario",
+     "fecha": "2026-11-30T11:01:09+00:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVZQa0RaOHc5WU4yRHpQRzBJUTlFMVUtcFJhN29ZWFpMVm10V00wOVpnbDR3b0hHZTQydVdfSS1HQnpLWWpFelZSTGdmTzM1TXBtc1BYSjVmbnpvS0dSalJmdzVlU2QzenVCWDBaTU1ENDJmQkdHZFBqZG9WS3lGbnZpV2FxRFhuREt0NWlPcXJtYTI2a0RwVzF4cURIdktN?oc=5",
+     "sector": null
     }
    ]
   },

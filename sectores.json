@@ -1,17 +1,17 @@
 {
- "generado": "2026-11-30T02:36:49+00:00",
+ "generado": "2026-12-01T02:58:57+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
  "sectores": [
   {
-   "nombre": "río Aconcagua",
-   "lat": -32.78876,
-   "lon": -70.87591,
-   "nivel": "AMARILLA",
+   "nombre": "río Putaendo",
+   "lat": -32.54749,
+   "lon": -70.66508,
+   "nivel": "ROJA",
    "tipo": "crecida de río",
    "sae": false,
    "lugar": "Valparaíso",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
-   "ts": "2026-11-29T19:16"
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
+   "ts": "2026-11-30T01:19"
   },
   {
    "nombre": "río Copiapó",
