@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T12:22:58+00:00",
+ "generado": "2026-12-01T02:57:26+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -9,29 +9,45 @@
  "total_vigentes": 8,
  "alertas": [
   {
-   "id": "84b6b75cb77a",
+   "id": "4d69a9483b45",
    "nivel": "ATP",
    "tipo": "crecida de río",
-   "titulo": "Se modifica Alerta Temprana Preventiva para la Provincia de San Felipe, a excepción de las comunas de Putaendo y Panquehue; y las comunas de Quillota, Limache, Concón y Quintero por crecida",
-   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), la estación Río Putaendo en Resguardo Los Patos&nbsp; registró, a las 23:00 horas de ayer 29 de noviembre, un nivel de 1,26 metros y un caudal de 81,39 m³/s. Estos valores superan los umbrales rojos referenciales de la estación aumentando su nivel a Alerta Roja. Asimismo, conforme a los nuevos antecedentes la comuna de Panquehue aumenta su nivel a Alerta Amarilla. Por otra parte, la estación Río Aconcagua en San Felipe 2 alcanzóa las 00:00 horas de hoy 30 de noviembre, un nivel de 2,46 metros y un caudal de",
+   "titulo": "Se modifica Alerta Temprana Preventiva para las comunas de San Felipe, Catemu, Llayllay y Santa María por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), y conforme a la modificación de cobertura de la Alerta Amarilla por crecida, donde se incorporan las comunas de Concón, Quintero, Limache y Quillota, a las comunas de Los Andes, San Esteban y Panquehue, se modifica la presente Alerta Temprana Preventiva. En particular, se presentan los siguientes registros en las estaciones de monitoreo: Estación Nivel Caudal Umbral Río Aconcagua en Chacabuquito 2,37 m 168,63 m 3 /s Amarillo Río Putaendo en Resguardo Los Patos 1,23 m 76,70 m 3 /s Amarillo Río Aconcagua en S",
    "region": "Valparaíso",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-11-30T02:39:00.000-03:00",
+   "ts": "2026-11-30T21:27:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23",
    "origen": "senapred_web",
    "regiones_extra": []
   },
   {
-   "id": "398ee49d11c1",
+   "id": "0cf8d5564d7a",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron. Alertamiento Pronóstico Enlace Aviso A653 Probables tormentas eléctricas en cordillera. Abrir aquí En consideración a este antecedente la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna de Camarones , que se mantenía vigente",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-11-30T21:15:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-11-30-14-15-24",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "e0e3e155df75",
    "nivel": "AMARILLA",
    "tipo": "crecida de río",
-   "titulo": "Se modifica Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue por crecida",
-   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), la estación fluviométrica Río Aconcagua en Chacabuquito registró a las 23:00 horas de ayer 29 de noviembre, un nivel de 2,61 metros y un caudal de 206,54 m³/s, superando los umbrales rojos referenciales de la estación. Asimismo, la estación Río Aconcagua en San Felipe 2 presenta un incremento de caudal durante la jornada, alcanzando 142,64 m³/s a las 00:00 horas de hoy 30 de noviembre, superando su umbral azul. Por su parte, la estación Río Putaendo en Resguardo Los Patos registra, a la misma hora, un nivel",
+   "titulo": "Se modifica Alerta Amarilla para las comunas de Los Andes, San Esteban y Panquehue, Concón, Quintero, Limache y Quillota por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), las estaciones fluviométricas de la cuenca del Río Aconcagua presentan un comportamiento variable en sus parámetros hidrológicos, observándose fluctuaciones de nivel y caudal en los sectores altos de la cuenca, además de un incremento sostenido en su tramo inferior. En particular, se presentan los siguientes registros en las estaciones de monitoreo: Estación Río Aconcagua en Chacabuquito Nivel Caudal Umbral 08:00 horas 2,47 m 184,09 m 3 /s Rojo 18:00 horas 2,37 m 168 m 3 /s Amarillo Estación Río Putaendo en",
    "region": "Valparaíso",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-11-30T02:07:04.044-03:00",
+   "ts": "2026-11-30T21:05:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
    "origen": "senapred_web",
    "regiones_extra": []
@@ -1289,7 +1305,7 @@
    "descripcion": "De acuerdo a los compromisos adquiridos en la Ley Marco de Cambio Climático Nº 21.455 del Ministerio del Medio Ambiente y al Anexo del Plan Nacional de Emergencias ante la amenaza de calor extremo, se prevén eventos de calor durante el periodo estival que podrían generar un riesgo para la población debido al incremento sostenido y progresivo de la temperatura y la mayor frecuencia e intensidad de los episodios de temperaturas extremas, fundamentalmente registrados durante la última década en nuestro país. En función de lo anterior, y ante la necesidad de activar el Anexo del Plan Nacional de E",
    "region": "Tarapacá",
    "comunas": [],
-   "estado": "EXPIRADA",
+   "estado": "CANCELADA",
    "ts": "2026-11-01T00:02:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-nacional-por-calor-2026-11-01-19-51-37",
    "origen": "senapred_web",
@@ -1312,34 +1328,6 @@
     "Parinacota",
     "Ñuble"
    ]
-  },
-  {
-   "id": "663d3560efb7",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Tarapacá por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se han cancelado los siguientes alertamientos meteorológicos para la Región de Tarapacá, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A587-1 Probables tormentas eléctricas en precordillera y cordillera. Aviso A592 Viento normal a moderado en cordillera. En consideración a lo anterior y en coordinación con la Delegación Presidencial Regional de Tarapacá, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva por evento meteo",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-31T22:39:18.1818-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-10-27-18-38-29",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "c3ae628f43fb",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Antofagasta por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamientos meteorológicos para la Región de Antofagasta, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A592-2 Viento normal a moderado en cordillera de la costa, precordillera occidental, precordillera Alto Loa, precordillera Salar y cordillera. En consideración a lo anterior y en coordinación con la Delegación Presidencial Regional de Antofagasta, la Dirección Regional del SENAPRED cancela la Alerta Temprana Pr",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-10-31T20:47:58.5858-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-evento-meteorologico-2026-10-26-19-21-11",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "ab036cbdb38c",

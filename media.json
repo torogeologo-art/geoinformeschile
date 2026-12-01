@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T12:23:01+00:00",
- "desde": "2026-11-28T12:22:59Z",
+ "generado": "2026-12-01T02:57:29+00:00",
+ "desde": "2026-11-29T02:57:27Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -15,49 +15,9 @@
      "canal": "Viña CAM",
      "publicado": "2026-11-29T17:28:41Z",
      "live": true,
-     "score": -3.58,
+     "score": -4.79,
      "verificado": false,
      "embeddable": false
-    }
-   ]
-  },
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "UejZGtMN49A",
-     "url": "https://www.youtube.com/watch?v=UejZGtMN49A",
-     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 30 de noviembre 2026",
-     "canal": "Atacama Noticias",
-     "publicado": "2026-11-30T11:59:04Z",
-     "live": true,
-     "score": 7.97,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "tOZ4NfwSHJs",
-     "url": "https://www.youtube.com/watch?v=tOZ4NfwSHJs",
-     "titulo": "DESDE CALAMA – INFORMATIVO PUNTO DE PRENSA – 30 NOVIEMBRE 2026",
-     "canal": "diarioenlalinea",
-     "publicado": "2026-11-30T11:00:31Z",
-     "live": true,
-     "score": 7.89,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "GJPjL_QHPcc",
-     "url": "https://www.youtube.com/watch?v=GJPjL_QHPcc",
-     "titulo": "🔴 SISMOS EN VIVO HOY: M7.4 Estados Unidos y M4.7 Costa Rica • Terremotos 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-11-30T07:13:09Z",
-     "live": true,
-     "score": 4.57,
-     "verificado": false,
-     "embeddable": true
     }
    ]
   },
@@ -73,18 +33,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-11-30T01:54:05Z",
      "live": true,
-     "score": 7.13,
+     "score": 5.91,
      "verificado": false,
      "embeddable": true
     },
     {
-     "id": "gElT_K2Ap44",
-     "url": "https://www.youtube.com/watch?v=gElT_K2Ap44",
+     "id": "W0saA8N-cso",
+     "url": "https://www.youtube.com/watch?v=W0saA8N-cso",
      "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
      "canal": "La Serena Drone",
-     "publicado": "2026-11-29T23:53:37Z",
+     "publicado": "2026-11-30T20:23:27Z",
      "live": true,
-     "score": -3.04,
+     "score": -2.55,
      "verificado": false,
      "embeddable": true
     }
