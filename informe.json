@@ -1,51 +1,51 @@
 {
- "generado": "2026-12-01T20:51:52+00:00",
+ "generado": "2026-12-02T16:40:05+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "21-11-2026",
-  "hasta": "01-12-2026"
+  "desde": "22-11-2026",
+  "hasta": "02-12-2026"
  },
  "totales": {
-  "alertas": 48,
-  "sae": 0,
-  "comunas": 0,
-  "regiones": 11,
+  "alertas": 47,
+  "sae": 1,
+  "comunas": 1,
+  "regiones": 12,
   "por_nivel": {
-   "ATP": 27,
-   "AMARILLA": 17,
-   "ROJA": 4
+   "AMARILLA": 15,
+   "ATP": 26,
+   "ROJA": 6
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    19
-   ],
-   [
-    "crecida de río",
-    11
+    16
    ],
    [
     "evento meteorológico",
-    8
+    9
+   ],
+   [
+    "crecida de río",
+    9
+   ],
+   [
+    "viento",
+    4
    ],
    [
     "marejadas",
     3
    ],
    [
-    "viento",
+    "desborde",
     3
    ],
    [
-    "desborde",
+    "incendio forestal",
     2
    ],
    [
     "nevadas",
-    1
-   ],
-   [
-    "incendio forestal",
     1
    ]
   ]
@@ -57,27 +57,9 @@
     "region": "Atacama",
     "nivel": "AMARILLA",
     "sae": false,
-    "ts": "22-11",
+    "ts": "24-11",
     "comuna_link": "",
     "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "22-11",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Arica y Parinacota",
-    "region": "Arica y Parinacota",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "22-11",
-    "comuna_link": "",
-    "region_link": "arica y parinacota"
    },
    {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
@@ -89,6 +71,15 @@
     "region_link": "magallanes y de la antartica chilena"
    },
    {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "23-11",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
     "lugar": "Región de Antofagasta",
     "region": "Antofagasta",
     "nivel": "ATP",
@@ -96,73 +87,35 @@
     "ts": "25-11",
     "comuna_link": "",
     "region_link": "antofagasta"
-   }
-  ],
-  "crecida de río": [
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "30-11",
-    "comuna_link": "",
-    "region_link": "valparaiso"
    },
    {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "24-11",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Biobío",
-    "region": "Biobío",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "26-11",
-    "comuna_link": "",
-    "region_link": "biobio"
-   },
-   {
-    "lugar": "Región de Tarapacá",
-    "region": "Tarapacá",
+    "lugar": "Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
     "nivel": "ATP",
     "sae": false,
-    "ts": "21-11",
+    "ts": "25-11",
     "comuna_link": "",
-    "region_link": "tarapaca"
-   },
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "26-11",
-    "comuna_link": "",
-    "region_link": "atacama"
+    "region_link": "arica y parinacota"
    }
   ],
   "evento meteorológico": [
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "AMARILLA",
+    "sae": false,
+    "ts": "22-11",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   },
    {
     "lugar": "Región de Antofagasta",
     "region": "Antofagasta",
     "nivel": "AMARILLA",
     "sae": false,
-    "ts": "22-11",
+    "ts": "23-11",
     "comuna_link": "",
     "region_link": "antofagasta"
-   },
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "22-11",
-    "comuna_link": "",
-    "region_link": "valparaiso"
    },
    {
     "lugar": "Región de Metropolitana de Santiago",
@@ -181,6 +134,82 @@
     "ts": "01-12",
     "comuna_link": "",
     "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Biobío",
+    "region": "Biobío",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "02-12",
+    "comuna_link": "",
+    "region_link": "biobio"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "02-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
+   }
+  ],
+  "crecida de río": [
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "24-11",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "30-11",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   },
+   {
+    "lugar": "Región de Biobío",
+    "region": "Biobío",
+    "nivel": "AMARILLA",
+    "sae": false,
+    "ts": "26-11",
+    "comuna_link": "",
+    "region_link": "biobio"
+   },
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "26-11",
+    "comuna_link": "",
+    "region_link": "atacama"
+   }
+  ],
+  "viento": [
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "24-11",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de Ñuble",
+    "region": "Ñuble",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "02-12",
+    "comuna_link": "",
+    "region_link": "nuble"
    }
   ],
   "marejadas": [
@@ -203,17 +232,6 @@
     "region_link": "arica y parinacota"
    }
   ],
-  "viento": [
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "24-11",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   }
-  ],
   "desborde": [
    {
     "lugar": "Región de Coquimbo",
@@ -232,6 +250,35 @@
     "ts": "27-11",
     "comuna_link": "",
     "region_link": "atacama"
+   },
+   {
+    "lugar": "SALAMANCA",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "02-12",
+    "comuna_link": "salamanca",
+    "region_link": "coquimbo"
+   }
+  ],
+  "incendio forestal": [
+   {
+    "lugar": "Región de Los Lagos",
+    "region": "Los Lagos",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "01-12",
+    "comuna_link": "",
+    "region_link": "los lagos"
+   },
+   {
+    "lugar": "Región de Metropolitana de Santiago",
+    "region": "Metropolitana de Santiago",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "29-11",
+    "comuna_link": "",
+    "region_link": "metropolitana de santiago"
    }
   ],
   "nevadas": [
@@ -244,23 +291,12 @@
     "comuna_link": "",
     "region_link": "nuble"
    }
-  ],
-  "incendio forestal": [
-   {
-    "lugar": "Región de Metropolitana de Santiago",
-    "region": "Metropolitana de Santiago",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "29-11",
-    "comuna_link": "",
-    "region_link": "metropolitana de santiago"
-   }
   ]
  },
  "vigentes": {
   "ROJA": 3,
   "AMARILLA": 2,
-  "ATP": 5,
+  "ATP": 8,
   "regiones_roja": [
    "Atacama",
    "Coquimbo",
@@ -269,17 +305,10 @@
  },
  "serie": [
   {
-   "fecha": "2026-11-21",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
-  {
    "fecha": "2026-11-22",
    "ROJA": 0,
-   "AMARILLA": 3,
-   "ATP": 5,
+   "AMARILLA": 1,
+   "ATP": 2,
    "sae": 0
   },
   {
@@ -340,10 +369,17 @@
   },
   {
    "fecha": "2026-12-01",
-   "ROJA": 0,
+   "ROJA": 1,
    "AMARILLA": 1,
    "ATP": 2,
    "sae": 0
+  },
+  {
+   "fecha": "2026-12-02",
+   "ROJA": 1,
+   "AMARILLA": 0,
+   "ATP": 3,
+   "sae": 1
   }
  ],
  "escalamientos": [
@@ -388,8 +424,8 @@
    "pasos": [
     {
      "nivel": "AMARILLA",
-     "ts": "22-11 13:16",
-     "estado": "VIGENTE"
+     "ts": "24-11 00:10",
+     "estado": "CANCELADA"
     },
     {
      "nivel": "ATP",
@@ -421,8 +457,8 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "22-11 13:03",
-     "estado": "VIGENTE"
+     "ts": "23-11 22:00",
+     "estado": "CANCELADA"
     },
     {
      "nivel": "ROJA",
@@ -433,6 +469,51 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "02-12 12:06",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-punta-arenas-y-cabo-de-hornos-por-precipitaciones-2026-12-02-12-08-14"
+  },
+  {
+   "ts": "02-12 10:20",
+   "nivel": "ATP",
+   "lugar": "Región de Biobío",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17"
+  },
+  {
+   "ts": "02-12 13:05",
+   "nivel": "ROJA",
+   "lugar": "SALAMANCA",
+   "tipo": "desborde",
+   "sae": true,
+   "estado": "VIGENTE",
+   "url": "https://t.me/SenapredChile/1708"
+  },
+  {
+   "ts": "02-12 00:15",
+   "nivel": "ATP",
+   "lugar": "Región de Ñuble",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-02-00-18-20"
+  },
+  {
+   "ts": "01-12 22:59",
+   "nivel": "ROJA",
+   "lugar": "Región de Los Lagos",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37"
+  },
   {
    "ts": "01-12 13:32",
    "nivel": "ATP",
@@ -513,51 +594,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-11-24-13-17-30"
-  },
-  {
-   "ts": "29-11 10:23",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Atacama",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-tormentas-electricas-2026-11-28-13-06-22"
-  },
-  {
-   "ts": "29-11 00:26",
-   "nivel": "ATP",
-   "lugar": "Región de Valparaíso",
-   "tipo": "crecida de río",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23"
-  },
-  {
-   "ts": "29-11 00:13",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "crecida de río",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25"
-  },
-  {
-   "ts": "28-11 19:25",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-11-22-17-57-09"
-  },
-  {
-   "ts": "28-11 13:05",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Atacama",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-tormentas-electricas-2026-11-28-13-06-22"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
