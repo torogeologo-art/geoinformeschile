@@ -1,32 +1,21 @@
 {
- "generado": "2026-12-01T20:51:52+00:00",
- "desde": "2026-11-29T20:51:50Z",
+ "generado": "2026-12-02T16:38:59+00:00",
+ "desde": "2026-11-30T16:38:57Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
+  "valparaiso": {
+   "comuna": "Valparaíso",
+   "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "G-v9H2hg9yE",
-     "url": "https://www.youtube.com/watch?v=G-v9H2hg9yE",
-     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
-     "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-11-30T01:54:05Z",
+     "id": "Rn610idRRh8",
+     "url": "https://www.youtube.com/watch?v=Rn610idRRh8",
+     "titulo": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
+     "canal": "Marejadas UV",
+     "publicado": "2026-12-01T22:36:34Z",
      "live": true,
-     "score": 5.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "W0saA8N-cso",
-     "url": "https://www.youtube.com/watch?v=W0saA8N-cso",
-     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
-     "canal": "La Serena Drone",
-     "publicado": "2026-11-30T20:23:27Z",
-     "live": true,
-     "score": -4.04,
+     "score": 6.5,
      "verificado": false,
      "embeddable": true
     }
