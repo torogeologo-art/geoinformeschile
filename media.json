@@ -1,8 +1,66 @@
 {
- "generado": "2026-12-02T16:40:04+00:00",
- "desde": "2026-11-30T16:40:03Z",
+ "generado": "2026-12-03T18:29:06+00:00",
+ "desde": "2026-12-01T18:29:04Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "xLmgv5OcnFY",
+     "url": "https://www.youtube.com/watch?v=xLmgv5OcnFY",
+     "titulo": "PREVIA COPA CHILE🔵🔴COQUIMBO UNIDO v/s UNIVERSIDAD DE CHILE  - SEMIFINAL IDA",
+     "canal": "Pasión Infinita",
+     "publicado": "2026-12-03T16:33:44Z",
+     "live": true,
+     "score": 7.84,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "GnS-VyXZw7o",
+     "url": "https://www.youtube.com/watch?v=GnS-VyXZw7o",
+     "titulo": "🔴 EN VIVO | LA &quot;U&quot; VISITA A COQUIMBO POR SEMIFINALES DE COPA CHILE | COOPERATIVA DEPORTES",
+     "canal": "CooperativaFM",
+     "publicado": "2026-12-03T15:25:10Z",
+     "live": true,
+     "score": 7.74,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "5nxQet-xjVM",
+     "url": "https://www.youtube.com/watch?v=5nxQet-xjVM",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-12-02T01:45:04Z",
+     "live": true,
+     "score": 5.0,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "salamanca": {
+   "comuna": "SALAMANCA",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "7ne9PUKcnNo",
+     "url": "https://www.youtube.com/watch?v=7ne9PUKcnNo",
+     "titulo": "LAMAR A EVACUAR SECTOR BYPASS DE SALAMAMCA POR DESBORDE DEL RIO CHOAPA",
+     "canal": "Radio Guayacan",
+     "publicado": "2026-12-02T16:56:50Z",
+     "live": false,
+     "score": 7.87,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
@@ -15,7 +73,25 @@
      "canal": "Marejadas UV",
      "publicado": "2026-12-01T22:36:34Z",
      "live": true,
-     "score": 6.5,
+     "score": 5.0,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "9YStPLmdddw",
+     "url": "https://www.youtube.com/watch?v=9YStPLmdddw",
+     "titulo": "Transmisión en vivo Sesión Ordinaria N° 73 (03.12.2026) Concejo Municipal de Caldera - Atacama",
+     "canal": "Concejo Municipal Caldera - Atacama",
+     "publicado": "2026-12-03T15:09:08Z",
+     "live": true,
+     "score": 7.72,
      "verificado": false,
      "embeddable": true
     }

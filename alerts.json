@@ -1,13 +1,87 @@
 {
- "generado": "2026-12-02T16:39:52+00:00",
+ "generado": "2026-12-03T18:29:03+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 13,
+ "total_vigentes": 12,
  "alertas": [
+  {
+   "id": "47714fe421f8",
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "titulo": "Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA), se informa sobre un alza de los caudales durante los últimos días en la cuenca alta del río Copiapó, aguas arriba del embalse Lautaro, lo anterior debido al aumento sostenido de las temperaturas. Asimismo, se ha evidenciado un ascenso de la isoterma cero durante los últimos días, favoreciendo los procesos de deshielo en la cordillera, lo que ha generado un aumento de caudal de 13 m³/s en la Estación Pastillo de Tierra Amarilla. Por otra parte, respecto de la interrupción de conectividad en la Ruta C-453 produc",
+   "region": "Atacama",
+   "comunas": [
+    "Tierra Amarilla"
+   ],
+   "estado": "CANCELADA",
+   "ts": "2026-12-03T15:10:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "eb4ec038b54b",
+   "nivel": "ATP",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales",
+   "descripcion": "La Dirección Regional de SENAPRED cancela Alerta Temprana Preventiva regional por amenaza de incendios forestales, con base a la información técnica proporcionada por CONAF, que señala lo siguiente: Término de las variables de riesgo que dieron origen a su declaración.",
+   "region": "Ñuble",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-02T21:57:13.1313-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-02-00-18-20",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "2c57df4c1097",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A654 Probables tormentas eléctricas en cordillera de la región, preferentemente durante la tarde-noche, con precipitaciones aisladas. En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la Provinci",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-02T19:56:54.5454-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-01-13-34-49",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "910186104875",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al incremento del caudal del Río Choapa, se produjo una obstrucción de una bifurcación, generando un socavón hacia el camino y carretera, sector del Bypass. Producto de lo anterior, fue realizada la evacuación preventiva del sector Bypass siendo refo",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-02T19:35:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "bbb2f8b08acc",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Amarilla para la Región de La Araucanía por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA206-1 Evento de altas temperaturas extremas en zonas valle y precordillera (31-34°C). 02-12 04-12 Abrir Aquí En consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. Con la declaración de esta alerta se a",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-02T17:22:48.4848-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-la-araucania-por-calor-intenso-2026-12-02-17-24-35",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "d20f71c602b3",
    "nivel": "ROJA",
@@ -55,20 +129,6 @@
    "regiones_extra": []
   },
   {
-   "id": "4de1739732a4",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales",
-   "descripcion": "La Dirección Regional de SENAPRED declara Alerta Temprana Preventiva regional por amenaza de incendios forestales con base en el informe de alerta técnica emitido por la Dirección Regional de CONAF, que señala lo siguiente: Justificación general: Aumento de la probabilidad de generación y propagación de incendios forestales. Justificación específica: Pronóstico de vientos de dirección este (raco, puelche), con velocidades entre 40 y 60 km/h y rachas máximas de hasta 70 km/h, para el miércoles 02 de diciembre en sectores de cordillera y precordillera, junto con temperaturas máximas que alcanzar",
-   "region": "Ñuble",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-02T00:15:56.5656-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-02-00-18-20",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "876e08e470cf",
    "nivel": "ROJA",
    "tipo": "incendio forestal",
@@ -81,22 +141,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "6e5bbc2e3ca5",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A654 Probables tormentas eléctricas en cordillera de la región, preferentemente durante la tarde-noche, con precipitaciones aisladas. 01-12 01-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota declara Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna de Camar",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-01T13:32:51.5151-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-01-13-34-49",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "626d761de955",
@@ -329,20 +373,6 @@
    "regiones_extra": []
   },
   {
-   "id": "c27d18ee1a39",
-   "nivel": "AMARILLA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) , se informa que los caudales de la cuenca alta del río Copiapó, aguas arriba del embalse Lautaro, presenta una tendencia a la estabilización. No obstante, los caudales continúan elevados para la época del año, sin descartarse leves incrementos durante los próximos días y mayores caudales durante los próximos meses, conforme a la evolución de las condiciones hidrometeorológicas de la temporada de deshielo 2026–2027. En base con la información publicada por la Junta de Vigilancia del Río Copiapó y sus afluentes,",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-11-25T22:30:55.5555-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "2ae38785590b",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -357,20 +387,6 @@
    "regiones_extra": [
     "Parinacota"
    ]
-  },
-  {
-   "id": "04472a887e87",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo, tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Monte Patria Se mantiene afectación por turbiedad del agua en los Sistemas Sanitarios Rurales (SSR) de Chañaral de Carén, Pulpica, Las Ramadas, Pejerrey y Vado Hondo. Personal municipal instalo copas estacionarias con una capacidad de 4.800 litros, además de el apoyo",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "EXPIRADA",
-   "ts": "2026-11-25T13:09:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "696e5b847371",
@@ -1344,36 +1360,6 @@
    "regiones_extra": []
   },
   {
-   "id": "efe3dbfb785e",
-   "nivel": "ATP",
-   "tipo": "otros",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Arica y Parinacota por evento zoosanitario",
-   "descripcion": "De acuerdo con los antecedentes proporcionados por el Servicio Agrícola y Ganadero (SAG) , sobre la confirmación del primer caso de influenza aviar de alta patogenicidad (H5N1) presente en aves silvestres, encontradas la Región de Arica y Parinacota, lo cual prevé un peligro zoosanitario para el resto de la región. Lo establecido en Resolución Exenta N° 521/2026 “Declara Emergencia Zoosanitaria en la Región de Arica y Parinacota y Activa Sistema Nacional de Emergencia del Servicio Agrícola y Ganadero”, la cual resuelve la Declaración de Emergencia Zoosanitaria por detección del virus “influenc",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-02T18:08:38.3838-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-arica-y-parinacota-por-evento-zoosanitario-2026-06-03-13-37-19",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
-  },
-  {
-   "id": "5b3b79f9d1c1",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región Metropolitana por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la región, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Aviso A591-5 Probables tormentas eléctricas asociadas con probabilidad de granizos en valle, precordillera y cordillera. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional Metropolitana, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva Regional por evento meteorológico, que se man",
-   "region": "Metropolitana de Santiago",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-02T15:20:19.1919-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-10-26-09-22-57",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "ab036cbdb38c",
    "nivel": "ROJA",
    "tipo": "crecida de río",
@@ -1918,7 +1904,7 @@
    "comunas": [
     "Tierra Amarilla"
    ],
-   "estado": "EXPIRADA",
+   "estado": "CANCELADA",
    "ts": "2026-08-12T13:24:27+00:00",
    "url": "https://t.me/SenapredChile/1517",
    "origen": "telegram",
@@ -3199,7 +3185,7 @@
    "comunas": [
     "Tierra Amarilla"
    ],
-   "estado": "EXPIRADA",
+   "estado": "CANCELADA",
    "ts": "2026-07-18T23:36:30+00:00",
    "url": "https://t.me/SenapredChile/1339",
    "origen": "telegram",
