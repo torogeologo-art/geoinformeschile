@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T16:40:02+00:00",
+ "generado": "2026-12-04T18:53:14+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -81,6 +81,13 @@
    "comuna": "Salamanca",
    "noticias": [
     {
+     "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde - Radio Montecarlo",
+     "medio": "Radio Montecarlo",
+     "fecha": "2026-12-03T04:35:55+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWEwanhhRXlZajNldXp3TXdmS091MXNEblBtbEpJWTJPS2pEb2t3akpxUlNSM080UzhQXzM0YXkxMWFiMU9GODAtaDVyYlo4d2hON0g1MUR1UjZHQkVKckR1S2JsdHZjdFdpOFN0WnRTRzZMZE1tSXFHQm5MWDJpZGFZZGJudUxBaTBpSXktZ3d6OGFnbFVrbWZIdmVOd1FVWjV5dzhyZmxwT2dGd2lZN2V3VU9Fc1pNTndHcXBMQ09wZ21BMjNlaU5aWEVrMUNqcTRiVWFOb1BsS1ZyQ0d3Q0wwZmNiYUptdWc?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Senapred ordena evacuar sector de Salamanca por desborde del río Choapa: activan alerta SAE - Radio Agricultura",
      "medio": "Radio Agricultura",
      "fecha": "2026-12-02T15:58:27+00:00",
@@ -141,13 +148,6 @@
      "medio": "Mi Radio",
      "fecha": "2026-11-30T22:24:13+00:00",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONzBvMlZ6V3B1QXVwNzFOdG5WRHBzQXExLXpmTHc1c1JaVE9tdVFXdFBSeXpRR21Oa3l4eE1aX1h3cXJ2Z1hFUVNmWkNWQVAtdjN3MnZwOWhJdG5QbE1qRFp6WDBOUTc2d2Fnb1NHX2t4dFlucjZhSTBLdlM3SUJQaHRlVFRHZERtTjBROFRGcGFSOW1IWmw0c2dWaFFxVU5ZLWxrOFhiT3dFeVhwb3NKdWlsQW1hRktQWW1pNE5zVlJYTGVvOTBJWDBpem8wdzBlbUp3?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Salamanca e Illapel enfrentan crecidas y desbordes: Alerta Roja se mantiene en siete comunas de la Región de Coquimbo - David Noticias",
-     "medio": "David Noticias",
-     "fecha": "2026-11-23T12:33:14+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWlpRzNlbnZJQVhIMXhNMVdMWE9PbjIydC1oODg2YlJsbFotNGZzNE5qX2NFV0xjbUEyeUZ1cjRDbkJZaG9ZXzBkVnkwal9ST3hlanpPVkFsOUhYRWFXbTZIajUxbE1GYzdpMTA2X0hibFM3Mm8xN0poMjR0Z1NzczRxXzZRNGprbkE3X08xQlQ2SGZqeUlSTFZEZnIyQTV6SmpZQW14LXkyQVBDREhEWmtmdy00ZXJxZ2h6ZkFmOFB3Qk1SdFdSd1FVWUcyZUJNUEwxM09yVEtjLTdXNF9z?oc=5",
      "sector": null
     }
    ]
@@ -231,73 +231,73 @@
    "comuna": "Tierra Amarilla",
    "noticias": [
     {
-     "titulo": "MOP fortalece monitoreo de crecidas en quebrada Paipote y Río Copiapó con nuevos sensores radar - Radio Maray",
-     "medio": "Radio Maray",
-     "fecha": "2026-08-31T22:13:16+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR0w1cVlrMjJJelpjSkZ2bTd0R24tVFlUOUpIYlc3ekFlWWZXdk1HazAyN0QzUTJEYjhxRHFka1duSzhzMTRSbmhNOWJzbFRhaTQ5WmYzLVh3UE9KZHprSmowQnpUVEVRYm1zek9CNHJJd19wN2lLV1hVdXlWTjFKQkpNVFdZc0QtQkhtYzdZTG1ZLXhqMnN0cGRKS09mQW4xSFYteTA0SEJzYW5GX3dtM0ZWRVVOT0FxVjVaeXg3U0lmN3ZKNWpET1RwZ3lzSnpvSmYzQmZzbmR5Zw?oc=5",
+     "titulo": "Sin lluvias, pero con riesgo de inundaciones: Refuerzan monitoreo de ríos en Tierra Amarilla ante deshielos cordilleranos - El Quehaydecierto",
+     "medio": "El Quehaydecierto",
+     "fecha": "2026-12-04T11:49:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZDRSWXdsNWprUDJDUXA4N3R0M1FVa2NjRlA1YUR0b1d3a1B5XzZqWjNUZUplMzMzMDktalVZd0YxTGhIMTFra2lGblNBU0xGeEx1dkRnRjd5eTdocVJfajdad01LNjhCRzV0a0JuelpBdVBIN3ZIdmtlMFM0bC1rMkgxX2g1U1VyVkN3Tkh6SnBITmlGNDU5bGZIMzNuVnZ3R1VQc0ZXbW50RFh3eHQ5cFBSM2V5Z0cxa0lvQXpzSGpYc3BrdnpZQW1SanE?oc=5",
      "sector": null
     },
     {
-     "titulo": "Alerta Amarilla por crecida de ríos Perquilauquén y Chillán: activan monitoreo y recursos de emergencia - Portal Agro Chile",
-     "medio": "Portal Agro Chile",
-     "fecha": "2026-08-27T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQUpzUVMxcjFMQUw0XzA0ZV82a1pxaE9oODUzQkUxN3g4VFg1U3h5NkJNVVk4dmhZQVkzQmkwc3gyUmEtX2ZKUmpPQlo5U1ZlVExWUnVVbGxRTEpvdXdwc21hY1NOS0lqbEI4bl9BektaeHBPOWF0ZkhydmRlRG9yRmFMT0Nzd3VwNnhYZmdpUnZvcnJvaU9ibEdBV3dQNHlXU1hCQzlmYkw3YU5hMVp4NTV4X3F5ckhuYlV6eDFraktldzVLTEg4WWtHd0pKV3FCSlM3aXJPbFJFMlczd1E?oc=5",
+     "titulo": "Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde - Medio digital El Zorro Nortino",
+     "medio": "Medio digital El Zorro Nortino",
+     "fecha": "2026-12-03T19:14:28+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS2llenpya0lwekl6MjJBaGtpOW93QXlKengwdmUtZjkwSE9fLW5jSmZUenFjR1ZmQXF1WlhlLUh6UEttVE5YSHBCaU15QnhoZ21NaGw0MlBJQXpWOFBTUTVsM19VRVRmaDltR1ZZczRlMGFzbE51cEY5Zl9IeHA2SlFobGF0Tnp5ZWE2dlFKY0tfSlJmUjRQQlBTNlJmbFNqanlpLXN1VTVhUVRKMlVaSHZGYjVwY0NDZ3ZjRHNMLVFLOXM0Q0VkaTd6RUFRYkRGTHh1ZDcwZVlQMTVDNzNyWnZZQkRyUzQ?oc=5",
      "sector": null
     },
     {
-     "titulo": "Municipio intervino el río Copiapó para evitar un riesgo y ahora enfrenta una fiscalización - elquehaydecierto.cl",
-     "medio": "elquehaydecierto.cl",
-     "fecha": "2026-08-18T16:47:58+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1hjOW9zVVpMRmhKZTZoS3JDcllMOWpaVm1KYnBYYlRsdkFYd09sbHFYb0lRLUlqRENBU25GRW5jTWNYWGFBLU1EYy15RDR3YVM0SU55SlhmMmVxN1VLWjZheEpGTGJVSTFSbnA4d0VhbFhhRjN2RFF3T0NFWldPV1k2Qk16a2VQUXd4ejBDYjk5SXQwSURzalhubDloanBPczhhQUtCbnBsMDM0NGFHSmtBak96YzduQ2dod0hXMGF5VXhVOWlyd1lWQTA?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Polémica por fiscalización en Tierra Amarilla: ¿Falla municipal o negligencia de infraestructura en el río Copiapó? - Diario Chañarcillo",
-     "medio": "Diario Chañarcillo",
-     "fecha": "2026-08-18T14:02:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYVJ1Yl9IYWZneXJiSFFmZkRja09NUVY3VVB3VkQ1ekhMeW80VG1ZTkJCOC0wT1BEMjFJNUxrcUFRdjZ4elB1dEZ6SWpFVHd5dDVES0k5cVFkUEhOTWUwNklNWXRUaFNXeG5oRmw1UWxsTWNrMlJHYkhnZUFQVjlRM0NkUXFnQXJNU1VhN2o2NkdYRzJsU3VXX3ZrMXlMaWRMQnhnT05IaUlGS0ExaGVGbTZscHJfUWdrNnRYVElKb3ZsODh3cEl3Q2J2TGxOaTVYSGFfdU4zUQ?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Controversia por fiscalización en Tierra Amarilla: ¿Falla municipal o negligencia en la infraestructura del río Copiapó? - urgente.cl",
-     "medio": "urgente.cl",
-     "fecha": "2026-08-17T16:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV1czSm1mT2tvSFZkeU9DdFpmQl9vaGRyRVVMY0NfbVpFa1hWRUx0c0VpclVEd2VNb3dscDNYZllUcnNKcG9PQXRKMzF2WDQ3MmhOOElrVk9TNXMxOWljcF9yX2Vrb2pwbjE2X3ZFbWR6LXNyeVVabnRNNVBXTVRkMHVWR3pKLS1GdHJld19fMGtGY0FrUzlReWptQWhFZjRTbkRTWnFsNEZIem4zZ0VNVWluOFlXNTNTV2Z4NVV4WWhsR2x1em55SXRWbGFScXpnR0w5UWV5b09ZVzR6?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Tierra Amarilla sigue con caminos cortados y sectores sin servicios: nuevas lluvias podrían complicar el despeje - NOSTÁLGICA cl",
+     "titulo": "Tierra Amarilla pasa a Alerta Amarilla tras superar aislamiento por desborde del río Pulido - NOSTÁLGICA cl",
      "medio": "NOSTÁLGICA cl",
-     "fecha": "2026-08-16T00:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWpEMXI5UkpCdklBWTE1QVJqdnp2YTR6emdtMTN3SDFpT1REall6WFRuZzhudVZRSTREd1ZwNWU5ZWY5Z1RtT29WbHBELWsyYnQzLV9CbUgyM0pRU1VPUmN4a1R2V0ZFX2IyUWtTdEhVZS1rNVVlekwwdllsTnVfNDQ3Tzkza1UyYmczY3RFMTQwRHR1bVgwQXM4ZjlBMDFHR2xaVFNYOVRyU1ZMdWxIWFNtUUdvM29IU3NVTktISUtUUEllbHJlWlc1ZGVGZUFMSHpQRQ?oc=5",
+     "fecha": "2026-12-03T19:07:24+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUEM2RW1KMHEzazBzQ3NfQTJBR0l3UVRxakZaTnJCUENnWWc3V21pMjlwVThxbElyWWF4TktXazJQUlpfeHBYZVozWXNTZ1VxdldQMkVERTU5clhWYUtnazNVc3dsZTFNcFBQV2FZYW5IY2JUNEVFMUY4bXBUS3FtNjRsbHpkdjJPM09fTHNndmItd1paVjlVOGlFcDF2YS1JUFpTMm9tVV85ejhMekQxUC0zbFFkQ1FCUEE?oc=5",
      "sector": null
     },
     {
-     "titulo": "Tierra Amarilla: las diferencias detrás de la fiscalización de la DGA a obras preventivas en el río Copiapó - NOSTÁLGICA cl",
-     "medio": "NOSTÁLGICA cl",
-     "fecha": "2026-08-14T21:03:30+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUwtRTNhalNGUjdESUxxNGgtbHAyaHVhX2d6SVRLYml5N2hfSFZqcnp0eVdKaFQ3R0JfUnlHU2pZOWdzeC1wSVIyMXdxbmplbjFaYTJyMzg4TWtGbExFdHRCWm9TVWZkZXA5OG1YZUNkaEgzM0RmcWdpek96eTRPRFlUN3FoWjM5N1E4dWFWY1B1bW5HalhSMWhjU180SWRXd3BzNlp4ckRKRE1oWnBHV3dPZlRPdmdaY3VuWjdZR3hfb3lQLTVjWS1udGNZZw?oc=5",
+     "titulo": "Senapred declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde - VLN Radio",
+     "medio": "VLN Radio",
+     "fecha": "2026-12-03T18:16:07+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQd0FPUkoxS1BudjVKNUh5ZEdHblZYQUtYeVFRLWRhUHlvRnM5ZzhBcDM4RERKcTEwR0U5OElJbEpHUUVCek5Tbk9Gd1NkWFFISFFQSjQxaFEtSkZQZkhsUEl1RlRMM2lqcWtBSjNWU25YNE5iTXJGVWtHNHkxNGlKczBfYUkxYmd3MjEyb2s2ME95TFdXYU1LNGNEOGxYVVVMR3NBVHludDRuMlJ5b0xHcUhNS1FoMUlTS3pKYk1IelZtM0lvREpxSm1xektvTDRmNnA1MVVkd2U0aHpvbERBWTV4NmwweUdxOE10bTFzYXRlRUwxSDNUa0pUZ2RxNHpsSEk0Z2lIeEhLRnJ1bFA0LVVtNFlSdTA?oc=5",
      "sector": null
     },
     {
-     "titulo": "Ministerio de Obras Públicas responde a alcalde de Tierra Amarilla por fiscalización en río Copiapó - FM Plus",
-     "medio": "FM Plus",
-     "fecha": "2026-08-14T20:16:25+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0MySnU0NC0wZW1wZkRGUVVZYjBDUnpTLUpPV0pONlBVVW0tV0t1dXJCWUlTdnd2Slk2QUl0REx3ajZDVzVmT090LUcwVXo0OWxGTmZzcmEyTEVIUzZRdUR1V2phUXZmZmtyQ3Jyd2dxN1VnWGJnYmNXajN5VlRQdlM3QklmY2xLY05lV1NmdXhQZVNCemxoT2hFbzRjQzRWV3h3VnFydFlacWc3QWtJekJMdmpPOFo1Q1hMNjgtM3VwQkxaaUdXZENMaw?oc=5",
+     "titulo": "Declaran alerta roja en Tierra Amarilla por desborde de río - 24horas",
+     "medio": "24horas",
+     "fecha": "2026-12-03T17:55:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzZQOGRZRVN4WHlydWtrOW1VZ3NzYnFFRk1PUGFHSkJCNnRKelczSlM1N1EtOWJVSTIyTm9nVEMzM1VsS0dZaDdiMnVoNlN2VkI1bjJyYW5FeUFXbjlvVm9CQmoySnFvQk9EME9YLXBuWGcyZTBjNEFvLU5jWUg5ZnlyLW9NS0JXcXJGZzVhaGpDUk85azVlbmRUX2NyR2NfNENiMG9fOHJ1QkhqRFYw0gG0AUFVX3lxTFB5endsS3ZiRWRZVlBZTjR2NU01cExxajlsN0M2dFlncUdBam9EWUpCUDk5R2JYTTNtazR1QS1feC1mdzljbkxlN0Y4eVlpQ2phVWlrQUt2V3RaMmVjck5Xa1V4WVRER0IwTVFZOW5iX3B3MnRfWEJkcHVRNzMwcXhhVzcyTWlLYk1NSUZFSW1BSU93bXlNU2xaTXVvbTBXVjJqTFREVEJJY004T2I3cGp5aTQ2Xw?oc=5",
      "sector": null
     },
     {
-     "titulo": "Inconsistencias e “información proporcionada por seremi MOP”: Qué hay tras la fiscalización de la DGA a Obras preventivas en río de Tierra Amarilla - Atacama Noticias",
-     "medio": "Atacama Noticias",
-     "fecha": "2026-08-14T17:42:57+00:00",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSWh6SFZheVpiSEFVdUxWUGlBdzYyWHpGSERjaEtwNDZ2ZXBhM1JhUGhmZExsOHhXMUttbVpnT0UzYmsxQmg5Yzc1NXQ1ZlhORW1YSXFTMkpuOXU0enMzTnEwbXBId0VIYkRqV09HRWpNdF9hMHN6STlKTUIzYnMycGZVZlVzM2FmcHFBcU4xQS1MZ2dFUjBFVmhGOFhka1FYbXl4ZFRYMWtEamRHU3dwNWtvN01ma1pCSUhkekEyamlNWnBCS05oSHJMM0pPOE9LZEg0bVpTUER2MWctR2d2WFpsSm9qVWRMQTVLY0dxMjBZQzNzYWhzR3VEYWxSbE9rM0tMaGpWRGgyRXltTjJuZkZ6QjA4dw?oc=5",
+     "titulo": "Nueve comunas en alerta roja en Atacama y Coquimbo: deshielos mantienen bajo vigilancia valles del norte minero de Chile - Madero CL",
+     "medio": "Madero CL",
+     "fecha": "2026-12-03T13:10:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1FNV2JEc3hUcVlMcTh4b0pRaWRXLV9nT2JicTdwVFdFSTFTc1dYSkp3M2NkRjJXMExSblltZVJpbkVEQl80M08zN25mbHMzYnRDcFRxM05GZXJMNXpZWVNhNVNWMzViemNEbUs3TWkzcnZKdkFfbnAxdHBNNHE2aUZ1U0JVZUlrMjdPV0lVRjRDdGVRalZYVHpMb1dHZURyZFphclFuVTJkbm45dWUwUzBkMWdTYkpaZlFtQlM4VzMyS0QtVmlHcHNn?oc=5",
      "sector": null
     },
     {
-     "titulo": "“Más vale prevenir que lamentar”: alcalde Zuñiga tras activación de quebradas y rutas cortadas en Tierra Amarilla - Diario Chañarcillo",
-     "medio": "Diario Chañarcillo",
-     "fecha": "2026-08-13T14:35:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcm81MGNZd3lIRHdSNGxERUJzS0lVZHpfckswWUpPWHhSTkNkbHM0SXhMNjcxSkNCTGx0N2FZWDVJdERjMHRlb3Z4bVZyY2Nzd3hacWptUmlUckE2TlRXb3hoRG5FNFh0TTljdTZhTl9QempFaDV5eGttVnN5X0xZTkxYM3dYRnFuZmxkLWZTWUFJNWlyZ09XbU1wWWN5bTJnTTVmMFlwVFpvZ3kyOEhLanlvQVk4aE81eWpEVkpyOTQ4cXpDd0FwTnJKeUtDZ3d4NWl4YQ?oc=5",
+     "titulo": "Autoridades verifican conectividad en la Ruta C-345 en Tierra Amarilla tras reporte por desborde de canal - Radio Candelaria",
+     "medio": "Radio Candelaria",
+     "fecha": "2026-12-03T13:04:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYy1zYnhBN0VYU2lEbXJMN3p4NnJrdGtrT0x2VjQ1Nl9LaHNtdW5WQ2tveG4xMTlVV2Ixc3F2aTBBTnlxeVh6TDFRY1pHRjU2Y3o0QnNUOXl3V0g5WjlMbUxkby15OHFMRlFwZkplcVNORHlzb2tnaHdBYUJGUnVzZUtIRjM0akFFUnBDRkJJZG5sYWh4X09TZ3hxVm9WcFNGdndPaWhhd2pDbXM?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Alerta Roja en Tierra Amarilla por desborde fluvial que deja personas aisladas - Enfoque Digital TV",
+     "medio": "Enfoque Digital TV",
+     "fecha": "2026-12-03T00:54:27+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHRYZEhpV3hMbkZRV05CN2N1QXZRZkU5azVYSGYtSkZiRVNfRXdqbFVWTVRTaThKV1ItVHB3QkJ4ZnZYOGc1cXZra0xydnhqMWk0WHh0ZFBZU2VBMnRWYkt6SEVoMklJRlZjV2lMcGJObVhSYmR6dGlIajVDWEIzbHhUSWwyZTNJeE1tSVZDZ0JHektvMXhJaGpZYnBCNnlXYXoxM0MwcXQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Declaran Alerta Roja en Tierra Amarilla por desborde del río Pulido: 20 personas aisladas y cuatro viviendas dañadas - Madero CL",
+     "medio": "Madero CL",
+     "fecha": "2026-12-03T00:36:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0tydHpJclp5UTBIZkxZWTJ1SXRRU3JYcmVFb1NpU2pHVTRGZTd0bURGeEdWS3hXVGJCTGRUdHZyR0RHdU9XcVdfeWpSWDhJRWN3LUg5MXk1MkdYRVh2OWkxU0s0eURxMnpQSEhPUWFWNmxraEZnd01oZVBENmpMYnpaTGVCQ29yRER1OUZ0SFBDX01KRHp0OEQ2RGJ0bkRNZWpaQUR0UEwtRnpEMGZOeDBOTDBoQnJMZlV0OFhlRjZLWWMxbWxpYWxpbGRsSGM?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Senapred declara alerta roja en Tierra Amarilla por desborde de río: Hay 20 personas aisladas - CNN Chile",
+     "medio": "CNN Chile",
+     "fecha": "2026-12-03T00:10:55+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSTRFRHJmeWJMQTdYbTk2T2ZUWVVfUWVUcWlVWWxOV3VqRlpDQmFaS0ctZ1UwR28zZFV1UUN4TVE4RmRwU0N0NktRMkotSWlRVkVvdGxNZWFtZ280aFJTQV9ON2ZLOFlVcFB3V3phdjRCRWYyblNaOFZtRGw3QTgzS0dtSWZYZ0NTN1B4Tm5tQnlWdnZzWXBuWjhPWFFZTXhXN1ZmNjlXdWl1clMwM3hlSnFqdFRLWnJsTzZoN0dPMTE?oc=5",
      "sector": null
     }
    ]
@@ -1225,6 +1225,27 @@
    "comuna": "Vicuña",
    "noticias": [
     {
+     "titulo": "Deshielos siguen generando aislamientos, cortes de rutas y problemas en APRs en distintos puntos - El Día",
+     "medio": "El Día",
+     "fecha": "2026-12-03T23:14:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFZjWkNVVU11OVNJOWROdWhpOXdNYVAtQ2FBZF91eTM2bTBTZ0lXMDZQTkljcFB2RmRObG9KRExESlFSMWd2ckVxM2ttSGVteE1RX2hmMmM3U1B0QzVaNUJfcWxnOTJCREFSVUdVOVRMamFodlYtUHBqNTJPaTh2ZU84VUdJcHhLMFJ3MWlfNG9UVE4xdWdNeDc0dGRXZGszNE5NNFZzY0RxQXQwN2FQSF9aMk0wLUdQWkh4VVpWRE9jUVBHYVM2bkJlMjhpQkVXVWVNRlVicFJDbUhRN19GSWpMVQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Rescatan a una madre con su bebé de siete meses y a otra persona que llevaba días atrapada tras crecida de río en Rivadavia - Mi Radio",
+     "medio": "Mi Radio",
+     "fecha": "2026-12-03T18:11:44+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUZRdnlRaV9MeXZBc1dBZlZpYUJZbHM4TjBHb3ZNZnd3dTZpbUpMU1dkcnoxUlROa3EtRlFCZm1RM3VTN2ZtbzVyMmxQV2pxMmJrZXdiRlc4NXg4RGJpSENfNjZuam4wd0ZHU2xkUF81VnE1ODl3TlJHdlhWX29LVkhhWG9JeU8zeEVjZjRn?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Región de Coquimbo bajo alerta por crecidas de ríos: siete comunas en alerta roja y ocho en amarilla - Mi Radio",
+     "medio": "Mi Radio",
+     "fecha": "2026-12-03T16:39:03+00:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LQk9CNkRvTVVRakt2Z25xRUo5ZDN4RUJfV0J5SER5Um4zaEZiVTF6eWc0LWJVdHBYVTRBbWlDLXpVX1lwUVVqa2lEM1R2aHQ4ZHJ0TW9ESWVtT2c0SzNQY3hidXhpLWJTWGlydHpmcXpIOVd2UGpWYk1KTzBYQQ?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Carabineros rescata a hombre desde el río Elqui en medio de la alerta por crecida del caudal - Elquiglobal",
      "medio": "Elquiglobal",
      "fecha": "2026-11-20T19:53:48+00:00",
@@ -1236,6 +1257,20 @@
      "medio": "ADN Radio",
      "fecha": "2026-11-20T10:30:47+00:00",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVnpqOEpNdG5yZXhrNmdNazBxYWh5b3FuNHFZOXFtZmxVNmswX203aFdYVmFDcE4yTHFYTjlTV1c2Wk5RcGJja1l5M3NQTGNqb2psbWNaSGFMLWVfMV9zVVFOQUxZOVQ3dmZlTzFvMjRLelkxdU1pU3JRS1VWNjhoaXlaLTZRYnhUWFhDbG15ZlNBX0lEN0diWm9xX0I0NnUzUkpKMENyMW9JR00tVUd4MFNzRVpGNUtTbmgxYVZnQk0tREJ4QnhzWm1MZGVFTGMxSW4wNTdIVy01a0lPS3BtdGtaeFlaMk3SAfsBQVVfeXFMTlRLcWR1MGt3RjNuQWd1U0U2NjBqd18zRG90bW01bHNRR2lfOWJZa2ZVNGprQ3VjNmswbjBEa0J3blVsUjdlSElPekx5Nm1nZVRvd25RaWk0dnoxTHVTRjRoN25LbzJVUWhwcEhJZG13ZEwtUGJNMlNLM2I3YjVTTWk3RXg3SmZ6XzhfdzZZcnhrX3NfTHlCREViZUltaXJFTWxLZ3hUenpLejBiQlNiNjZHQ2xMTlh0ZHFLYXdxdGlwZjZtQkxQN2JDdE5yR01oRmg5RDRhaC0zN2FJaWR0LUV2Z1R1ZS1hRUxTLU5Oa1dVbjY2ZFI4eEVNZFU?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Emergencia en el norte de Chile se agrava: más de 2 mil personas aisladas y 36 viviendas dañadas por crecidas de ríos - ADN Radio",
+     "medio": "ADN Radio",
+     "fecha": "2026-11-20T08:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVnpqOEpNdG5yZXhrNmdNazBxYWh5b3FuNHFZOXFtZmxVNmswX203aFdYVmFDcE4yTHFYTjlTV1c2Wk5RcGJja1l5M3NQTGNqb2psbWNaSGFMLWVfMV9zVVFOQUxZOVQ3dmZlTzFvMjRLelkxdU1pU3JRS1VWNjhoaXlaLTZRYnhUWFhDbG15ZlNBX0lEN0diWm9xX0I0NnUzUkpKMENyMW9JR00tVUd4MFNzRVpGNUtTbmgxYVZnQk0tREJ4QnhzWm1MZGVFTGMxSW4wNTdIVy01a0lPS3BtdGtaeFlaMk0?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Crecidas de ríos provocan emergencia en Atacama y Coquimbo - https://estapasando.cl/",
+     "medio": "https://estapasando.cl/",
+     "fecha": "2026-11-19T08:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRm9URWoxZEliaDNJdHhvOUFaSjlaSEJoeGZGVE5wNDV4Tl8yUWxOcENoeHNwZ3EzYjRpMVFxSV8yU21QdnFCN0cyMHpaUkphODBJT0didC1JUlZGeTh3YTV0VUphOFhVT0w0LV9fYi0tWkRXeklNLVc4WWxicjM4eW4zWjlsUVRaLUduWWhtTjQxamxtaHc?oc=5",
      "sector": null
     },
     {
@@ -1257,41 +1292,6 @@
      "medio": "Mi Radio",
      "fecha": "2026-11-15T21:39:45+00:00",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdWxZWmpYLWZMMDM3cDBPTlBfT3VYSV9EazZQOHJjTGpoOVVzQTQta0Y2S0VhaldSOU0teEkySTFPbUNKRzh1OUxQV2NId2xEbnpGWE5XaGNPem1jNkxQb1NycTBCb3ZBa0t6MDBnTUp5WGRwU09TcEhWamZNRG44TjdJZXFfTENDVGdoZjk5aVNtVC1Dc2lST1pSTUtEUGs5ZXNKMS12Z2dIY0VBM1VfVGNTdFJVUjZhcWlHbnVEaTNWNTZhdEdaZkdhTkR4YU8zUG9hR180aWJCVzY0ZENwWW5ndXZadw?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Se mantiene Alerta Roja en siete comunas de la región por desbordes y crecidas de ríos - Mi Radio",
-     "medio": "Mi Radio",
-     "fecha": "2026-11-15T14:42:35+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajBMbmZBU2JIS1ZpUjRwTUZRMVZSUzNhdTlfMFIyTVNLY0VySmhHcHpTSkluVUtGSlh6aUdOQjlZN3FWT2tfWVRFNkpSamtzOTlGMlJSRUlrZjNZcEZ5bWI4R09Cb1ZSMWpiemk1WW10a3JDNWowT2JsZmcxNFB2LU9xVTdqdUxxSXNXZ0hXUFl1M0lreVhxVVlqczJ4NU0yMVNUOElQZjh4UVc1dk1ldUQxcC1hVHlTeExzci12eTk?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Deshielo en Chile provoca grandes inundaciones - teleSUR",
-     "medio": "teleSUR",
-     "fecha": "2026-11-15T10:36:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhNERQV0doV0pnSzgybnRpTnNvU0lIUkxuSTNYUW8xa0FjQkJZQzFqQ2ExcDVmS3BJNHNjWmNkTF8tTjRMUmRaTUVRS2puTnZ0czZFcmdrOWtSWEczRHhrbVpBVmhyeFRUbW9mUEs4SHh0SkpKODdvaERR?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Vicuña despliega maquinaria para contener crecida de ríos por deshielo - laconexion.cl",
-     "medio": "laconexion.cl",
-     "fecha": "2026-11-14T20:06:50+00:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkJpX1JHdHdLTk1fZ2wwQmZUY3VfaHpLTVkxS2NJQWpzQU1HZ0R6RUZUYTlUSl8zRE9oYVJMazhENVFtcmNEdkZIdXk4Z3RoOERlZXd2NlRremU1cVZJbzJzX0NKQ0VOcnJqMWpEZC0tX1dtbGtQTEtyNDdIWXlmNlI4WWl6WFFJaUFCaVpLTXZxdGZsQTNWMA?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Preocupación en Varillar por fuerte crecida del Río Turbio: vecinos alertan por aumento del caudal y falta de apoyo especializado - Mi Radio",
-     "medio": "Mi Radio",
-     "fecha": "2026-11-14T19:53:38+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaHR6MEFXcFhOTUdhNHZwX2Q2RVdybjF4Wml1d1drUU9TQVhiZkItWWRVX0R4ZWtBWTAyRVZPNWRpbThIcWJXVVppS3JTclRZS2YyMVcyRkxmUTJJQ1ZtVXFLYUNRMy0wSFlKMmtZY28wNllNcWFiaVh3emNzdFJ2RC1ibmt3YlgyOUtKMW5tWFRmVUpRYjhQam9mM0xjUlNKWW1xT0hWZ2RyUVBuX3lvd2l0Tk5jQ3FSQ09pRklCdFhjdW1RNW1rM2xkVU1SNzNGN2pMUDE0MVNXSjlYWTRQbU5tQm9UbElnMkhUQUV5VDZEOEcwR3FGSQ?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Alerta roja en siete comunas de Coquimbo: reportan viviendas inundadas y familias aisladas por crecida de ríos - Teletrece",
-     "medio": "Teletrece",
-     "fecha": "2026-11-14T19:35:44+00:00",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjlWc2ZjZ190UEQwcFFQTmtnbXNOYTlIV0FNSmlmU2xULUUxdFpfaDlwVk5DRXhIclVaMktidDJQWGVYeGQ1bEtXdmRUUHVLX041YlIwSkFUWmg3TmpiQTZvcU4yWUF5OUx6ck1BMWNHV21ZMERUbTd6RlNpLWlNY2pZOU5sczRadU9neDRxYnVDSGFQZFdZc3RUTlk0dWlyWGRqS3lCYmM5Rms1SUhXZ204QXhwd3JnMzZhU0sxWlV0Z2lU?oc=5",
      "sector": null
     }
    ]
@@ -4502,6 +4502,53 @@
    "comuna": "Valparaíso",
    "noticias": [
     {
+     "titulo": "Deshielos y presuntos trabajos obligan a evacuar 7 familias en sector de San Felipe por crecida de río - BioBioChile",
+     "medio": "BioBioChile",
+     "fecha": "2026-12-04T01:26:24+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOb2xVRlp6aHF0NVExN3NPM1JWaFVTeDljaUVmNmNOckJMX3JYSm1Jb1F3VlhqQk93TENJOFYtN3JoQVBrbzZlU2I4VFZOb2tCYkN1eU9DRDhlUVRJeFFjdzI0NmtmV2VuY0RlZnhqcUtnaHE3d2lvV3U3ejJRQkRRaDJZSDlNTzZvR0hPTTFkQ2xWT3BSQzY2SVFVSVpZOE1hWFV6SzB1dzByalFVSGl6Vmx0NUVoSENEcWg4SkdSYVlEWmtsdVVGVzZscVh4RC1zNHh5Yy02OEZudGVlWWQwMk91c1M1NVREUXhOMV9FdFBNa2JFM0g5aDhpRGZxQ2xZR05xSjB4LWJDcl82NnMxNWtMRQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Deshielos y presuntos trabajos obligan a evacuar 7 familias en sector de San Felipe por crecida de río - Atacama Noticias",
+     "medio": "Atacama Noticias",
+     "fecha": "2026-12-04T01:26:24+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNENzY292U2RIZmJQNmdxdkU2bWhETU9vTjdqamVDb1RoZkxwdHQyNXlBTV9hVjc4SlJDQkhKY1p5MFE4Z2x3N1cwWTNnSy02X0F6UFA0b3FVckthWkdJOTNuODYzOWlQMHZYSHFqdEhDWlJ1aENyU2NaTTExTGRuYVdRUjFoSXZzZVRVR0pKM1RyTUhwRVkxMXdyRHptZnJGdEM2MXVabEF2cFJxTGV1TnlzMFdjMVlwcU1ESWR4LVltZTN4SVctX1NUdUdxN3QzY1VnMU5EQ0t5NlhxR1E?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "San Felipe: crecida del río Putaendo obligó a evacuar a cinco familias - Cooperativa",
+     "medio": "Cooperativa",
+     "fecha": "2026-12-04T00:31:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRlA0UUswejYwallWckpvVFpzaGF6SURfQ3dTR2RZbjkyamNtMnhfS3BhaW5OU0tNUWU4emQxb0p6d3VIeXNYbDVRMnI4OGV6a1VnQ2p0QzU5YXA2ODRGRmtZeXhUY2NESlNtemtfX2gwRjQzaFF2dEFYLXlIYWlCV3NSdVZSUkg0RVhWckNzTjFlZFhQYklmS1FBU1RGNXhZbjU1cjREMy16cUVMTmloQ3lKVGQybURYS2JwRUFITUs0eW1LXzNxSkV4bk9tRzFWY29oRWdwYzRUOGNjSHZkQkZjX29HUWpWRmJaQ0ZBOHJEc0praTNHb2JR0gGMAUFVX3lxTE1HSGdyWDl2MHdkWFBkXzlQWS1aaEFrZC1WeEtFQ1BnZkxjMy16R0w4cTNNWGQ3bkFDN1ZJVXdPN2lKcndqOGpybXNmOTJISGlUWTNQT3lCMWdYR3FDM09BWGtLY1hTTVZzQ1E3Qk1WY2R4RUl4WjFoT2tZUzJPcmR5Uk55XzFHUnMzODVp?oc=5",
+     "sector": {
+      "nombre": "río Putaendo",
+      "lat": -32.54749,
+      "lon": -70.66508
+     }
+    },
+    {
+     "titulo": "Seis personas fueron rescatadas tras desborde del río Putaendo en San Felipe: viviendas resultaron inundadas - Puranoticia.cl",
+     "medio": "Puranoticia.cl",
+     "fecha": "2026-12-03T21:24:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTB1VEZxQUFEZmtLX2Fmb2tSb3VwWUY2TV9zT3l0NnBGb0UtQVdWYzc5SmVubXFkY0ZmdGZOLWVhQmZyc3YwNFNSanNEMENwZlZUQzhrMG1WVDhxNWJzY2RKYTBwTy05ZjQ5TnBDY0o2ZW1zTFhLT05yQXFFQ0xnT2tzMGdmY1ZGMmJsaTczOWpkVEVEMWRWR3VXbFoteXZMWU9na0tSWk4zUUZVeW1OSTBLX3k?oc=5",
+     "sector": {
+      "nombre": "río Putaendo",
+      "lat": -32.54749,
+      "lon": -70.66508
+     }
+    },
+    {
+     "titulo": "Diputada Sofía González pide claridad sobre medidas ante nuevas crecidas del río Aconcagua y sus afluentes - Canal VTV Los Andes",
+     "medio": "Canal VTV Los Andes",
+     "fecha": "2026-12-02T19:55:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd29sZ00tWW80NnNoMjFpOEJ4WUJJenhRc01RSnk3cFE3Tm4ySnIzNF8yOHRKRGQ0Q1IxOF8xSkhDX1EwVm5mdndjQTJNdENzLXJzRllPTElTVEZuMzdaOVNEb0h5X1gzTnpaZVFHYVJXdktodURBd2ZKcG91ekFlRGJRTGJLZHUyVS0yZlhSck1LM0JpNDRnQ2J2d3BqYWZrQTR6M042YXBidnVhOGdPWlNoRWFTYTJ4UDVGQnNsTmU?oc=5",
+     "sector": {
+      "nombre": "río Aconcagua",
+      "lat": -32.78876,
+      "lon": -70.87591
+     }
+    },
+    {
      "titulo": "Arriesgado operativo conjunto permitió rescatar a perrito aislado en el río Aconcagua - tuopinas.cl",
      "medio": "tuopinas.cl",
      "fecha": "2026-12-01T20:23:24+00:00",
@@ -4550,45 +4597,6 @@
      "medio": "Puranoticia.cl",
      "fecha": "2026-12-01T02:36:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFdzcTU5NmhkQ2xyckF4QkRHb0lzUGJOaGVYUXE5V0tXQU14dEo4RHhuQWlaM0VBYXBnNXczSnA4OFFDakxvOWwtbWN1NFpKSWctVktxbnVMTjg2cnRudDdocW9sak5xRkpmUTBBakdhRkhBQTFIbWlyMmRrdUJ1UmdOZHlHMjhDcDBPWGpLcUpEYnEtaFRyNUlfSTl3dUtjdEFQcHFnbHUzNnpBcjh5NllmUkJIbFpvUkE?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Alerta Roja en Putaendo por riesgo de desborde - Canal VTV Los Andes",
-     "medio": "Canal VTV Los Andes",
-     "fecha": "2026-11-30T21:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFR3NWV4LWJtVUh3QzlkNnd6a1JSQ1FiS1ppQ0JTUDZibzhxZUNLMHFQSDBYNG1FbmhaOFM3TGc1OFBTZnFZdGh1eHY5eHlmeE1pT2x0ZkprbUYzUmdlNTRVdGtqSVhyMVZyd296QXlNX2JVZXRMX21NTG1aSDFuQ0Jzb2dHNTN1?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Crecida de ríos en Valparaíso: SENAPRED mantiene alerta roja en Putaendo pese a disminución de algunos caudales - G5noticias",
-     "medio": "G5noticias",
-     "fecha": "2026-11-30T18:03:48+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUxvak95QVk3TnB2RlNJR2ZZeWg4aVNuX0Z6RXhsbkg0NjZhV2ctTWdiSFU4bk5TVUNkYzgwY2Q0dmJoeGpKWnVyRkNVdElQeTZWQW5XSkpDeWJreXk3dVBnZU9ZVUdvN0VrN0R4bjhBY216MjdVZS1yU0ZlcldYazVlRVNzbkg2bUFiRHd0Zy1md1ZPS2piZFB2NmUxUWFacWRZU0JHRUhvbG5raXpKT2tSRFJGVlV2UmRYNWNwblhIZDlNMGxBdXRoVjVqeGxQMC1PN2R0Slh2SnV6RGFoSzRPcHc?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Río Putaendo supera umbral y activa Alerta Roja: SENAPRED modifica alertas en la Región de Valparaíso - El Martutino",
-     "medio": "El Martutino",
-     "fecha": "2026-11-30T17:05:19+00:00",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNEJNbXNhX3N3TVZOSGNOTVdpVlNIRU9rMnBLV2ZFT2YxeTFMajQwUHh1bzY3bzRTVFVjWlpiSnVYeENTcjhSU1AxTXhNZmdmWmJVYjZoSEx1cV9Wb0NEQXl1UG1zUS1VSG1wa3lPLXFmR2FSeVZMbjhrWFRZcUc1WGVfa1FqTkF1RUlNaW9DUWU3UHJDZmNzUi1jN1JRV3BqRVRzcTdHczlvWVFlc2JubXdiUklJbUxoSmltZnBONzVoS3o3WGc?oc=5",
-     "sector": {
-      "nombre": "río Putaendo",
-      "lat": -32.54749,
-      "lon": -70.66508
-     }
-    },
-    {
-     "titulo": "Senapred declaró Alerta Roja en Putaendo por crecida de río - Cooperativa",
-     "medio": "Cooperativa",
-     "fecha": "2026-11-30T14:43:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3I2VkVjd1VhUWtNZ2dPOVRvNDV0NEIteWF6cFJ1R1d5STB1WkhvUGxxTUIxSDduMWk1aGtwcHZCSGRpNGc2VHNlR3liNXVxR0NmX3Y2aUs4bjRMX04yZ210Rm9sWXZUYmNQSnFmVTZXSjhacmJqMU40cTF2WENlVi1GNGZHLUNZRzVmQkFSWGtvRVhiZUJlYnV2WjktVC15aGhMRVlIeTJrRU9JVk1ERkJEbzBMWnZxNDlUVDE5aTFNU2UtYWg1ZF9ER1VNT3llb2Jmc1p1eERwSTRl0gGMAUFVX3lxTE1wZzZaR0dkdnNQRU9TaDRsMXlmUzRnVF9UWlV0MWt1dC1uajBUT1BPVmJzWU9rYlVWYW5qSlpzc2kydThHeHJPV2xVS3J6Ulh0QU56RlZlSmdHNGxqdDFPUF9BcGRRTE9yUXdTbXhSdDFlY0hHYnE5d29teFpXRUFROENHcjlFaU9YTmF4?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Putaendo queda bajo Alerta Roja por crecida del río y riesgo de desborde - SoyChile.cl",
-     "medio": "SoyChile.cl",
-     "fecha": "2026-11-30T12:46:41+00:00",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkNjbjlSSWpBVUhqOU1HbzZRMzlRbFl3MDlxMzZvNnRyVldkb2hvT05JcW1rUFdQTWJ1ai04QU1aU3lZS0VQX3E1Y05USkh6M3M1ekFMQTFPRkVCNFNMbURiWFNsT25OUHp2SUQyeDJ4RktHMk9zd3ZydGItTkxSSXQ5Q1JRQUNBNGx1WA?oc=5",
      "sector": null
     }
    ]
