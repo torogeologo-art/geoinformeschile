@@ -1,13 +1,41 @@
 {
- "generado": "2026-12-04T09:47:49+00:00",
+ "generado": "2026-12-04T18:50:56+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 10,
+ "total_vigentes": 9,
  "alertas": [
+  {
+   "id": "5fc11efb92f4",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se declara Alerta Temprana Preventiva para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A658 Probables tormentas eléctricas en precordillera y cordillera de la región. 04-12 05-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de La Araucanía declara Alerta Temprana Preventiva por tormentas eléctricas para las comunas Collipulli, Lonquimay, Curacautín, Cunco, Melipeuco, Vilcún, Pucón, Villarrica y Curarrehue , vige",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-04T12:37:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-collipulli-lonquimay-curacautin-cunco-melipeuco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-04-12-39-24",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "64fe690556d9",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Biobío, por amenaza de incendios forestales",
+   "descripcion": "De acuerdo con la información proporcionada por la Corporación Nacional Forestal (CONAF), mediante la desactivación de su alerta técnica y conforme al análisis técnico de las condiciones previstas para los próximos días, se informa el término de las variables meteorológicas de riesgo que dieron origen a su declaración. Por otra parte, la Dirección Meteorológica de Chile (DMC), mediante la cancelación de los avisos&nbsp; meteorológicos A636-111/2026, asociado a la ocurrencia de altas temperaturas, y A655/2026, que preveía viento de componente este, de intensidad normal a moderada (viento puelch",
+   "region": "Biobío",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-04T10:15:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "442ea58552c6",
    "nivel": "AMARILLA",
@@ -127,20 +155,6 @@
    "url": "https://t.me/SenapredChile/1708",
    "origen": "telegram",
    "sae": true
-  },
-  {
-   "id": "f5a42b1ea0b2",
-   "nivel": "ATP",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
-   "descripcion": "De acuerdo con lo informado por la Dirección Regional de CONAF , a través de su Alerta Técnica, emitida esta jornada, la cual indica que la región del Biobío se mantendrá con alta probabilidad de generación y propagación de incendios forestales. A su vez, en consideración al Aviso Meteorológico A636-9/2026 emitido por la Dirección Meteorológica de Chile, se pronostica un evento de altas temperaturas que afectará a la Región del Biobío durante el miércoles 2 de diciembre, extendiéndose durante el jueves 3 de diciembre a las zonas de valle y cordillera de los Andes. Adicionalmente, el Aviso Mete",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-02T10:20:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "876e08e470cf",
@@ -310,7 +324,7 @@
    "descripcion": "De acuerdo con la información proporcionada por el Observatorio Volcánico de los Andes del Sur (OVDAS) del Servicio Nacional de Geología y Minería (SERNAGEOMIN), el Complejo Volcánico Nevados de Chillán se encuentra en Estado de Actividad Volcánica EAV 3 - Erupción Menor [1] . En relación con el Reporte Especial de Actividad Volcánica (REAV) emitido hoy viernes 27 de noviembre, a través de las imágenes obtenidas por las cámaras de monitoreo instaladas en las inmediaciones del Complejo Volcánico Nevados de Chillán, se observó actividad superficial asociada a sismicidad de fluidos registrándose",
    "region": "Ñuble",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-11-27T11:01:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10",
    "origen": "senapred_web",

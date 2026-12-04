@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-04T09:47:52+00:00",
- "desde": "2026-12-02T09:47:50Z",
+ "generado": "2026-12-04T18:51:00+00:00",
+ "desde": "2026-12-02T18:50:57Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "salamanca": {
-   "comuna": "SALAMANCA",
+  "coquimbo": {
+   "comuna": "Coquimbo",
    "region": "Coquimbo",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "7ne9PUKcnNo",
-     "url": "https://www.youtube.com/watch?v=7ne9PUKcnNo",
-     "titulo": "LAMAR A EVACUAR SECTOR BYPASS DE SALAMAMCA POR DESBORDE DEL RIO CHOAPA",
-     "canal": "Radio Guayacan",
-     "publicado": "2026-12-02T16:56:50Z",
-     "live": false,
-     "score": 7.0,
+     "id": "7xxbIQqO2Zk",
+     "url": "https://www.youtube.com/watch?v=7xxbIQqO2Zk",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-12-04T16:02:02Z",
+     "live": true,
+     "score": 7.77,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +33,25 @@
      "canal": "Portales fm",
      "publicado": "2026-12-04T09:07:45Z",
      "live": false,
-     "score": 5.94,
+     "score": 5.19,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "1g8gQxU9HpA",
+     "url": "https://www.youtube.com/watch?v=1g8gQxU9HpA",
+     "titulo": "▶️ ENLACE ALBINARANJA EN VIVO -  CAPÍTULO 4 DE DICIEMBRE 🎤  RADIO DAMIANA 88.3 🔉 #futbolchileno",
+     "canal": " Radio Damiana 88.3",
+     "publicado": "2026-12-02T19:08:25Z",
+     "live": true,
+     "score": 2.0,
      "verificado": false,
      "embeddable": true
     }
