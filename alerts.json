@@ -1,13 +1,43 @@
 {
- "generado": "2026-12-03T18:29:03+00:00",
+ "generado": "2026-12-04T09:47:49+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 12,
+ "total_vigentes": 10,
  "alertas": [
+  {
+   "id": "442ea58552c6",
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA) , durante la jornada de hoy se han registrado variaciones en los niveles y caudales de las distintas estaciones de monitoreo de la cuenca del río Aconcagua, observándose un incremento de los caudales en estaciones ubicadas en la parte alta de la cuenca, según el siguiente detalle: Estación Umbral Río Aconcagua en Chacabuquito Rojo Río Putaendo en Resguardo Los Patos Rojo Río Blanco antes Junta Río de los Leones Rojo Asimismo, con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-03T23:01:22.2222-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "a078aadb33c2",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las comunas de Punta Arenas y Cabo de Hornos por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Magallanes y de la Antártica Chilena, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A656 Precipitaciones normales a moderadas en corto periodo de tiempo en sectores insular central y sur En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Magallanes y de la Antártica Chilena cancela la Alerta Temprana Preventiva por precipitaciones para las comunas",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-03T20:42:48.4848-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-punta-arenas-y-cabo-de-hornos-por-precipitaciones-2026-12-02-12-08-14",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "47714fe421f8",
    "nivel": "ROJA",
@@ -99,22 +129,6 @@
    "sae": true
   },
   {
-   "id": "2d5694ecb9b7",
-   "nivel": "ATP",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Temprana Preventiva para las comunas de Punta Arenas y Cabo de Hornos por precipitaciones",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes y de la Antártica Chilena: Alertamiento Pronóstico Inicio Fin Enlace Aviso A656 Precipitaciones normales a moderadas en corto periodo de tiempo en sectores insular central y sur 03-12 03-12 Abrir aquí Por otra parte, según lo señalado en el Pronóstico Especial para Dientes de Navarino – Paso Australia, se indica para el jueves 3 de diciembre que se encontrará cubierto con lluvia e isoterma cero entre los 1.200 y 2.7",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-02T12:06:13.1313-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-punta-arenas-y-cabo-de-hornos-por-precipitaciones-2026-12-02-12-08-14",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
-  },
-  {
    "id": "f5a42b1ea0b2",
    "nivel": "ATP",
    "tipo": "evento meteorológico",
@@ -153,20 +167,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-01T11:31:38.3838-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-amenaza-de-incendios-forestales-2026-12-01-11-33-46",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "a3d23dfc0b60",
-   "nivel": "AMARILLA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Amarilla para las comunas de Los Andes, San Esteban, Panquehue, Concón, Quintero, Limache y Quillota  por crecida",
-   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA) , entre el 30 de noviembre y el 1 de diciembre se registraron variaciones de caudal en distintas estaciones de monitoreo de la cuenca del río Aconcagua, manteniendo umbral amarillo para la estación Río Aconcagua, sector Puente Colmo, y en umbral azul las estaciones de monitoreo del río Aconcagua ubicadas en los sectores de Río Blanco, San Felipe y Romeral. Adicionalmente, en la comuna de Panquehue se registró el arrastre de 2 viviendas y 1 bus habilitado como vivienda, estas estructuras se encontraban emplaz",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-01T11:08:44.4444-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -366,7 +366,7 @@
    "descripcion": "Según los antecedentes proporcionados por la Dirección Regional del SENAPRED Atacama, producto del evento de Altas Temperaturas extremas registradas en la región de Atacama durante los últimos días se ha favorecido la intensificación del proceso de deshielos en las cabeceras de las cuencas regionales, generando un incremento sostenido de los caudales. Respecto de la cuenca del río Copiapó, según los antecedentes disponibles en la plataforma de monitoreo hidrológico de la DGA, la estación fluviométrica denominada “Río Copiapó en Lautaro”, ubicada aguas abajo del embalse Lautaro, registra un cau",
    "region": "Atacama",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-11-26T18:42:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03",
    "origen": "senapred_web",
@@ -1342,20 +1342,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-04T10:15:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-11-02-16-30-29",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "7125edfd8555",
-   "nivel": "ATP",
-   "tipo": "otros",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la comuna de Tocopilla por plaga",
-   "descripcion": "De acuerdo con la información proporcionada por la Secretaría Regional Ministerial de Salud Antofagasta , mediante su resolución exenta N° 15436/2026, se indica que conforme a los constantes monitoreos y observaciones efectuados por las autoridades competentes en el borde costero de la región, se ha constatado que en la actualidad no se ha observado la presencia de ejemplares de la especie Hidrozoo Physalia physalis , también conocido como Fragata Portuguesa en el área marítima y borde costero comprendido desde la playa “CORPESCA” hasta la playa “Covadonga”. Debido a lo anterior, la Autoridad",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-03T18:47:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-plaga-2026-06-22-15-09-30",
    "origen": "senapred_web",
    "regiones_extra": []
   },
