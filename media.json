@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T18:53:17+00:00",
- "desde": "2026-12-02T18:53:15Z",
+ "generado": "2026-12-05T01:38:11+00:00",
+ "desde": "2026-12-03T01:38:08Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -15,7 +15,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-04T16:02:02Z",
      "live": true,
-     "score": 7.76,
+     "score": 7.2,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "jor2-8Ykmbg",
+     "url": "https://www.youtube.com/watch?v=jor2-8Ykmbg",
+     "titulo": "Fecha 30 #FutbolChileno Clasificación a copa Sudamericana y descenso / Liguilla #PrimeraB En VIVO",
+     "canal": "LaTortaDeportes",
+     "publicado": "2026-12-05T01:07:35Z",
+     "live": true,
+     "score": 4.96,
      "verificado": false,
      "embeddable": true
     }
@@ -33,25 +44,7 @@
      "canal": "Portales fm",
      "publicado": "2026-12-04T09:07:45Z",
      "live": false,
-     "score": 5.19,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "1g8gQxU9HpA",
-     "url": "https://www.youtube.com/watch?v=1g8gQxU9HpA",
-     "titulo": "▶️ ENLACE ALBINARANJA EN VIVO -  CAPÍTULO 4 DE DICIEMBRE 🎤  RADIO DAMIANA 88.3 🔉 #futbolchileno",
-     "canal": " Radio Damiana 88.3",
-     "publicado": "2026-12-02T19:08:25Z",
-     "live": true,
-     "score": 2.0,
+     "score": 4.62,
      "verificado": false,
      "embeddable": true
     }
