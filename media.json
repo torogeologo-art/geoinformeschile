@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T09:49:02+00:00",
- "desde": "2026-12-03T09:48:59Z",
+ "generado": "2026-12-05T18:41:40+00:00",
+ "desde": "2026-12-03T18:41:37Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -15,7 +15,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-04T16:02:02Z",
      "live": true,
-     "score": 6.52,
+     "score": 5.78,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +27,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "cHlDCaKcCbs",
+     "url": "https://www.youtube.com/watch?v=cHlDCaKcCbs",
+     "titulo": "¿Así es la COSTA de CHILE? 🇨🇱 Valparaíso y Viña del Mar EN VIVO",
+     "canal": "Fabri y Rochi",
+     "publicado": "2026-12-05T16:33:31Z",
+     "live": true,
+     "score": 7.82,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "jEjXlllb4Gw",
      "url": "https://www.youtube.com/watch?v=jEjXlllb4Gw",
      "titulo": "TwitterCafé, Radio Portales de Valparaíso, Jueves 3-12-2026",
      "canal": "Portales fm",
      "publicado": "2026-12-04T09:07:45Z",
      "live": false,
-     "score": 3.94,
+     "score": 3.2,
      "verificado": false,
      "embeddable": true
     }
