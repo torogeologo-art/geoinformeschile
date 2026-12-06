@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T00:36:39+00:00",
+ "generado": "2026-12-06T08:15:32+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "26-11-2026",
@@ -9,10 +9,10 @@
   "alertas": 52,
   "sae": 1,
   "comunas": 2,
-  "regiones": 12,
+  "regiones": 13,
   "por_nivel": {
-   "AMARILLA": 16,
    "ATP": 25,
+   "AMARILLA": 16,
    "ROJA": 11
   },
   "por_tipo": [
@@ -22,7 +22,7 @@
    ],
    [
     "crecida de río",
-    13
+    12
    ],
    [
     "evento meteorológico",
@@ -30,7 +30,7 @@
    ],
    [
     "incendio forestal",
-    6
+    7
    ],
    [
     "desborde",
@@ -114,15 +114,6 @@
     "region_link": "atacama"
    },
    {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "25-11",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
     "lugar": "Región de Biobío",
     "region": "Biobío",
     "nivel": "AMARILLA",
@@ -130,6 +121,15 @@
     "ts": "26-11",
     "comuna_link": "",
     "region_link": "biobio"
+   },
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "26-11",
+    "comuna_link": "",
+    "region_link": "atacama"
    }
   ],
   "evento meteorológico": [
@@ -197,6 +197,15 @@
     "ts": "04-12",
     "comuna_link": "",
     "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Maule",
+    "region": "Maule",
+    "nivel": "AMARILLA",
+    "sae": false,
+    "ts": "06-12",
+    "comuna_link": "",
+    "region_link": "maule"
    }
   ],
   "desborde": [
@@ -271,7 +280,7 @@
  },
  "vigentes": {
   "ROJA": 5,
-  "AMARILLA": 1,
+  "AMARILLA": 2,
   "ATP": 4,
   "regiones_roja": [
    "Atacama",
@@ -281,13 +290,6 @@
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-11-25",
-   "ROJA": 0,
-   "AMARILLA": 1,
-   "ATP": 0,
-   "sae": 0
-  },
   {
    "fecha": "2026-11-26",
    "ROJA": 0,
@@ -356,6 +358,13 @@
    "ROJA": 3,
    "AMARILLA": 1,
    "ATP": 1,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-06",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 0,
    "sae": 0
   }
  ],
@@ -480,6 +489,15 @@
  ],
  "cronologia": [
   {
+   "ts": "06-12 02:31",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Maule",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13"
+  },
+  {
    "ts": "05-12 21:24",
    "nivel": "AMARILLA",
    "lugar": "Región de Atacama",
@@ -595,15 +613,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-collipulli-lonquimay-curacautin-cunco-melipeuco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-04-12-39-24"
-  },
-  {
-   "ts": "04-12 10:15",
-   "nivel": "ATP",
-   "lugar": "Región de Biobío",
-   "tipo": "viento",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-02-11-00-17"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
