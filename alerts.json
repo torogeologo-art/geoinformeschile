@@ -1,24 +1,38 @@
 {
- "generado": "2026-12-05T18:43:01+00:00",
+ "generado": "2026-12-06T00:35:49+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 9,
+ "total_vigentes": 10,
  "alertas": [
   {
-   "id": "3d995e978ab9",
-   "nivel": "ROJA",
+   "id": "fc2910763b5f",
+   "nivel": "AMARILLA",
    "tipo": "incendio forestal",
-   "titulo": "Se cancela Alerta Roja y declara Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf , respecto al incendio forestal en la comuna de Alto del Carmen se informa el siguiente detalle: Nombre del incendio Crucecita Alta Superficie 14.7 Estado En combate Observaciones El incendio se encuentra contenido sin avance, con puntos calientes dentro del área quemada. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Atacama, la Dirección Regional de SENAPRED cancela la Alerta Roja y declara Alerta Amarilla para la Com",
+   "titulo": "Se cancela Alerta Amarilla para la comuna de Alto del Carmen por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf , respecto al incendio forestal en la comuna de Alto del Carmen se informa el siguiente detalle: Nombre del incendio Crucecita Alta Superficie 14.7 Estado Extinguido Afectación 1 bodega particular destruida y 2 viviendas afectadas. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la delegación Presidencial Regional de Atacama, la Dirección Regional de SENAPRED cancela la Alerta Amarilla para la comuna de Alto del Carmen, por incendio forestal, que se mantuvo v",
    "region": "Atacama",
    "comunas": [],
    "estado": "CANCELADA",
-   "ts": "2026-12-05T12:53:00.000-03:00",
+   "ts": "2026-12-05T21:24:03.033-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "1ce27b33db6e",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Paine por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf , respecto al incendio forestal en la comuna de Paine, se informa el siguiente detalle: Nombre del incendio Lomas del Águila Superficie 8 ha Estado En combate Observaciones El incendio se desarrolla cercano a sectores habitados. Recursos Bomberos de Paine, además d urante esta noche y madrugada del 06 de diciembre, CONAF ha dispuesto 2 brigadas nocturnas y 1 camión aljibe. A partir de las 8:00 horas del 06 de diciembre trabajarán en el lugar: 1 Puesto de mando, 2 técnicos, 4 brigadas, 1 Camión Cisterna y ambulancia ACHS en form",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-05T20:59:39.3939-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-paine-por-incendio-forestal-2026-12-05-16-19-38",
    "origen": "senapred_web",
    "regiones_extra": []
   },

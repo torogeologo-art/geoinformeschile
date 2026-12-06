@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T18:43:13+00:00",
- "desde": "2026-12-03T18:43:10Z",
+ "generado": "2026-12-06T00:35:52+00:00",
+ "desde": "2026-12-04T00:35:49Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -15,7 +15,43 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-04T16:02:02Z",
      "live": true,
-     "score": 5.78,
+     "score": 5.29,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "lOpBlY4QSN8",
+     "url": "https://www.youtube.com/watch?v=lOpBlY4QSN8",
+     "titulo": "🔴 EN VIVO | BOXEO PROFESIONAL DESDE COPIAPÓ | DEFENSA TÍTULO LATINO WBO",
+     "canal": "ATACAMA TODO DEPORTE ",
+     "publicado": "2026-12-05T03:13:04Z",
+     "live": true,
+     "score": 6.22,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "salamanca": {
+   "comuna": "SALAMANCA",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "fDYGc4dj_2E",
+     "url": "https://www.youtube.com/watch?v=fDYGc4dj_2E",
+     "titulo": "🚨 EXCLUSIVO: Cristián Rondanelli anuncia bypass El Boldo y evaluación del Puente Fiscal Salamanca",
+     "canal": "Radio Riquelme",
+     "publicado": "2026-12-05T20:00:24Z",
+     "live": false,
+     "score": 9.62,
      "verificado": false,
      "embeddable": true
     }
@@ -27,24 +63,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "cHlDCaKcCbs",
-     "url": "https://www.youtube.com/watch?v=cHlDCaKcCbs",
-     "titulo": "¿Así es la COSTA de CHILE? 🇨🇱 Valparaíso y Viña del Mar EN VIVO",
-     "canal": "Fabri y Rochi",
-     "publicado": "2026-12-05T16:33:31Z",
-     "live": true,
-     "score": 7.82,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
      "id": "jEjXlllb4Gw",
      "url": "https://www.youtube.com/watch?v=jEjXlllb4Gw",
      "titulo": "TwitterCafé, Radio Portales de Valparaíso, Jueves 3-12-2026",
      "canal": "Portales fm",
      "publicado": "2026-12-04T09:07:45Z",
      "live": false,
-     "score": 3.2,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }
