@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-06T08:15:31+00:00",
- "desde": "2026-12-04T08:15:28Z",
+ "generado": "2026-12-06T17:16:07+00:00",
+ "desde": "2026-12-04T17:16:05Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -9,13 +9,31 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "7xxbIQqO2Zk",
-     "url": "https://www.youtube.com/watch?v=7xxbIQqO2Zk",
-     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
-     "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-12-04T16:02:02Z",
+     "id": "52GfQsDnDSg",
+     "url": "https://www.youtube.com/watch?v=52GfQsDnDSg",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.4 Chile (Atacama) y M 5.6 D&#39;Entrecasteaux Islands • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-06T07:12:30Z",
      "live": true,
-     "score": 5.0,
+     "score": 4.16,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "52GfQsDnDSg",
+     "url": "https://www.youtube.com/watch?v=52GfQsDnDSg",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.4 Chile (Atacama) y M 5.6 D&#39;Entrecasteaux Islands • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-06T07:12:30Z",
+     "live": true,
+     "score": 7.16,
      "verificado": false,
      "embeddable": true
     }
@@ -33,25 +51,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-05T20:00:24Z",
      "live": false,
-     "score": 8.98,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "valparaiso": {
-   "comuna": "Valparaíso",
-   "region": "Valparaíso",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "jEjXlllb4Gw",
-     "url": "https://www.youtube.com/watch?v=jEjXlllb4Gw",
-     "titulo": "TwitterCafé, Radio Portales de Valparaíso, Jueves 3-12-2026",
-     "canal": "Portales fm",
-     "publicado": "2026-12-04T09:07:45Z",
-     "live": false,
-     "score": 3.0,
+     "score": 8.23,
      "verificado": false,
      "embeddable": true
     }
