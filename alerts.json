@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-06T00:36:34+00:00",
+ "generado": "2026-12-06T08:14:43+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 10,
+ "total_vigentes": 11,
  "alertas": [
+  {
+   "id": "1081d2b60052",
+   "nivel": "AMARILLA",
+   "tipo": "incendio forestal",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Pencahue por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf , respecto al incendio forestal en la comuna de Pencahue se informa el siguiente detalle: Nombre del incendio Los Litres Superficie 50 ha Estado En combate Recursos Bomberos de Pencahue y 1 brigada nocturna de Forestal Arauco. Para la jornada de hoy domingo 6 de diciembre 2026 trabajarán los siguientes recursos: CONAF: 4 brigadas terrestres, 1 skidder, 1 camión aljibe, 1 puesto de mando (PUMA 7), 4 técnicos, 2 aviones cisterna. Forestal Arauco: 3 brigadas terrestres y 1 skidder Observaciones Incendio cercano a sectores poblados",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-06T02:31:31.3131-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "fc2910763b5f",
    "nivel": "AMARILLA",
