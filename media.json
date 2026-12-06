@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-06T17:24:48+00:00",
- "desde": "2026-12-04T17:24:45Z",
+ "generado": "2026-12-06T23:32:58+00:00",
+ "desde": "2026-12-04T23:32:55Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -9,31 +9,35 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "52GfQsDnDSg",
-     "url": "https://www.youtube.com/watch?v=52GfQsDnDSg",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.4 Chile (Atacama) y M 5.6 D&#39;Entrecasteaux Islands • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-06T07:12:30Z",
+     "id": "E0-NRxpxhPU",
+     "url": "https://www.youtube.com/watch?v=E0-NRxpxhPU",
+     "titulo": "O&#39;HIGGINS VS COQUIMBO UNIDO FECHA 30 EN VIVO LIGA DE PRIMERA 2026",
+     "canal": "Vistazo Deportivo",
+     "publicado": "2026-12-06T19:52:41Z",
      "live": true,
-     "score": 4.15,
+     "score": 7.69,
      "verificado": false,
      "embeddable": true
-    }
-   ]
-  },
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
+    },
     {
-     "id": "52GfQsDnDSg",
-     "url": "https://www.youtube.com/watch?v=52GfQsDnDSg",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.4 Chile (Atacama) y M 5.6 D&#39;Entrecasteaux Islands • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-06T07:12:30Z",
+     "id": "2zuHgU92_H8",
+     "url": "https://www.youtube.com/watch?v=2zuHgU92_H8",
+     "titulo": "🔴 EN VIVO 🔴|  O&#39;HIGGINS VS COQUIMBO| LIGA DE PRIMERA | FECHA 30 |",
+     "canal": "Cancha Libre",
+     "publicado": "2026-12-06T19:25:29Z",
      "live": true,
-     "score": 7.15,
+     "score": 7.66,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "kDdH-Cq3bAM",
+     "url": "https://www.youtube.com/watch?v=kDdH-Cq3bAM",
+     "titulo": "🎙️ VOZ DEPORTIVA | 🔵 Fecha 30 🏟️ O&#39;Higgins 🆚 Coquimbo Unido",
+     "canal": "Voz Deportiva",
+     "publicado": "2026-12-06T15:15:17Z",
+     "live": true,
+     "score": 7.31,
      "verificado": false,
      "embeddable": true
     }
@@ -51,7 +55,36 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-05T20:00:24Z",
      "live": false,
-     "score": 8.22,
+     "score": 7.7,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "valparaiso": {
+   "comuna": "Valparaíso",
+   "region": "Valparaíso",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "CdtGJcGbp8Y",
+     "url": "https://www.youtube.com/watch?v=CdtGJcGbp8Y",
+     "titulo": "Culto da Família I 06.12.2026 - 19h",
+     "canal": "Comunidade das Nações Valparaiso Oficial",
+     "publicado": "2026-12-06T21:43:28Z",
+     "live": true,
+     "score": 7.85,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "zoOzaiPIB5U",
+     "url": "https://www.youtube.com/watch?v=zoOzaiPIB5U",
+     "titulo": "CULTO DE SANTA CEIA  -  AO VIVO - ADGO Valparaíso - Domingo - 06/12/26",
+     "canal": "ADGO Valparaíso",
+     "publicado": "2026-12-06T21:36:21Z",
+     "live": true,
+     "score": 7.84,
      "verificado": false,
      "embeddable": true
     }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T17:24:36+00:00",
+ "generado": "2026-12-06T23:32:55+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,48 @@
  },
  "total_vigentes": 10,
  "alertas": [
+  {
+   "id": "d69f9f69dcbb",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Roja para la comuna de Ovalle por incendio forestal",
+   "descripcion": "De acuerdo con la información técnica proporcionada por la Corporación Nacional Forestal (CONAF) , mediante su Sistema de Información Digital para el Control de Operaciones (SIDCO), solicita la desactivación de la Alerta Roja por el incendio forestal denominado “Sonora”, en la comuna de Ovalle, indicando como justificación: Incendio forestal que conforme a su combate se encuentra controlado. En consideración a estos antecedentes, en base a información técnica proporcionada por CONAF y en coordinación con la Dirección Regional de SENAPRED Coquimbo, se Cancela Alerta Roja para la comuna de Ovall",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-06T20:15:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-ovalle-por-incendio-forestal-2026-12-06-18-33-59",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "d1d5a9e5e3bb",
+   "nivel": "AMARILLA",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Amarilla para la comuna de Pencahue por incendio forestal",
+   "descripcion": "De acuerdo con la&nbsp;información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de Pencahue, se informa el siguiente detalle: Nombre del incendio Los Litres Superficie 50 hectáreas Estado En combate Recursos Compañías del Cuerpo de Bomberos de Pencahue 4 brigadas, 4 técnicos, 1 helicóptero, 2 aviones cisterna, 1 camión aljibe, 2 skidders y 1 puesto de mando CONAF 1 brigada y 1 técnico Arauco 2 Funcionarios de Seguridad Publica de Pencahue 2 Carabineros del laboratorio de criminalística (LABOCAR) 2 Carabineros de la Tenencia de Pencahue Observaciones Inc",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-06T19:21:06.066-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "d81f8a8424e3",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Isla de Pascua por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento para Isla de Pascua en la Región de Valparaíso. Alertamiento Pronóstico Inicio Fin Enlace Alerta AA207 Precipitaciones moderadas a fuertes en Isla de Pascua. 08-12 08-12 Abrir aquí Asimismo, el organismo técnico ha pronosticado vientos entre 25 y 40 km/h para el martes 08 de diciembre en Isla de Pascua. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso declara Alerta Temprana Preventiva por precipitaciones para la provincia",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-06T14:37:31.3131-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "90e4a15bd2b6",
    "nivel": "ATP",
@@ -23,20 +65,6 @@
    "regiones_extra": [
     "Parinacota"
    ]
-  },
-  {
-   "id": "1081d2b60052",
-   "nivel": "AMARILLA",
-   "tipo": "incendio forestal",
-   "titulo": "Monitoreo Alerta Amarilla para la comuna de Pencahue por incendio forestal",
-   "descripcion": "De acuerdo con la&nbsp; información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de Pencahue, se informa el siguiente detalle: Nombre del incendio Los Litres Superficie 50 hectáreas Estado En combate Recursos Compañías del Cuerpo de Bomberos de Pencahue 2 brigadas, 4 técnicos, 1 helicóptero, 2 aviones cisterna, 1 camión aljibe, 2 skidders y 1 puesto de mando CONAF 1 brigada y 1 técnico Arauco 2 Funcionarios de Seguridad Publica de Pencahue 2 Carabineros del laboratorio de criminalística (LABOCAR) 2 Carabineros de la Tenencia de Pencahue Observaciones In",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-06T13:13:22.2222-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "4191847a0c18",
