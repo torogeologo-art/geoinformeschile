@@ -1,8 +1,66 @@
 {
- "generado": "2026-12-07T04:40:37+00:00",
- "desde": "2026-12-05T04:40:36Z",
+ "generado": "2026-12-07T16:22:30+00:00",
+ "desde": "2026-12-05T16:22:28Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "ObDo-n1D80k",
+     "url": "https://www.youtube.com/watch?v=ObDo-n1D80k",
+     "titulo": "🔴 EN VIVO | WAYKI VS CAMPEONES PARA COQUIMBO 2 | U16 DAMAS | CAMPEONATO CPC 🏐",
+     "canal": "Voley_tv",
+     "publicado": "2026-12-07T13:49:55Z",
+     "live": true,
+     "score": 7.79,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "qOyrihAnh-A",
+     "url": "https://www.youtube.com/watch?v=qOyrihAnh-A",
+     "titulo": "🔴 EN VIVO | CAMPEONES PARA COQUIMBO 2 VS STAR LION | U16 DAMAS | CAMPEONATO CPC 🏐",
+     "canal": "Voley_tv",
+     "publicado": "2026-12-07T13:30:40Z",
+     "live": true,
+     "score": 7.76,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "cHPZ3qGILKU",
+     "url": "https://www.youtube.com/watch?v=cHPZ3qGILKU",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 5.0 Chile (Atacama) y M 5.2 Indonesia • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-07T06:57:32Z",
+     "live": true,
+     "score": 4.22,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "cHPZ3qGILKU",
+     "url": "https://www.youtube.com/watch?v=cHPZ3qGILKU",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 5.0 Chile (Atacama) y M 5.2 Indonesia • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-07T06:57:32Z",
+     "live": true,
+     "score": 7.22,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "salamanca": {
    "comuna": "SALAMANCA",
    "region": "Coquimbo",
@@ -15,7 +73,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-05T20:00:24Z",
      "live": false,
-     "score": 7.28,
+     "score": 7.0,
      "verificado": false,
      "embeddable": true
     }
