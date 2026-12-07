@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-06T23:34:32+00:00",
+ "generado": "2026-12-07T04:39:44+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 10,
+ "total_vigentes": 9,
  "alertas": [
   {
    "id": "d69f9f69dcbb",
@@ -364,7 +364,7 @@
    "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA), la estación hidrométrica de monitoreo mantiene el siguiente registro de caudal en la Región de Valparaíso: Estación hidrométrica Umbral Valor de la medición Río Putaendo en Resguardo Los Patos Roja 1,260 m Complementariamente, los antecedentes obtenidos mediante el monitoreo en el sector de Los Patos permiten observar una crecida significativa dentro del cauce habitual del río Putaendo, sin evidencia de desborde en el sector registrado. Esta condición se presenta en un contexto de incremento de caudales en dis",
    "region": "Valparaíso",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-11-30T01:19:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
    "origen": "senapred_web",
@@ -1328,48 +1328,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-07T23:59:04.044-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-11-02-17-41-09",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "bac9813b9703",
-   "nivel": "ATP",
-   "tipo": "otros",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento zoosanitario",
-   "descripcion": "De acuerdo con los antecedentes proporcionados por el Servicio Agrícola y Ganadero (SAG) de Los Lagos, mediante resolución exenta N°703/2026, el 23 de abril de 2026 se declaró emergencia zoosanitaria, activando al Sistema Nacional de Emergencia del Servicio Agrícola y Ganadero de la Región de Los Lagos. Cabe señalar que, mediante la Minuta de Influencia Aviar de Alta Patogenicidad (IAAP), se informa que la Región de Los Lagos cerró 15 focos de aves de traspatio (05) y aves silvestres (10) en las comunas de Puyehue, Calbuco, Quemchi, Quinchao, Puerto Montt, Ancud y Curaco de Veléz. Con esto, la",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-06T15:39:51.5151-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-zoosanitario-2026-04-23-19-16-12",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1bc27d2c973b",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de La Araucanía por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de La Araucanía, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Aviso A608 Probables tormentas eléctricas con probabilidad de fuertes rachas de vientos locales en Precordillera. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de La Araucanía, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva Regional por tormentas eléctricas",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-06T13:20:27.2727-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2026-11-05-13-32-11",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "796d8a538ac2",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Los Ríos, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Aviso A608 Probables tormentas eléctricas con probabilidad de fuertes rachas de vientos locales en Valle y Precordillera. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de Los Ríos, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva Regional por tormentas eléctricas",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-06T10:10:42.4242-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-11-05-13-47-01",
    "origen": "senapred_web",
    "regiones_extra": []
   },
