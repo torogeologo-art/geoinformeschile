@@ -1,26 +1,8 @@
 {
- "generado": "2026-12-08T05:20:31+00:00",
- "desde": "2026-12-06T05:20:29Z",
+ "generado": "2026-12-08T17:01:41+00:00",
+ "desde": "2026-12-06T17:01:39Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "RlwRMxdjMto",
-     "url": "https://www.youtube.com/watch?v=RlwRMxdjMto",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 5.0 Chile (Atacama) y M 5.0 Guatemala • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-07T18:49:57Z",
-     "live": true,
-     "score": 7.12,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "coquimbo": {
    "comuna": "Coquimbo",
    "region": "Coquimbo",
@@ -33,18 +15,25 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-07T18:39:49Z",
      "live": true,
-     "score": 7.11,
+     "score": 6.14,
      "verificado": false,
      "embeddable": true
-    },
+    }
+   ]
+  },
+  "salamanca": {
+   "comuna": "SALAMANCA",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
     {
-     "id": "RlwRMxdjMto",
-     "url": "https://www.youtube.com/watch?v=RlwRMxdjMto",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 5.0 Chile (Atacama) y M 5.0 Guatemala • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-07T18:49:57Z",
-     "live": true,
-     "score": 4.12,
+     "id": "10euYm9LxQ8",
+     "url": "https://www.youtube.com/watch?v=10euYm9LxQ8",
+     "titulo": "🚨 Crecida del río Choapa llega hasta el costado de una vivienda en el bypass de Salamanca #shorts",
+     "canal": "Radio Riquelme",
+     "publicado": "2026-12-08T16:56:35Z",
+     "live": false,
+     "score": 9.99,
      "verificado": false,
      "embeddable": true
     }
