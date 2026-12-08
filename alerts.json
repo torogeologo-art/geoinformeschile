@@ -1,13 +1,113 @@
 {
- "generado": "2026-12-07T16:23:09+00:00",
+ "generado": "2026-12-08T05:19:34+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 13,
+ "total_vigentes": 14,
  "alertas": [
+  {
+   "id": "4578908c826b",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la región de Los Ríos por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), debido al debilitamiento de las condiciones que lo originaron ha sido cancelado el siguiente alertamiento meteorológico para la Región de Los Ríos: Alertamiento Pronóstico Aviso A663 Probables tormentas eléctricas en valle, precordillera y cordillera de la región. En consideración a este antecedente, la Dirección Regional del SENAPRED Los Ríos cancela la Alerta Temprana Preventiva regional por tormentas eléctricas , que se mantuvo vigente desde el 07 de diciembre de 2026.",
+   "region": "Los Ríos",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-07T22:37:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-07-10-54-12",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "0aaf628960a9",
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreo mantienen el siguiente registro en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 62,21 Por otra parte, de acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama, tras nuevas evaluaciones se registran las siguientes situaciones de emergencia producto de desbordes, activaciones de quebradas y crecidas de cauces en la región: ​ 2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; SITUACIONES DE EMERGENCIA Sector y/o Localidad N",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-07T20:23:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "8d325b5930db",
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "titulo": "🔴 #SENAPREDInforma",
+   "descripcion": "🔴 #SENAPREDInforma\n¡ATENCIÓN! Por alerta de crecida EVITE acercarse a la ribera norte del Río Choapa en el sector Bypass, comuna de #Salamanca, Región de Coquimbo.\nPara reforzar el alertamiento preventivo #SENAPRED activó mensajería #SAE.\nMantente informado a través de los canales oficiales y sigue las indicaciones de los equipos de respuesta en terreno.",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-07T20:20:10+00:00",
+   "url": "https://t.me/SenapredChile/1711",
+   "origen": "telegram",
+   "sae": true
+  },
+  {
+   "id": "73b6cf1467fd",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Enlace Aviso A662 Probables tormentas eléctricas en cordillera, asociadas a chubascos aislados. Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna de Camar",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-07T19:37:45.4545-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-06-14-17-48",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "bdf99daf9465",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Amarilla para las provincias de Antofagasta y Tocopilla por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A666 Evento de altas temperaturas en zonas del litoral y pampa (entre 27 y 36°C). 08-12 10-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Antofagasta declara Alerta Amarilla por calor intenso para las provincias de Antofagasta y Tocopilla, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. Con la dec",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-07T17:08:38.3838-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-antofagasta-y-tocopilla-por-calor-intenso-2026-12-07-17-10-55",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "6b259f26b0f6",
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) Atacama, indica por medio de sus estaciones fluviométrica, estación “Río Huasco en El Maitén” ubicada aguas arriba permanece en umbral azul, y la estación “Río Huasco en Santa Juana”, ubicada aguas abajo se encuentra en umbral verde, observándose una tendencia al alza. Cabe señalar que, esta condición genera un aumento del caudal circulante hacia los sectores ubicados aguas abajo del embalse, y eventuales crecidas en el cauce del río Huasco en las comunas de Huasco, Freirina y Vallenar Adicionalmente, se report",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-07T16:34:56.5656-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "b3782a555ace",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se modifica evento de Alerta Temprana Preventiva para la provincia de Isla de Pascua por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para Isla de Pascua en la Región de Valparaíso. Alertamiento Pronóstico Inicio Fin Enlace Alerta AA207-1 Precipitaciones moderadas a fuertes (entre 60 y 70 mm) en Isla de Pascua. 08-12 08-12 Abrir aquí Aviso A665 Viento normal a moderado (entre 25 y 40 con rachas de 60 Km/h) en Isla de Pascua. 08-12 08-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso modifica evento de Alerta Temprana Prev",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-07T15:46:10.1010-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "6e3c04d72027",
    "nivel": "ATP",
@@ -35,20 +135,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-07T11:20:02.022-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "982e505f032a",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A663 Probables tormentas eléctricas en valle, precordillera y cordillera de la región. 07-12 07-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Los Ríos declara Alerta Temprana Preventiva regional por tormentas eléctricas , vigente desde hoy y hasta que las condiciones así lo ameriten. La declaración de esta alerta se constituye com",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-07T10:52:10.1010-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-07-10-54-12",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -93,36 +179,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-05-21-37-13",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "d81f8a8424e3",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Isla de Pascua por precipitaciones",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento para Isla de Pascua en la Región de Valparaíso. Alertamiento Pronóstico Inicio Fin Enlace Alerta AA207 Precipitaciones moderadas a fuertes en Isla de Pascua. 08-12 08-12 Abrir aquí Asimismo, el organismo técnico ha pronosticado vientos entre 25 y 40 km/h para el martes 08 de diciembre en Isla de Pascua. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso declara Alerta Temprana Preventiva por precipitaciones para la provincia",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-06T14:37:31.3131-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "90e4a15bd2b6",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A662 Probables tormentas eléctricas en cordillera, asociadas a chubascos aislados. 07-12 07-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota declara Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Parinacota y comuna de Camarones , vigente desde hoy y hasta que las condicione",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-06T14:16:38.3838-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-06-14-17-48",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "4191847a0c18",
@@ -233,20 +289,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-04T19:45:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-zoosanitario-2026-04-13-15-31-03",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "8aed87b6b096",
-   "nivel": "ROJA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreo mantienen el siguiente registro en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 63,07 Río Conay en Las Losas Azul 28,51 Por otra parte, de acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama, tras nuevas evaluaciones se registran las siguientes situaciones de emergencia producto de desbordes, activaciones de quebradas y crecidas de cauces en la región: SITUACIONES DE EMERGENCIA Sector y/o Localidad Número d",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-04T19:11:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -826,20 +868,6 @@
    "regiones_extra": []
   },
   {
-   "id": "fb4f0ffdd424",
-   "nivel": "AMARILLA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Amarilla para las comunas de Huasco, Freirina y Vallenar por crecida",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) Atacama, indica por medio de sus estaciones fluviométrica, estación “Río Huasco en El Maitén” ubicada aguas arriba, y estación “Río Huasco en Santa Juana”, ubicada aguas abajo, se ha registrado un incremento en los niveles y caudales de los ríos El Carmen y Huasco, asociado a la intensificación del deshielo y la evolución reciente de los caudales en la cuenca del río Huasco, observándose una tendencia al alza. Esta condición genera un aumento del caudal circulante hacia los sectores ubicados aguas abajo del emb",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-18T13:00:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "ee9e6f58c9e8",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -1372,20 +1400,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-08T00:01:47.4747-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-tormentas-electricas-2026-10-29-16-34-51",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "59c384959def",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), han sido cancelados los siguientes alertamientos meteorológicos para la Región de Ñuble, debido al debilitamiento de las condiciones meteorológicas que los originaron. Alertamiento Pronóstico Enlace Aviso A591-9 Probables tormentas eléctricas, preferentemente durante la tarde-noche, con precipitaciones aisladas en Precordillera y Cordillera. Abrir aquí Aviso A597-2 Viento normal a moderado con probabilidad de ventiscas, en cordillera. Abrir aquí Aviso A601-3 Viento normal a moderado en litoral. Abrir aqu",
-   "region": "Ñuble",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-07T23:59:04.044-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-11-02-17-41-09",
    "origen": "senapred_web",
    "regiones_extra": []
   },
