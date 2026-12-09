@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T17:03:34+00:00",
- "desde": "2026-12-06T17:03:31Z",
+ "generado": "2026-12-09T02:38:56+00:00",
+ "desde": "2026-12-07T02:38:54Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -15,7 +15,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-07T18:39:49Z",
      "live": true,
-     "score": 6.13,
+     "score": 5.33,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "V9sX_PBcO8k",
+     "url": "https://www.youtube.com/watch?v=V9sX_PBcO8k",
+     "titulo": "🔵🔴 EN VIVO | U. de Chile cayó en una jornada especial ante U. La Calera y piensa en Copa Chile",
+     "canal": "Emisora Bullanguera",
+     "publicado": "2026-12-08T20:59:05Z",
+     "live": true,
+     "score": 0.53,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +44,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-08T16:56:35Z",
      "live": false,
-     "score": 9.99,
+     "score": 9.19,
      "verificado": false,
      "embeddable": true
     }
