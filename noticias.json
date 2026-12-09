@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T17:03:31+00:00",
+ "generado": "2026-12-09T02:40:15+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -4597,6 +4597,13 @@
    "comuna": "Atacama",
    "noticias": [
     {
+     "titulo": "Región de Coquimbo: deshielos causan estragos y crecida del río Choapa arrastra techo de casa - El Observatodo",
+     "medio": "El Observatodo",
+     "fecha": "2026-12-08T20:17:04+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFVGTmlEYUxUMW5uaTAzTC1KMTVuTjVZbVhlOGtfOTUtSzk0SmVHZm9OQVZjQjlWQ1FxYVRtSXV3U3N3czlYXzhRNE5mbGhTRGVGeHB0MS1Ic2ttcXhMOUF2QjNCRWwwem1Kd3hfTEVRSlo2d0VDMmdpc3JEWGc1WndSbC1TT3VrWUk3WWVia05QWUpScTNQX3FkYnJHaVkxSW0yQ29KMEhiSVlqaVdBQWtLN3Y3enV3TWktZkdKWkZhUTE0dk0zNA?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Mantienen Alerta Amarilla en Huasco, Freirina y Vallenar por crecida del río Huasco - NOSTÁLGICA cl",
      "medio": "NOSTÁLGICA cl",
      "fecha": "2026-12-07T21:00:00+00:00",
@@ -4686,12 +4693,80 @@
      "fecha": "2026-11-18T17:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVhuWVZOcXRpNkw1akstZXRfcUc5WEtNdW84YnBSLWFyWU1iTXA0MTloNmQwbk9wYXF5Q2VlMGhkY3I1d0NTczJGYzQ0Q1p2RGxOeUtyVGZMcDRGS3Fla3RxcjRJVEliZHRLYXRqQUVNVy1YSVZBQmdyS3FleElTbFJ1WTdZV3J5V29PQ1Z3NUIwLVl3MWJOMjhhVEtYVm1UYjhoaE04X2cyYWIz?oc=5",
      "sector": null
+    }
+   ]
+  },
+  "pencahue": {
+   "comuna": "Pencahue",
+   "noticias": [
+    {
+     "titulo": "Senapred declara alerta roja en Pencahue por incendio forestal - El Periodista",
+     "medio": "El Periodista",
+     "fecha": "2026-12-08T22:38:24+00:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclpCMDhqdzR1emV5N2N6Z0I4bDZFb0lyYzNJZWdnVkpPZ3NFeW5qRm54QVpwSnhfcWFUZ0Q2SjY4ZWFwaDVlQVdBSFF5Z3JfMEx4WWNRa0UyZlRPb0E3R1hMUWRjWGFrZWxnRFhkQW1DLWFMS0VnT0pJcTJaOFZKdkYyZXBlT3FnOV9lZ2ZmYjh3UnV0bk9zc3RRWUVENmQw?oc=5",
+     "sector": null
     },
     {
-     "titulo": "Deshielos: Liberación de unos 8 mil l/s del Embalse Lautaro enciende alerta a Provincia de Copiapó - SoyChile.cl",
-     "medio": "SoyChile.cl",
-     "fecha": "2026-11-18T12:58:43+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmp3dmNGNlJmcUp2V0VqN04wUFA4RDdlOUJLcE9YY25mSkxWOEFpYW53UTQ5Z25lcGcxZ2hEaG94OTJIenhFSjBjZVNIUHdJeXhoOVJoZFJvWjNBUDVkdjZqZ0VTdlZxTkh2akF2WWt3MjZreTRBSnRtbVdQbTJYU0h0TEkwNGxSQ1lBQmNlVk9xQQ?oc=5",
+     "titulo": "Declaran Alerta Roja en Pencahue por voraz incendio forestal El Morro - Enfoque Digital TV",
+     "medio": "Enfoque Digital TV",
+     "fecha": "2026-12-08T19:55:17+00:00",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHdKcHQ1UmQyUklGY0hnSnNvdnBNSlB4NGNRNnItNXhMRWFoYnRsTmhWWmxMNFlzaXFSeEYyRkNSdzhWdEtBWTI1NTRvcXJzUDdsd3FNTVFjRUh3eFV3Y0s2YWhLd2xRdkMtUk8zOHpoVkNLSjJMNWdYWDdkam8zZmRISWR4YlhPUHlVRDRUV0kwMXlyenFzT3VfbGk?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Declaran Alerta Roja en Pencahue por incendio forestal cercano a sector poblado - musicaynoticias.cl",
+     "medio": "musicaynoticias.cl",
+     "fecha": "2026-12-08T18:33:53+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEw5V3ZPNkcwbF9JbUp4aUUzS0ltbC1aWW5sdjBpQXVpOG4zVDY2LWFKRWhsbWFrcnppeFFvaFpwZWVsSkhCVWxYWEhnNUJGNlJsbUotbnktYTJIUVlUYl9xbnJjamtCVFlxaFNCdGRlVmxIYlBTbGxwazQ0ckVWbjBsZzRleURfNjlFTlVoaG5Zc09JM2Z5X01zYzZFSUNjd3YwdTZEd1hmcDlwYk1kNlluT1FBd3M1Z3FjR1RPVTY4SC16a3cycVQ3R09ZT2F1TmpORlNzUEJ5V0hmNEo4V2UwOA?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Declaran Alerta Roja en Pencahue por incendio forestal cercano a zona poblada - Radio Agricultura",
+     "medio": "Radio Agricultura",
+     "fecha": "2026-12-08T18:33:49+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0RCeUpOX044ZC1rdERVUlVxMXE1SWhYS3RkSGJWT25rVWJHSTVNU0xvYWxxXzNLb2VtLUdPVUxKcUxQMWxQTFhIVlFYZUJBNkFHVW9aNXBpTkVuamNPMlBpN3NueERwczNFbjBwbG5RQVZzaTRYMHVZVzNLZjZ1aHZJdTV6NHRCTUJUbEtRaDBwSG9tMDRoYlRkSVdwU3dMZ1MwOHRNTWtmT1pDYmdxZmloUkQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Alerta Roja en Pencahue por incendio forestal que amenaza a sectores poblados - Teletrece",
+     "medio": "Teletrece",
+     "fecha": "2026-12-08T18:14:15+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjhxUnZ6b0stZ3lYeXJ4X0l1R2V3aG1HVHVxRWZfakpMLU95LThYRjVrQ1ctUDdGeW9qZ2h4Z0h5czN2b2VnQlpqUHNnTy1ZaWo4WHlRT3FJaUlZRVRwelFud0xyN1FsenNpM05jcG8wNWR5YkdtdURrb3RwYUNuYUlmZGg0S1YyU3RoSk1pUVlKSnZjS1dQRFNpajVxNzFkYi1iZnRtb3ZhQ0FlRFh1STlUSmo?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Cancelan Alerta Roja en Pencahue por incendio forestal que ha consumido 7 hectáreas - BioBioChile",
+     "medio": "BioBioChile",
+     "fecha": "2026-12-08T17:24:30+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdXkzbWZhYUxSREZhMnl1WC1SVmNVdUhRa09sTGliTUpEX2hzbjVpWmRMa0JDOXhPM2ZwT2VacEZNZW1BQ1hjTXlrTm5KbGh3S2ZHME81Z3JucVc4V3M2V2ljT3ZjeTlMeVJVTnptNkZZT1RBZm1nbWtmS3lEOFl0TmhXY0tFcDF1Qk51WklPMmpUOVlnbEJnMjhERVNjODluQWdab1QzZEwzcTNsbWVDQ3JoUmV1bTFPZThXZElVc3NudFZMRXI5alV2dGxrSk91cHV0aHpxNXN3WUFpV0tsUy1hSWR6TVhQRjlkT1VvTGR3Y1pOSDhoNDBWd1l6Zw?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Decretan alerta roja en Pencahue por incendio forestal “El Morro”: Van 3 hectáreas consumidas - Atacama Noticias",
+     "medio": "Atacama Noticias",
+     "fecha": "2026-12-08T17:24:30+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeGNjVG1YenJLZW1UN0tKQk5MYU14Z0hpWEtVejZqSzBkTlliZFcwbU1ucGtiekVSRkhhSTRLNGhsRlRxd1YxaDA1Z1p1NkM0dG1MTlYydGhocExQVWZFTUNEcGU2bzVUQTR6U04tbjVXUGducnZtYTBQdE1pOV92dFIzMjg2NG81QlBmNWNTdW5KS1pZcGViS2Y1eWNUWU9qWGxvVlVQeFZTc08zQ3V1TWstcXVDRlpwQWxqanhzMEptVXZDUy03bUJjQ241QQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Senapred declara alerta roja en Pencahue por incendio forestal cercano a viviendas - CNN Chile",
+     "medio": "CNN Chile",
+     "fecha": "2026-12-08T17:22:23+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUU4tSThwVGI1TFZwa25MM2lVQmZteHVwRFhFeWs2X3JoMm5ma3NGMzNfdG11UjdkN01aRUNRcU9IaVVTbFZXelctSF9qdDNaY05MWVBjeFBDQlhGaHNVN0RCRGdEdlRqRXpkRmhqQmlObDVyTTRFSkM5ejl3X2hxU21rZnhxSk9xQkJEOGpGVS1HR09WRVRPOXdKMkt3Y3kzYUJEWlZqSVhXa1NFZWQ4VGVSZw?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Senapred declara Alerta Roja para la comuna de Pencahue por incendio forestal - VLN Radio",
+     "medio": "VLN Radio",
+     "fecha": "2026-12-08T17:12:23+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdm1oZzlYNVR6Z3ZlSDZjdkRiRThMUjlCWW5jaHBHNXpzSjNxbWN2SWZJa0tkOHI5Sy1kR3ByTjNGdkIwajJfd0NjQlV2NUo2QW94RWNoOXFxaWxMaXBZQmcyTGRna2I4LUJsMTkxeXRTVFV0STlMNm5JR3c1UWxkRHdIOU1QVHdqT0diMzlPZDhSTVkwRG9LeE1nMThDcExRZmROcGdzYzZJWDBGd1VCc2pXVWItVERuZzdYR3RLUFJFd0ktX0JyeGUzNklUZnk1NHNaRU5hUlFRUnNJd0hRYndB?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Alerta Roja en Pencahue por incendio forestal con amenaza a viviendas - 24horas",
+     "medio": "24horas",
+     "fecha": "2026-12-08T17:07:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjMzSXM3bm1IQ25Mb1pROE1xb2lEWXV5V2VGYlc0RXR1ejE0Z2wzNFc3VHdyc1R0VWxBRW1LWnhuWUdPT2Q4R2hPWko5RnoxMmQtM3l2OXNVclU4SkpxVndQNDhWcFVZWXRHeTl2NmMtWmpYdDJnVTBYRGR2QzdLZTdmY1pIM1EyRVl2bWxwbm5yYklCWlJDS2pkUVZ0NmJQd1BuMzFxUVp6SmNxQ3JqLWs0aFZ3UnRDQWdj0gHAAUFVX3lxTE9YMk01amVPWlpKZURWUElQMDFMdnZPTXNYSHY4Wmt0cXhDUW1Dcm9yMUc4dmpkOUEwdXpxUnhTRXFGbng1OHVfbk9Uc0duTEpQRU5ka081RUVFYVRoM2Y0OUh3R0JiSW9Wc2cwczhNRjBoUHBTZjljSXZrNWpBNl96NXB6cUpCYXJCR1Qta2J1dWFJZWJrZi1YaGtqTTNpemZSeFktZk44WGs4REZQcV9iRjFmNjAxOG1OMzRBVkxjcQ?oc=5",
      "sector": null
     }
    ]

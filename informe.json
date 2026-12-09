@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-08T17:03:34+00:00",
+ "generado": "2026-12-09T02:40:18+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "28-11-2026",
-  "hasta": "08-12-2026"
+  "desde": "29-11-2026",
+  "hasta": "09-12-2026"
  },
  "totales": {
-  "alertas": 56,
+  "alertas": 59,
   "sae": 2,
-  "comunas": 2,
+  "comunas": 3,
   "regiones": 13,
   "por_nivel": {
    "AMARILLA": 13,
-   "ATP": 29,
-   "ROJA": 14
+   "ATP": 31,
+   "ROJA": 15
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    17
+    19
    ],
    [
     "crecida de río",
@@ -26,15 +26,15 @@
    ],
    [
     "incendio forestal",
-    9
+    10
    ],
    [
     "evento meteorológico",
-    8
+    7
    ],
    [
     "viento",
-    4
+    5
    ],
    [
     "desborde",
@@ -179,6 +179,15 @@
     "region_link": "coquimbo"
    },
    {
+    "lugar": "Pencahue",
+    "region": "Maule",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "08-12",
+    "comuna_link": "pencahue",
+    "region_link": "maule"
+   },
+   {
     "lugar": "Región de Maule",
     "region": "Maule",
     "nivel": "AMARILLA",
@@ -189,15 +198,6 @@
    }
   ],
   "evento meteorológico": [
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "28-11",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   },
    {
     "lugar": "Región de La Araucanía",
     "region": "La Araucanía",
@@ -298,7 +298,7 @@
  },
  "vigentes": {
   "ROJA": 4,
-  "AMARILLA": 3,
+  "AMARILLA": 4,
   "ATP": 6,
   "regiones_roja": [
    "Atacama",
@@ -306,13 +306,6 @@
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-11-28",
-   "ROJA": 0,
-   "AMARILLA": 1,
-   "ATP": 0,
-   "sae": 0
-  },
   {
    "fecha": "2026-11-29",
    "ROJA": 0,
@@ -378,9 +371,9 @@
   },
   {
    "fecha": "2026-12-08",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
+   "ROJA": 1,
+   "AMARILLA": 1,
+   "ATP": 3,
    "sae": 0
   }
  ],
@@ -443,6 +436,11 @@
      "nivel": "ROJA",
      "ts": "07-12 20:23",
      "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "08-12 14:48",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -499,6 +497,42 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "08-12 21:39",
+   "nivel": "ATP",
+   "lugar": "Región de Valparaíso",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38"
+  },
+  {
+   "ts": "08-12 17:06",
+   "nivel": "ATP",
+   "lugar": "Región de Los Lagos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07"
+  },
+  {
+   "ts": "08-12 15:28",
+   "nivel": "ROJA",
+   "lugar": "Pencahue",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-pencahue-por-incendio-forestal-2026-12-08-14-09-04"
+  },
+  {
+   "ts": "08-12 14:48",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Atacama",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
+  },
   {
    "ts": "08-12 08:48",
    "nivel": "ATP",
@@ -588,42 +622,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-07-10-54-12"
-  },
-  {
-   "ts": "07-12 08:41",
-   "nivel": "ATP",
-   "lugar": "Región de La Araucanía",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-tormentas-electricas-2026-12-07-08-42-07"
-  },
-  {
-   "ts": "06-12 20:15",
-   "nivel": "ROJA",
-   "lugar": "Región de Coquimbo",
-   "tipo": "incendio forestal",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-ovalle-por-incendio-forestal-2026-12-06-18-33-59"
-  },
-  {
-   "ts": "06-12 14:37",
-   "nivel": "ATP",
-   "lugar": "Región de Valparaíso",
-   "tipo": "viento",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-isla-de-pascua-por-precipitaciones-2026-12-06-14-38-38"
-  },
-  {
-   "ts": "06-12 14:16",
-   "nivel": "ATP",
-   "lugar": "Región de Arica y Parinacota",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-06-14-17-48"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
