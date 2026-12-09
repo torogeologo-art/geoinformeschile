@@ -1,13 +1,43 @@
 {
- "generado": "2026-12-09T02:40:05+00:00",
+ "generado": "2026-12-09T15:32:14+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 14,
+ "total_vigentes": 13,
  "alertas": [
+  {
+   "id": "9111ff49f293",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al incremento del caudal del Río Choapa, se registra daños a infraestructura y anegamientos en aproximadamente 20 viviendas del sector de los sectores Cuncumén, Chillepín, Coirón, Tranquilla, Panguesillo, Quelén Bajo, El Quiñe y El Tambo. Debido al a",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-09T12:10:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "c5185ddf02fa",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se mantiene vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A664-1 Probables tormentas eléctricas en zona cordillera austral norte, insular norte y pampa patagónica norte. 09-12 10-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes mantiene el Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Última Esperanza , que se mantiene vigente desde el 07 de diciembre",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-09T11:13:36.3636-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "edd0194c291d",
    "nivel": "ATP",
@@ -167,22 +197,6 @@
    "regiones_extra": []
   },
   {
-   "id": "6e3c04d72027",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A664 Probables tormentas eléctricas en zona cordillera austral norte, insular norte y pampa patagónica norte. 08-12 09-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes declara Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Última Esperanza , vigente desde hoy y hasta que las condiciones así lo a",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-07T11:24:15.1515-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
-  },
-  {
    "id": "d69f9f69dcbb",
    "nivel": "ROJA",
    "tipo": "incendio forestal",
@@ -263,20 +277,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-05T21:24:03.033-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-incendio-forestal-2026-12-04-19-00-56",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "c009a22a350f",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo, tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al incremento del caudal del Río Choapa, se registra daños a infraestructura y anegamientos en aproximadamente 20 viviendas del sector de El Queñe. Debido al aumento del Rio Choapa, en la ciudad de Salamanca se registran daños en el Puente Fiscal gene",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-05T12:37:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -450,7 +450,7 @@
    "comunas": [
     "SALAMANCA"
    ],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-02T13:05:04+00:00",
    "url": "https://t.me/SenapredChile/1708",
    "origen": "telegram",
