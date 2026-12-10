@@ -1,25 +1,6 @@
 {
- "generado": "2026-12-09T15:34:00+00:00",
- "desde": "2026-12-07T15:33:58Z",
+ "generado": "2026-12-10T05:57:38+00:00",
+ "desde": "2026-12-08T05:57:37Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "VW4dY54uFYs",
-     "url": "https://www.youtube.com/watch?v=VW4dY54uFYs",
-     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
-     "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-12-07T18:39:49Z",
-     "live": true,
-     "score": 5.0,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  }
- }
+ "zonas": {}
 }
