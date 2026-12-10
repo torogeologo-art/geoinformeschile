@@ -1,6 +1,65 @@
 {
- "generado": "2026-12-10T05:57:38+00:00",
- "desde": "2026-12-08T05:57:37Z",
+ "generado": "2026-12-10T22:23:15+00:00",
+ "desde": "2026-12-08T22:23:14Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "pSUFtfimV7M",
+     "url": "https://www.youtube.com/watch?v=pSUFtfimV7M",
+     "titulo": "UNIVERSIDAD DE CHILE VS COQUIMBO UNIDO - SEMIFINALES VUELTA - SoloDeportes EN VIVO",
+     "canal": "SoloDeportes FM",
+     "publicado": "2026-12-10T20:58:01Z",
+     "live": true,
+     "score": 7.88,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "qT-ywY2rQBM",
+     "url": "https://www.youtube.com/watch?v=qT-ywY2rQBM",
+     "titulo": "Universidad de Chile vs Coquimbo En Vivo 🔴 Semifinal Copa Chile 2026 ¡Partido de Hoy! Simulación",
+     "canal": "Balón En Llamas ",
+     "publicado": "2026-12-10T20:53:41Z",
+     "live": true,
+     "score": 7.88,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "UU0q9LhVSRE",
+     "url": "https://www.youtube.com/watch?v=UU0q9LhVSRE",
+     "titulo": "[EN VIVO] Universidad de Chile vs Coquimbo Unido | Semifinal Copa Chile | Día a Día Deportes",
+     "canal": "Diario El Día",
+     "publicado": "2026-12-10T20:40:11Z",
+     "live": true,
+     "score": 7.86,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "9dstaiL0qVA",
+     "url": "https://www.youtube.com/watch?v=9dstaiL0qVA",
+     "titulo": "ASÍ ES SAN PEDRO DE ATACAMA! 🇨🇱 PRIMERAS IMPRESIONES",
+     "canal": "Fabri y Rochi",
+     "publicado": "2026-12-10T21:18:54Z",
+     "live": true,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }
