@@ -291,5 +291,9 @@
 "sector puente colmo|valparaiso": null,
 "sector bypass|salamanca": null,
 "sector bypass|coquimbo": null,
-"sectores cuncumen|coquimbo": null
+"sectores cuncumen|coquimbo": null,
+"sector el quene|coquimbo": {
+"lat": -31.81617,
+"lon": -70.93234
+}
 }

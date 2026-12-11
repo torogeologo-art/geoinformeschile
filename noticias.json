@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T22:24:50+00:00",
+ "generado": "2026-12-11T11:44:01+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1375,6 +1375,34 @@
    "comuna": "Coquimbo",
    "noticias": [
     {
+     "titulo": "Deshielos mantienen a decenas de personas aisladas: viviendas bajo amenaza por crecidas de ríos - http://www.diariolaregion.cl",
+     "medio": "http://www.diariolaregion.cl",
+     "fecha": "2026-12-08T20:49:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNEFycEQ5N21sUVg2Zk56YUg1eWxRcGRJYnNHYU11dXJLSjM3VGR2SlpnNjFVcnZqLVdkbTdBeHUyT2RKLXlMTVdRajQzbjlTcVpVU251bEI0QnlORTcwSVJKZ3dMcmo4VmVYUnlGZHRxakNDY0FSSTBfRk9vSWhDc0xjd3owcTBVbHJldE5UNFF5SlhYSVFvR0c5MFBSQU16TXVNSXZZbDROVWZBbk1MdFFvTXNQN1FCcXdVRkxQS3JGbTQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Desbordes de ríos golpean a la Región de Coquimbo: hay viviendas inundadas y decenas de personas aisladas - Mi Radio",
+     "medio": "Mi Radio",
+     "fecha": "2026-12-08T14:08:47+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbDVBdkZCd0ZUdUNyTmRvRGlycTh1N1hWaXJ3VkpSVmozNnB0NVhkNXVrQ0o0SUtoU3ZjS0p3MTFOYUM2ZVFpcGQwZ25xWkZuamRJdkFzcURsb096V0RWelUtWVRPWWo2Y0ZoblpKTF9VbHVMNlhaYzcxcmh3ZzhzQ0NIbUZ3cVJ2cnpSVW9wa0Q3UHd2aE1UTW5DLXJhV1JwUEtxak51a1A3Q1YxRTRKOEdnWkpQTnZyNGdibW8ySld4cEloWjBWVnhxYlNEYUdfZk1iN2cxVnk?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Mantienen Alerta Roja en siete comunas de Coquimbo: 93 personas permanecen aisladas - Radio Maray",
+     "medio": "Radio Maray",
+     "fecha": "2026-12-06T14:44:51+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2NOQlMtRlBTQjM2bUtRYXVRVEFERVJsR3ZLRFd5bTdVLXFveGliMjZ0LVM2UExJSVhnZDJyREFkX21rRDhlcThkTGRmTWtwTnE5Z213Vk9BemJUNmFJZUpIdVQ3QTNaR2lPNkFJWkZPN2ktUHJtX2gxNWhVS1hTUW5DX1I0ZG5OZjB5bXJCbzhXbnY5YkxURTBOc0NzYmE2V0xXQkpLTF9TQTZTN1dtMjN0TXA0VmpleGtxblphNVk2WHFB?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "SENAPRED mantiene Alerta Roja en siete comunas de la Región de Coquimbo por desbordes: reportan personas aisladas y daños en infraestructura - Mi Radio",
+     "medio": "Mi Radio",
+     "fecha": "2026-12-05T15:55:43+00:00",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWnVCSy1Gci1nZDhITnFqcl9jRTUzNXV4ZDRHRUJ6UEhOUUI0NXppWkJZR254Y0hUVXo4UDFCSVMzZ0tucTZEY0dEc3dkZ2hMd013enhaOHROY1NIb2ZoSEI0VU01NlpvZ3JzQ0xLQm1qdmRmUXd3NHR1MnEtUV9rMHFGRlRUeGR5WEltdXlFei1yZHNyM1ZOXzQxaWdQYl93X3J3Q1RTenQxREtlR2RnMkFyN08xS2wwVTVoQlpOZWZyb01mQ0FUODhTN2Q0ZUhpTlVxSUg4ZThfX1lEZG8xaFFpYVQxemtiZGdVZEVSWUh5a2dmYURDeTZDWGV3dW53bnZYUlNpNA?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Cuáles son las siete comunas de la región de Coquimbo en alerta roja y por qué - Teletrece",
      "medio": "Teletrece",
      "fecha": "2026-11-16T10:52:09+00:00",
@@ -1427,42 +1455,6 @@
       "lat": -30.00637,
       "lon": -71.37885
      }
-    },
-    {
-     "titulo": "Senapred ordena evacuar sector de Ovalle por desborde del río Grande y activa mensajería SAE - ADN Radio",
-     "medio": "ADN Radio",
-     "fecha": "2026-11-12T17:57:32+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTmx1WHh6U2FsVWJZTVloRl9GRURBY1hPVW9oUUs3UGhZUjllVnl1YTB0emg3MC1JNVlJTFZXd2NjTjJqbWI1NVdhbHR6Q2MxTVZxVTZSZUlySGViS3NzQ3I3YU9rRWFIdWdBQXZJV296LXhZRlNUQlljVVNOTU15b0ZZdHJMWXNZQUZ5ZE1WUXgtRVh3Y01EMlRiRVhzcUdWRktBTzRoczNFVUdmRW5FUEFfUkFkMXhXZmFyZ00wdkxMSmc1RHMtTUw2eVBCa2xmQjRnZTZ4cUVJSUx60gHwAUFVX3lxTE9SUXhnYk1BUDVjdDh5a0dGZXZ5amFrcFI1R0hYUVhpdFE1d2tuWW5LSEZpdDNqeTNKUlI0MWVBbHNwbDFqX0IxY3hZRWNWdDZCbEpVMmhoZUFRY3VLdzdTNG5JOG5EblJ1T2hPZEZFaUFMMmNzczFSTDJBRER1ZXZvUzRvVFVEQkFoNXdTeWFObkdZeHZ3SHhjVkpTeUVqVC1Hb256UzZwakRYRE5sMFVNbWFnOEtackVRUkhSenRIblJxRlVzU09KRXVtSmRZTnBNLVNsRWRKMDEzakNFTlE4RE8tZHF5ejJyZjE3bDN5SA?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Senapred llama a evacuar sector La Ensenada de Ovalle por desborde del río Grande - BioBioChile",
-     "medio": "BioBioChile",
-     "fecha": "2026-11-12T17:26:45+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUjI3ektxWm9rZlF1clRRUExLZlYtRk84c3VMYlhJX2M5YmJvS3lvOVZRcnUxU25kMjluZ0lpZ09rcGdjc1VlWjFpbXpqU3dPalZpb2ZMYzdGbDdieUUxQUNuYlBrVnNNNGlnMkpiLU1fYVNQWlBJRG16dV9HYUVwNFpvOWJQU1JnUkpUYjc1VDdsbzJHRTg2OW5sMzFSeEFtWUc4Y1lNRk1sUzlCVnNxV0Zqcjhzc0xDOWd3RWtCNlJKc3Y5YjFJaUN3YzdUX1FWOHpQa3RjaHdFdGg5S1RnVWJtWkdqZ0VPN0tfMHg3elBEdmpL?oc=5",
-     "sector": {
-      "nombre": "sector La Ensenada",
-      "lat": -30.00637,
-      "lon": -71.37885
-     }
-    },
-    {
-     "titulo": "Alerta en Ovalle: SENAPRED ordena evacuar sector La Ensenada por desborde del Río Grande - Radio Agricultura",
-     "medio": "Radio Agricultura",
-     "fecha": "2026-11-12T17:05:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQnRTd1R5dV8zRnhwNUd2akZHWHY5NFpoTHZCaHRoYVl3Qm1YRnF4RzlwRUN4bWdlcjNPSkpnVE0wUjl4R2pBaXROZE5faEh2bWw3dzE4bzB6RmtaMDh4eGdRVGR3UWhtclRZZUdTVXA2OUlFVkRQdnBrQXNYdzJnSTRoZHZ3MEljSVQzOXcwOF8wSi1WcER2STBIeE10MnptTXFibGxzUlAzZ1pCVGxRcWV6WThILXR4a19vSEJPTEtUcFJVNUctc0JnSU1aQTJzX3BPd2YwZ016M1NERERiNQ?oc=5",
-     "sector": {
-      "nombre": "sector La Ensenada",
-      "lat": -30.00637,
-      "lon": -71.37885
-     }
-    },
-    {
-     "titulo": "Las lluvias volvieron a complicar a Coquimbo: cortes de rutas y quebradas activadas - Diario de Cuyo",
-     "medio": "Diario de Cuyo",
-     "fecha": "2026-08-18T12:21:09+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2RvbjVSRzlMSUtZaUhmMGNLUHFTeU5QUXFRYlREV2hhWGlJSHk5V3dkSHdvZ0ZfQmMyd2RqdnhoYWx4ZXhQVXN4cDg5a3RwTmhnM3k2bkdRaEtJR1ZWcTZRb0ZyNGlLeGRHeTJKRVBmQnI4M05yUlJ6anVpQURqMWpENW5mMFFFY3c0ZDFpWTZZS2pTS200TW01cFFQMmFZWktyZzB3ZndLOWRzS2dLcHBjVFY0SDQ?oc=5",
-     "sector": null
     }
    ]
   },
