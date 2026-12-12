@@ -1,25 +1,6 @@
 {
- "generado": "2026-12-11T11:44:04+00:00",
- "desde": "2026-12-09T11:44:02Z",
+ "generado": "2026-12-12T04:32:25+00:00",
+ "desde": "2026-12-10T04:32:23Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "So_47G2BTxs",
-     "url": "https://www.youtube.com/watch?v=So_47G2BTxs",
-     "titulo": "EN VIVO DESDE CALAMA - Primera edición de Punto de Prensa – 11 diciembre 2026",
-     "canal": "diarioenlalinea",
-     "publicado": "2026-12-11T11:02:06Z",
-     "live": true,
-     "score": 7.94,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  }
- }
+ "zonas": {}
 }
