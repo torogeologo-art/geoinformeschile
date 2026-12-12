@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-12T04:33:54+00:00",
+ "generado": "2026-12-12T20:11:26+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "02-12-2026",
   "hasta": "12-12-2026"
  },
  "totales": {
-  "alertas": 86,
-  "sae": 2,
-  "comunas": 3,
-  "regiones": 14,
+  "alertas": 87,
+  "sae": 1,
+  "comunas": 2,
+  "regiones": 15,
   "por_nivel": {
-   "ROJA": 16,
-   "ATP": 56,
-   "AMARILLA": 14
+   "AMARILLA": 15,
+   "ROJA": 15,
+   "ATP": 57
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    45
+    48
    ],
    [
     "incendio forestal",
@@ -34,14 +34,18 @@
    ],
    [
     "desborde",
-    7
+    6
    ],
    [
     "evento meteorológico",
-    7
+    5
    ],
    [
     "nevadas",
+    1
+   ],
+   [
+    "marejadas",
     1
    ]
   ]
@@ -164,6 +168,15 @@
     "ts": "09-12",
     "comuna_link": "",
     "region_link": "libertador general bernardo o'higgins"
+   },
+   {
+    "lugar": "Región de Antofagasta",
+    "region": "Antofagasta",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "12-12",
+    "comuna_link": "",
+    "region_link": "antofagasta"
    }
   ],
   "incendio forestal": [
@@ -309,15 +322,6 @@
   ],
   "desborde": [
    {
-    "lugar": "SALAMANCA",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": true,
-    "ts": "02-12",
-    "comuna_link": "salamanca",
-    "region_link": "coquimbo"
-   },
-   {
     "lugar": "Región de Coquimbo",
     "region": "Coquimbo",
     "nivel": "ROJA",
@@ -356,20 +360,11 @@
     "region_link": "antofagasta"
    },
    {
-    "lugar": "Región de Biobío",
-    "region": "Biobío",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "02-12",
-    "comuna_link": "",
-    "region_link": "biobio"
-   },
-   {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
     "region": "Magallanes y de la Antártica Chilena",
     "nivel": "ATP",
     "sae": false,
-    "ts": "02-12",
+    "ts": "03-12",
     "comuna_link": "",
     "region_link": "magallanes y de la antartica chilena"
    }
@@ -384,12 +379,23 @@
     "comuna_link": "",
     "region_link": "nuble"
    }
+  ],
+  "marejadas": [
+   {
+    "lugar": "Región de Tarapacá",
+    "region": "Tarapacá",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "12-12",
+    "comuna_link": "",
+    "region_link": "tarapaca"
+   }
   ]
  },
  "vigentes": {
   "ROJA": 3,
   "AMARILLA": 3,
-  "ATP": 13,
+  "ATP": 14,
   "regiones_roja": [
    "Atacama",
    "Coquimbo"
@@ -398,10 +404,10 @@
  "serie": [
   {
    "fecha": "2026-12-02",
-   "ROJA": 2,
+   "ROJA": 1,
    "AMARILLA": 1,
-   "ATP": 4,
-   "sae": 1
+   "ATP": 2,
+   "sae": 0
   },
   {
    "fecha": "2026-12-03",
@@ -464,6 +470,13 @@
    "ROJA": 0,
    "AMARILLA": 0,
    "ATP": 10,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-12",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 3,
    "sae": 0
   }
  ],
@@ -633,11 +646,52 @@
      "nivel": "AMARILLA",
      "ts": "10-12 18:17",
      "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "12-12 16:32",
+     "estado": "VIGENTE"
     }
    ]
   }
  ],
  "cronologia": [
+  {
+   "ts": "12-12 16:32",
+   "nivel": "ATP",
+   "lugar": "Región de Antofagasta",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14"
+  },
+  {
+   "ts": "12-12 15:01",
+   "nivel": "ATP",
+   "lugar": "Región de Tarapacá",
+   "tipo": "marejadas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22"
+  },
+  {
+   "ts": "12-12 13:48",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Atacama",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
+  },
+  {
+   "ts": "12-12 01:37",
+   "nivel": "ATP",
+   "lugar": "Región de Valparaíso",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50"
+  },
   {
    "ts": "11-12 18:34",
    "nivel": "ATP",
@@ -727,42 +781,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09"
-  },
-  {
-   "ts": "10-12 23:13",
-   "nivel": "ATP",
-   "lugar": "Región de Los Ríos",
-   "tipo": "viento",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-10-23-15-46"
-  },
-  {
-   "ts": "10-12 22:47",
-   "nivel": "ROJA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "desborde",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12"
-  },
-  {
-   "ts": "10-12 22:46",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "crecida de río",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25"
-  },
-  {
-   "ts": "10-12 20:06",
-   "nivel": "ROJA",
-   "lugar": "Región de Coquimbo",
-   "tipo": "desborde",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
