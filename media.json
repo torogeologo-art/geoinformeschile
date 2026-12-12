@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-12T04:33:53+00:00",
- "desde": "2026-12-10T04:33:51Z",
+ "generado": "2026-12-12T20:10:11+00:00",
+ "desde": "2026-12-10T20:10:09Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "IHoPwVPnvmU",
+     "url": "https://www.youtube.com/watch?v=IHoPwVPnvmU",
+     "titulo": "ASÍ ES LA CIUDAD DONDE VERANEAN LOS CHILENOS! 🇨🇱 LA SERENA",
+     "canal": "Fabri y Rochi",
+     "publicado": "2026-12-12T18:59:40Z",
+     "live": true,
+     "score": 0.9,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }

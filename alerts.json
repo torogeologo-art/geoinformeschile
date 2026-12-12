@@ -1,13 +1,80 @@
 {
- "generado": "2026-12-12T04:33:41+00:00",
+ "generado": "2026-12-12T20:10:09+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 19,
+ "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "a1b8a4ab5f89",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , está vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A671-1 Viento normal a moderado en cordillera de la costa y cordillera con probabilidad de ventisca 12-12 14-12 Abrir aquí Aviso A681 Probables tormentas eléctricas en el tramo sur de la región. 14-12 14-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta modifica el evento de la Alerta Temprana Preventiva Regional a evento me",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-12T16:32:28.2828-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "f9e34b5f198b",
+   "nivel": "ATP",
+   "tipo": "marejadas",
+   "titulo": "Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas",
+   "descripcion": "El Centro Meteorológico Marítimo Regional de Valparaíso, dependiente de la Gobernación Marítima de Valparaíso, mediante su Aviso N° 52 informa que debido al paso de un sistema frontal en el hemisferio norte es esperan marejadas con dirección noroeste entre Arica hasta Golfo de Arauco, incluyendo el Archipiélago Juan Fernández, según el siguiente detalle: Archipiélago Juan Fernández&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : lunes 14 de diciembre (AM). Arica y Golfo de Arauco &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-12T15:01:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Libertador General Bernardo O'Higgins",
+    "Maule",
+    "Biobío",
+    "Arica y Parinacota",
+    "Parinacota",
+    "Ñuble"
+   ]
+  },
+  {
+   "id": "3bb4085d1911",
+   "nivel": "AMARILLA",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A667 Probables tormenta eléctricas asociadas con chubascos aislados en sectores de precordillera y cordillera. 10-12 12-12 Abrir Aquí Aviso A671-1 Viento normal a moderado con probabilidad de ventisca en cordillera de la región. 12-12 14-12 Abrir Aquí Aviso A679 Viento normal a moderado con probabilidad de tormentas de arena en el litoral de la provincia de Huasco",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-12T13:48:11.1111-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "6118ad41b3bb",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica cobertura Alerta Temprana Preventiva para la Región de Valparaíso, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Valparaíso: Alertamiento Pronóstico Inicio Fin Enlace Aviso A674-2 Viento normal a moderado en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos y cordillera de la región. 12-12 13-12 Abrir aquí Aviso A675-2 Probables tormentas eléctricas probabilidad de granizos y fuertes rachas de vientos locales en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos y cordi",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-12T01:37:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "a424930e848c",
    "nivel": "ATP",
@@ -19,20 +86,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-11T18:34:24.2424-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "f19e66133acc",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Valparaíso: Alertamiento Pronóstico Inicio Fin Enlace Aviso A672 Precipitaciones normales a moderadas en Archipiélago Juan Fernández. 11-12 11-12 Abrir aquí Aviso A673 Viento normal a moderado en Archipiélago Juan Fernández. 11-12 11-12 Abrir aquí Aviso A674-2 Viento normal a moderado en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos y cordillera de la región. 12-12 13-12 Abrir aquí Avi",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-11T16:40:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -249,20 +302,6 @@
    "regiones_extra": []
   },
   {
-   "id": "fd1b7210fe95",
-   "nivel": "AMARILLA",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se modifica cobertura Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A667 Probables tormenta eléctricas asociadas con chubascos aislados en sectores de precordillera y cordillera. 10-12 12-12 Abrir Aquí Aviso A668 Nevadas normales a moderadas con probabilidad de ventiscas en sector cordillerano. 11-12 12-12 Abrir Aquí Aviso A671 Viento normal a moderado con probabilidad de ventisca en sector de cordillera. 09-12 12-12 Abrir Aquí Avi",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-10T18:44:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "e25e4e39f853",
    "nivel": "AMARILLA",
    "tipo": "evento meteorológico",
@@ -287,20 +326,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-10T18:05:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-san-jose-de-maipo-puente-alto-pirque-la-florida-penalolen-la-reina-las-condes-lo-barnechea-vitacura-y-colina-por-evento-meteorologico-2026-12-10-18-21-56",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "b90bb795bc54",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , está vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A671 Viento normal a moderado en cordillera de la costa y cordillera con probabilidad de ventisca 10-12 12-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta declara Alerta Temprana Preventiva Regional por viento , vigente desde hoy y hasta que las condiciones así lo ameriten. La declaración de esta alerta se constituye como",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-09T13:25:07.077-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14",
    "origen": "senapred_web",
    "regiones_extra": []
   },
