@@ -1,43 +1,43 @@
 {
- "generado": "2026-12-13T08:40:56+00:00",
+ "generado": "2026-12-14T00:11:30+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "03-12-2026",
-  "hasta": "13-12-2026"
+  "desde": "04-12-2026",
+  "hasta": "14-12-2026"
  },
  "totales": {
-  "alertas": 87,
+  "alertas": 88,
   "sae": 1,
-  "comunas": 5,
+  "comunas": 4,
   "regiones": 15,
   "por_nivel": {
-   "ROJA": 14,
-   "ATP": 57,
-   "AMARILLA": 16
+   "AMARILLA": 17,
+   "ATP": 58,
+   "ROJA": 13
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    49
+    52
    ],
    [
     "viento",
     9
    ],
    [
-    "crecida de río",
-    8
-   ],
-   [
     "incendio forestal",
     8
    ],
    [
-    "evento meteorológico",
-    6
+    "crecida de río",
+    7
    ],
    [
     "desborde",
+    5
+   ],
+   [
+    "evento meteorológico",
     5
    ],
    [
@@ -226,44 +226,6 @@
     "region_link": "los rios"
    }
   ],
-  "crecida de río": [
-   {
-    "lugar": "Tierra Amarilla",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "03-12",
-    "comuna_link": "tierra amarilla",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "07-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": true,
-    "ts": "07-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "03-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   }
-  ],
   "incendio forestal": [
    {
     "lugar": "Región de Atacama",
@@ -311,6 +273,55 @@
     "region_link": "maule"
    }
   ],
+  "crecida de río": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "07-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "07-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "AMARILLA",
+    "sae": false,
+    "ts": "03-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   }
+  ],
+  "desborde": [
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "04-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "10-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   }
+  ],
   "evento meteorológico": [
    {
     "lugar": "Región de La Araucanía",
@@ -347,35 +358,6 @@
     "ts": "12-12",
     "comuna_link": "",
     "region_link": "tarapaca"
-   },
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "03-12",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   }
-  ],
-  "desborde": [
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "04-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "10-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
    }
   ],
   "nevadas": [
@@ -413,9 +395,9 @@
  "serie": [
   {
    "fecha": "2026-12-03",
-   "ROJA": 1,
+   "ROJA": 0,
    "AMARILLA": 1,
-   "ATP": 1,
+   "ATP": 0,
    "sae": 0
   },
   {
@@ -479,6 +461,13 @@
    "ROJA": 0,
    "AMARILLA": 3,
    "ATP": 5,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-13",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 2,
    "sae": 0
   }
  ],
@@ -672,6 +661,33 @@
  ],
  "cronologia": [
   {
+   "ts": "13-12 14:41",
+   "nivel": "ATP",
+   "lugar": "Región de Los Lagos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07"
+  },
+  {
+   "ts": "13-12 14:25",
+   "nivel": "ATP",
+   "lugar": "Región de La Araucanía",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26"
+  },
+  {
+   "ts": "13-12 13:21",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Atacama",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
+  },
+  {
    "ts": "12-12 20:49",
    "nivel": "ATP",
    "lugar": "Región de Magallanes y de la Antártica Chilena",
@@ -769,33 +785,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19"
-  },
-  {
-   "ts": "11-12 16:15",
-   "nivel": "ATP",
-   "lugar": "Región de La Araucanía",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-10-21-01-26"
-  },
-  {
-   "ts": "11-12 15:58",
-   "nivel": "ATP",
-   "lugar": "Región de Los Lagos",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07"
-  },
-  {
-   "ts": "11-12 15:45",
-   "nivel": "ATP",
-   "lugar": "Región de Coquimbo",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
