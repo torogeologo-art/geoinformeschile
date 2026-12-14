@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T00:11:29+00:00",
- "desde": "2026-12-12T00:11:28Z",
+ "generado": "2026-12-14T14:14:29+00:00",
+ "desde": "2026-12-12T14:14:28Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -9,24 +9,31 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "gDaofdvNCjg",
-     "url": "https://www.youtube.com/watch?v=gDaofdvNCjg",
-     "titulo": "(( EN VIVO )) ⚽️ Copa Chile 2026 - Gran Final: Colo-Colo vs. Universidad de Chile 🏆",
-     "canal": "Radio Sport Chile",
-     "publicado": "2026-12-12T00:14:24Z",
-     "live": true,
-     "score": 2.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
      "id": "pcvb3QizeYA",
      "url": "https://www.youtube.com/watch?v=pcvb3QizeYA",
      "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
      "canal": "La Serena Drone",
      "publicado": "2026-12-12T22:29:07Z",
      "live": true,
-     "score": -4.14,
+     "score": -5.0,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "tsaaT1S83xk",
+     "url": "https://www.youtube.com/watch?v=tsaaT1S83xk",
+     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 14 de diciembre 2026.",
+     "canal": "Atacama Noticias",
+     "publicado": "2026-12-14T11:36:41Z",
+     "live": true,
+     "score": 7.78,
      "verificado": false,
      "embeddable": true
     }
