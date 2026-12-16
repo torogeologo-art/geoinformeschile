@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-16T05:15:30+00:00",
+ "generado": "2026-12-16T16:15:53+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "06-12-2026",
   "hasta": "16-12-2026"
  },
  "totales": {
-  "alertas": 94,
+  "alertas": 92,
   "sae": 1,
   "comunas": 4,
   "regiones": 15,
   "por_nivel": {
+   "ATP": 64,
    "AMARILLA": 17,
-   "ATP": 65,
-   "ROJA": 12
+   "ROJA": 11
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    63
+    62
    ],
    [
     "viento",
@@ -38,7 +38,7 @@
    ],
    [
     "incendio forestal",
-    4
+    3
    ],
    [
     "marejadas",
@@ -67,24 +67,6 @@
     "region_link": "metropolitana de santiago"
    },
    {
-    "lugar": "Región de Los Ríos",
-    "region": "Los Ríos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "06-12",
-    "comuna_link": "",
-    "region_link": "los rios"
-   },
-   {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "06-12",
-    "comuna_link": "",
-    "region_link": "la araucania"
-   },
-   {
     "lugar": "Región de Arica y Parinacota",
     "region": "Arica y Parinacota",
     "nivel": "ATP",
@@ -92,6 +74,24 @@
     "ts": "06-12",
     "comuna_link": "",
     "region_link": "arica y parinacota"
+   },
+   {
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "07-12",
+    "comuna_link": "",
+    "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Los Ríos",
+    "region": "Los Ríos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "07-12",
+    "comuna_link": "",
+    "region_link": "los rios"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -311,15 +311,6 @@
   ],
   "incendio forestal": [
    {
-    "lugar": "Región de Metropolitana de Santiago",
-    "region": "Metropolitana de Santiago",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "06-12",
-    "comuna_link": "",
-    "region_link": "metropolitana de santiago"
-   },
-   {
     "lugar": "Región de Coquimbo",
     "region": "Coquimbo",
     "nivel": "ROJA",
@@ -362,7 +353,7 @@
  "vigentes": {
   "ROJA": 2,
   "AMARILLA": 4,
-  "ATP": 4,
+  "ATP": 5,
   "regiones_roja": [
    "Atacama",
    "Coquimbo"
@@ -371,9 +362,9 @@
  "serie": [
   {
    "fecha": "2026-12-06",
-   "ROJA": 2,
+   "ROJA": 1,
    "AMARILLA": 1,
-   "ATP": 4,
+   "ATP": 2,
    "sae": 0
   },
   {
@@ -438,42 +429,16 @@
    "AMARILLA": 3,
    "ATP": 2,
    "sae": 0
+  },
+  {
+   "fecha": "2026-12-16",
+   "ROJA": 0,
+   "AMARILLA": 0,
+   "ATP": 1,
+   "sae": 0
   }
  ],
  "escalamientos": [
-  {
-   "lugar": "Región de Metropolitana de Santiago",
-   "region": "Metropolitana de Santiago",
-   "sae": false,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "06-12 10:08",
-     "estado": "CANCELADA"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "09-12 16:46",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "10-12 18:05",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "10-12 19:51",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "14-12 11:53",
-     "estado": "CANCELADA"
-    }
-   ]
-  },
   {
    "lugar": "Región de Coquimbo",
    "region": "Coquimbo",
@@ -602,6 +567,34 @@
    ]
   },
   {
+   "lugar": "Región de Metropolitana de Santiago",
+   "region": "Metropolitana de Santiago",
+   "sae": false,
+   "max": "AMARILLA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "09-12 16:46",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "10-12 18:05",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "10-12 19:51",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "14-12 11:53",
+     "estado": "CANCELADA"
+    }
+   ]
+  },
+  {
    "lugar": "Región de Tarapacá",
    "region": "Tarapacá",
    "sae": false,
@@ -621,6 +614,15 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "16-12 12:46",
+   "nivel": "ATP",
+   "lugar": "Región de Los Ríos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-16-12-50-05"
+  },
   {
    "ts": "15-12 20:09",
    "nivel": "ATP",
@@ -737,15 +739,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19"
-  },
-  {
-   "ts": "14-12 11:53",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Metropolitana de Santiago",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-san-jose-de-maipo-puente-alto-pirque-la-florida-penalolen-la-reina-las-condes-lo-barnechea-vitacura-y-colina-por-evento-meteorologico-2026-12-10-18-21-56"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
