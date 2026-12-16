@@ -1,39 +1,21 @@
 {
- "generado": "2026-12-15T11:37:35+00:00",
- "desde": "2026-12-13T11:37:34Z",
+ "generado": "2026-12-16T05:14:46+00:00",
+ "desde": "2026-12-14T05:14:45Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "FhQol_Z66X0",
-     "url": "https://www.youtube.com/watch?v=FhQol_Z66X0",
-     "titulo": "DESDE CALAMA – INFORMATIVO PUNTO DE PRENSA – 15 DICIEMBRE 2026",
-     "canal": "diarioenlalinea",
-     "publicado": "2026-12-15T10:55:36Z",
-     "live": true,
-     "score": 7.94,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "coquimbo": {
    "comuna": "Coquimbo",
    "region": "Coquimbo",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "Z8TVqb_8QVk",
-     "url": "https://www.youtube.com/watch?v=Z8TVqb_8QVk",
+     "id": "S_sn92oY6Q8",
+     "url": "https://www.youtube.com/watch?v=S_sn92oY6Q8",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
      "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-12-15T00:32:18Z",
+     "publicado": "2026-12-15T16:51:25Z",
      "live": true,
-     "score": 7.08,
+     "score": 6.97,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +26,7 @@
      "canal": "La Serena Drone",
      "publicado": "2026-12-14T22:50:04Z",
      "live": true,
-     "score": -3.07,
+     "score": -4.53,
      "verificado": false,
      "embeddable": true
     }
