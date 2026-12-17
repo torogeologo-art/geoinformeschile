@@ -1,42 +1,13 @@
 {
- "generado": "2026-12-17T16:51:00+00:00",
- "desde": "2026-12-15T16:50:59Z",
+ "generado": "2026-12-17T21:00:16+00:00",
+ "desde": "2026-12-15T21:00:14Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "S_sn92oY6Q8",
-     "url": "https://www.youtube.com/watch?v=S_sn92oY6Q8",
-     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
-     "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-12-15T16:51:25Z",
-     "live": true,
-     "score": 5.0,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "atacama": {
    "comuna": "Atacama",
    "region": "Atacama",
    "alerta": "ROJA",
    "videos": [
-    {
-     "id": "W963IqHF60E",
-     "url": "https://www.youtube.com/watch?v=W963IqHF60E",
-     "titulo": "Transmisión en vivo Sesión Ordinaria N° 74 (17.12.2026) Concejo Municipal de Caldera - Atacama",
-     "canal": "Concejo Municipal Caldera - Atacama",
-     "publicado": "2026-12-17T04:14:05Z",
-     "live": true,
-     "score": 6.95,
-     "verificado": false,
-     "embeddable": true
-    },
     {
      "id": "h8YcVIcweV0",
      "url": "https://www.youtube.com/watch?v=h8YcVIcweV0",
@@ -44,7 +15,25 @@
      "canal": "Seismic Desk",
      "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 4.44,
+     "score": 4.1,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "uiku0C30aho",
+     "url": "https://www.youtube.com/watch?v=uiku0C30aho",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.3 Chile (Colchane) y M 6.4 Nueva Zelanda • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-17T15:25:37Z",
+     "live": true,
+     "score": 4.54,
      "verificado": false,
      "embeddable": true
     }
