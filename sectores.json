@@ -1,17 +1,5 @@
 {
- "generado": "2026-12-17T10:24:28+00:00",
+ "generado": "2026-12-17T16:50:52+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
- "sectores": [
-  {
-   "nombre": "sector El Queñe",
-   "lat": -31.81617,
-   "lon": -70.93234,
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "sae": false,
-   "lugar": "Coquimbo",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
-   "ts": "2026-12-16T19:45"
-  }
- ]
+ "sectores": []
 }

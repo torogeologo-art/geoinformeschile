@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:24:38+00:00",
+ "generado": "2026-12-17T16:51:01+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "07-12-2026",
@@ -11,14 +11,14 @@
   "comunas": 4,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 65,
+   "ATP": 64,
    "AMARILLA": 18,
-   "ROJA": 11
+   "ROJA": 12
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    62
+    60
    ],
    [
     "viento",
@@ -30,11 +30,11 @@
    ],
    [
     "crecida de río",
-    6
+    7
    ],
    [
     "desborde",
-    6
+    7
    ],
    [
     "incendio forestal",
@@ -71,13 +71,13 @@
     "region_link": "metropolitana de santiago"
    },
    {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
+    "lugar": "Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
     "nivel": "ATP",
     "sae": false,
     "ts": "07-12",
     "comuna_link": "",
-    "region_link": "la araucania"
+    "region_link": "arica y parinacota"
    },
    {
     "lugar": "Región de Los Ríos",
@@ -89,11 +89,20 @@
     "region_link": "los rios"
    },
    {
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "08-12",
+    "comuna_link": "",
+    "region_link": "la araucania"
+   },
+   {
     "lugar": "Región de Los Lagos",
     "region": "Los Lagos",
     "nivel": "ATP",
     "sae": false,
-    "ts": "07-12",
+    "ts": "08-12",
     "comuna_link": "",
     "region_link": "los lagos"
    },
@@ -102,18 +111,9 @@
     "region": "Magallanes y de la Antártica Chilena",
     "nivel": "ATP",
     "sae": false,
-    "ts": "07-12",
+    "ts": "09-12",
     "comuna_link": "",
     "region_link": "magallanes y de la antartica chilena"
-   },
-   {
-    "lugar": "Región de Arica y Parinacota",
-    "region": "Arica y Parinacota",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "07-12",
-    "comuna_link": "",
-    "region_link": "arica y parinacota"
    },
    {
     "lugar": "Región de Maule",
@@ -359,7 +359,7 @@
  "vigentes": {
   "ROJA": 2,
   "AMARILLA": 4,
-  "ATP": 8,
+  "ATP": 6,
   "regiones_roja": [
    "Atacama",
    "Coquimbo"
@@ -370,7 +370,7 @@
    "fecha": "2026-12-07",
    "ROJA": 2,
    "AMARILLA": 2,
-   "ATP": 6,
+   "ATP": 3,
    "sae": 1
   },
   {
@@ -434,6 +434,13 @@
    "ROJA": 1,
    "AMARILLA": 2,
    "ATP": 4,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-17",
+   "ROJA": 1,
+   "AMARILLA": 0,
+   "ATP": 2,
    "sae": 0
   }
  ],
@@ -614,6 +621,33 @@
  ],
  "cronologia": [
   {
+   "ts": "17-12 13:26",
+   "nivel": "ATP",
+   "lugar": "Región de Valparaíso",
+   "tipo": "crecida de río",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23"
+  },
+  {
+   "ts": "17-12 13:15",
+   "nivel": "ROJA",
+   "lugar": "Región de Coquimbo",
+   "tipo": "desborde",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42"
+  },
+  {
+   "ts": "17-12 10:49",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34"
+  },
+  {
    "ts": "16-12 19:45",
    "nivel": "ROJA",
    "lugar": "Región de Coquimbo",
@@ -711,33 +745,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
-  },
-  {
-   "ts": "15-12 15:02",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
-  },
-  {
-   "ts": "15-12 11:20",
-   "nivel": "ROJA",
-   "lugar": "Región de Atacama",
-   "tipo": "crecida de río",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26"
-  },
-  {
-   "ts": "15-12 00:01",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Atacama",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
