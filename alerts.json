@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T23:11:26+00:00",
+ "generado": "2026-12-17T03:16:21+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 14,
  "alertas": [
+  {
+   "id": "8d17f171f67f",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se modifica Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-4 Evento de altas temperaturas en zonas de precordillera occidental y precordillera salar. 16-12 17-12 Abrir aquí Asimismo, durante esta tarde fue cancelado el siguiente alertamiento meteorológico, debido al término de las condiciones meteorológicas que la generaron: Alertamiento Pronóstico Enlace Alerta AA209 Altas temperaturas extremas en pampa. Abrir aquí En",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-16T21:11:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "bdce6a38a811",
    "nivel": "ROJA",
@@ -47,20 +61,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-16T16:19:04.044-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "8b8d219a747f",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Amarilla para la provincia de El Loa y las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA209 Altas temperaturas extremas en pampa 16-12 16-12 Abrir aquí Aviso A684-4 Evento de altas temperaturas en zonas de precordillera occidental y precordillera salar. 16-12 17-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Amarilla por calor intenso para la Provincia de El Loa y comuna de",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-16T15:56:01.011-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1231,48 +1231,6 @@
    "regiones_extra": []
   },
   {
-   "id": "243b456e771e",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Se cancela Alerta Roja para las comunas de Concón, Quintero, Quillota y Limache por desborde",
-   "descripcion": "D e acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA) , la estación Fluviométrica “Río Aconcagua en puente colmo” registra una tendencia sostenida a la baja en las últimas horas, manteniéndose con un caudal de 220.04 m3/seg, valores que se encuentran dentro del umbral de alerta amarilla establecido para dicha estación. En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional de Valparaíso, la Dirección Regional del SENAPRED cancela Alerta Roja para las comunas de Concón, Quintero, Quillota y Limache por desborde, que se m",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-16T11:03:31.3131-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-las-comunas-de-concon-quintero-quillota-y-limache-por-desborde-2026-11-15-23-32-36",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1330e69bfd9e",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Provincia del Tamarugal por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Tarapacá, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A607-3 Probables Tormentas Eléctricas preferentemente durante la tarde noche, con precipitaciones aisladas en cordillera de la región. En consideración a lo anterior y en coordinación con la Delegación Presidencial Regional de Tarapacá, la Dirección Regional del SENAPRED cancela Alerta Temprana Preventiva por tormen",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-16T10:19:33.3333-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-tormentas-electricas-2026-11-09-19-00-47",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "c918853626a0",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se cancela Alerta Roja para la provincia del Tamarugal por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se ha cancelado el siguiente alertamiento meteorológico para la Región de Tarapacá, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A610-5 Altas temperaturas en pampa de la región. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de Tarapacá, la Dirección Regional del SENAPRED cancela Alerta Roja por calor extremo para la provincia de Tamarugal, que se mantuvo vigente desde el 09 noviembre del 2026.",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-16T10:12:15.1515-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-provincia-del-tamarugal-por-calor-extremo-2026-11-09-18-34-03",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "57b697f77469",
    "nivel": "ROJA",
    "tipo": "desborde",
@@ -1874,7 +1832,7 @@
    "descripcion": "¡ATENCIÓN!     \nPor peligro de aluvión se solicita EVACUAR sectores ZOFRI Barrio Industrial y Marinero Desconocido en la comuna de #Iquique, Región de Tarapacá.      \nPara reforzar los procesos de evacuación #SENAPRED activó Mensajería #SAE.   \nMantén la calma y sigue las indicaciones de las autoridades y organismos en terreno. Al momento de evacuar recuerda considerar a tu mascota y sus necesidades.       \nMás información en: https://web.senapred.cl/dimension-animal/",
    "region": "Tarapacá",
    "comunas": [],
-   "estado": "CANCELADA",
+   "estado": "EXPIRADA",
    "ts": "2026-08-18T20:30:18+00:00",
    "url": "https://t.me/SenapredChile/1551",
    "origen": "telegram",
@@ -3476,7 +3434,7 @@
    "descripcion": "🔴 #SENAPREDInforma\n¡ATENCIÓN! Por incendio forestal #SENAPRED solicita evacuar calles Arturo Prat y O'Higgins (Poblado de Camiña), en la comuna de #Camiña, Región de Tarapacá.\nPara reforzar la evacuación en terreno por parte de los organismos técnicos, #SENAPRED activó mensajería #SAE. \nRECUERDA actuar con calma y acatar las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades.\nMás información en https://web.senapred.cl/dimension-animal/",
    "region": "Tarapacá",
    "comunas": [],
-   "estado": "CANCELADA",
+   "estado": "EXPIRADA",
    "ts": "2026-07-17T19:40:26+00:00",
    "url": "https://t.me/SenapredChile/1291",
    "origen": "telegram",
