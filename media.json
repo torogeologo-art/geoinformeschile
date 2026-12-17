@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T10:24:38+00:00",
- "desde": "2026-12-15T10:24:36Z",
+ "generado": "2026-12-17T16:49:37+00:00",
+ "desde": "2026-12-15T16:49:36Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -27,13 +27,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "W963IqHF60E",
+     "url": "https://www.youtube.com/watch?v=W963IqHF60E",
+     "titulo": "Transmisión en vivo Sesión Ordinaria N° 74 (17.12.2026) Concejo Municipal de Caldera - Atacama",
+     "canal": "Concejo Municipal Caldera - Atacama",
+     "publicado": "2026-12-17T04:14:05Z",
+     "live": true,
+     "score": 6.95,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "h8YcVIcweV0",
      "url": "https://www.youtube.com/watch?v=h8YcVIcweV0",
-     "titulo": "Temblores en Chile EN VIVO · Mapa sísmico y sismógrafos 24/7",
+     "titulo": "Temblor hoy en Chile EN VIVO · Sismos y sismógrafos 24/7",
      "canal": "Seismic Desk",
      "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 4.98,
+     "score": 4.44,
      "verificado": false,
      "embeddable": true
     }
