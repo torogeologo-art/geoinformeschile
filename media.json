@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T00:39:54+00:00",
- "desde": "2026-12-16T00:39:51Z",
+ "generado": "2026-12-18T05:47:30+00:00",
+ "desde": "2026-12-16T05:47:27Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "los lagos": {
@@ -15,7 +15,7 @@
      "canal": "Canal Vértice TV",
      "publicado": "2026-12-17T18:27:11Z",
      "live": false,
-     "score": 5.48,
+     "score": 5.06,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +26,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:56:52Z",
      "live": false,
-     "score": 4.77,
+     "score": 4.35,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +37,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:33:22Z",
      "live": false,
-     "score": 4.74,
+     "score": 4.31,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +48,7 @@
      "canal": "CONTEXTO DE CHILE Y MUNDO ",
      "publicado": "2026-12-17T21:30:25Z",
      "live": false,
-     "score": 0.74,
+     "score": 0.31,
      "verificado": false,
      "embeddable": true
     }
@@ -66,47 +66,7 @@
      "canal": "Seismic Desk",
      "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 3.79,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "antofagasta": {
-   "comuna": "Antofagasta",
-   "region": "Antofagasta",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "vXqTNoev8Hs",
-     "url": "https://www.youtube.com/watch?v=vXqTNoev8Hs",
-     "titulo": "EN VIVO | +NOTICIAS CENTRAL | 17 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
-     "canal": "Antofagasta TV",
-     "publicado": "2026-12-17T21:31:20Z",
-     "live": true,
-     "score": 7.74,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "g-7KPOmLy2Y",
-     "url": "https://www.youtube.com/watch?v=g-7KPOmLy2Y",
-     "titulo": "LA MAGIA AZUL PRIME en @LaMetroTVCL | Con la Copa Chile bajo el brazo, U. DE CHILE cierra el 2026",
-     "canal": "AntunezSilva",
-     "publicado": "2026-12-17T19:19:31Z",
-     "live": true,
-     "score": 4.56,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "uiku0C30aho",
-     "url": "https://www.youtube.com/watch?v=uiku0C30aho",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.3 Chile (Colchane) y M 6.4 Nueva Zelanda • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-17T15:25:37Z",
-     "live": true,
-     "score": 4.23,
+     "score": 3.36,
      "verificado": false,
      "embeddable": true
     }
