@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T00:39:54+00:00",
+ "generado": "2026-12-18T05:57:17+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "08-12-2026",
@@ -11,18 +11,18 @@
   "comunas": 4,
   "regiones": 14,
   "por_nivel": {
-   "ATP": 63,
+   "ATP": 62,
    "AMARILLA": 16,
-   "ROJA": 13
+   "ROJA": 14
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    59
+    58
    ],
    [
     "evento meteorológico",
-    11
+    12
    ],
    [
     "viento",
@@ -69,15 +69,6 @@
     "ts": "10-12",
     "comuna_link": "",
     "region_link": "metropolitana de santiago"
-   },
-   {
-    "lugar": "Región de Los Ríos",
-    "region": "Los Ríos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "07-12",
-    "comuna_link": "",
-    "region_link": "los rios"
    },
    {
     "lugar": "Región de La Araucanía",
@@ -141,6 +132,15 @@
     "ts": "09-12",
     "comuna_link": "",
     "region_link": "nuble"
+   },
+   {
+    "lugar": "Región de Los Ríos",
+    "region": "Los Ríos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "09-12",
+    "comuna_link": "",
+    "region_link": "los rios"
    },
    {
     "lugar": "Región de Valparaíso",
@@ -369,13 +369,6 @@
  },
  "serie": [
   {
-   "fecha": "2026-12-07",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
-  {
    "fecha": "2026-12-08",
    "ROJA": 1,
    "AMARILLA": 1,
@@ -443,6 +436,13 @@
    "ROJA": 4,
    "AMARILLA": 0,
    "ATP": 3,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-18",
+   "ROJA": 1,
+   "AMARILLA": 0,
+   "ATP": 0,
    "sae": 0
   }
  ],
@@ -641,6 +641,15 @@
  ],
  "cronologia": [
   {
+   "ts": "18-12 02:51",
+   "nivel": "ROJA",
+   "lugar": "Región de Los Lagos",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
+  },
+  {
    "ts": "17-12 20:33",
    "nivel": "ROJA",
    "lugar": "Región de Los Lagos",
@@ -756,15 +765,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01"
-  },
-  {
-   "ts": "16-12 12:46",
-   "nivel": "ATP",
-   "lugar": "Región de Los Ríos",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-16-12-50-05"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

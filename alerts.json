@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T05:47:27+00:00",
+ "generado": "2026-12-18T05:57:10+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -9,15 +9,15 @@
  "total_vigentes": 14,
  "alertas": [
   {
-   "id": "edb330188105",
+   "id": "7ce3af0fa138",
    "nivel": "ROJA",
    "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Roja para la comuna de Puerto Montt por tornado",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado",
    "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido emitida una clasificación preliminar de tornado de acuerdo con el siguiente detalle: Alertamiento Detalles Fecha Hora TTT8/2026 Clasificación preliminar de tornado EF-0 en sector Puerta Sur, comuna de Puerto Montt (105-137 km/h). 17-12-2026 14:00 Producto de este evento, al momento se reportan los siguientes daños a viviendas: Sector Destruidas Daño Mayor Daño Menor Puerta Sur - 2 24 Mirasol 2 5 48 Total 2 7 72 Adicionalmente, se reportaron 3 personas lesionadas quienes fueron atendidas en el mis",
    "region": "Los Lagos",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-17T20:33:43.4343-03:00",
+   "ts": "2026-12-18T02:51:22.2222-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
    "origen": "senapred_web",
    "regiones_extra": []
