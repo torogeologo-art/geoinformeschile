@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T12:28:52+00:00",
- "desde": "2026-12-16T12:28:49Z",
+ "generado": "2026-12-18T17:49:06+00:00",
+ "desde": "2026-12-16T17:49:04Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "los lagos": {
@@ -15,7 +15,7 @@
      "canal": "Canal Vértice TV",
      "publicado": "2026-12-17T18:27:11Z",
      "live": false,
-     "score": 4.5,
+     "score": 4.05,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +26,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:56:52Z",
      "live": false,
-     "score": 3.79,
+     "score": 3.34,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +37,18 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:33:22Z",
      "live": false,
-     "score": 3.76,
+     "score": 3.31,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "x7M84KqqIIU",
+     "url": "https://www.youtube.com/watch?v=x7M84KqqIIU",
+     "titulo": "😱 ¡TORNADO EN PUERTO MONTT! arranca techos y daña más de 70 casas en chile",
+     "canal": "RADAR 24-7",
+     "publicado": "2026-12-18T14:45:15Z",
+     "live": false,
+     "score": 2.74,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +59,7 @@
      "canal": "CONTEXTO DE CHILE Y MUNDO ",
      "publicado": "2026-12-17T21:30:25Z",
      "live": false,
-     "score": -0.25,
+     "score": -0.69,
      "verificado": false,
      "embeddable": true
     }
@@ -60,35 +71,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "YHFoBDdwqbQ",
-     "url": "https://www.youtube.com/watch?v=YHFoBDdwqbQ",
-     "titulo": "DESDE CALAMA – INFORMATIVO PUNTO DE PRENSA – 18 DICIEMBRE 2026",
-     "canal": "diarioenlalinea",
-     "publicado": "2026-12-18T11:03:33Z",
+     "id": "h8YcVIcweV0",
+     "url": "https://www.youtube.com/watch?v=h8YcVIcweV0",
+     "titulo": "Temblor hoy en Chile y Argentina EN VIVO · Sismos y sismógrafos 24/7",
+     "canal": "Seismic Desk",
+     "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 7.88,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "EOHFObCuCwg",
-     "url": "https://www.youtube.com/watch?v=EOHFObCuCwg",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.5 Chile (Atacama) y M 5.9 Indonesia • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-18T03:18:02Z",
-     "live": true,
-     "score": 7.23,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "QHiRSA_KpU4",
-     "url": "https://www.youtube.com/watch?v=QHiRSA_KpU4",
-     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 18 de diciembre 2026.",
-     "canal": "Atacama Noticias",
-     "publicado": "2026-12-17T16:52:18Z",
-     "live": true,
-     "score": 6.37,
+     "score": 2.36,
      "verificado": false,
      "embeddable": true
     }
@@ -100,24 +89,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "zkamKRdH_gs",
-     "url": "https://www.youtube.com/watch?v=zkamKRdH_gs",
-     "titulo": "EN VIVO | EL MATINAL DE ANTOFAGASTA | 18 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "id": "PliDp2pb57o",
+     "url": "https://www.youtube.com/watch?v=PliDp2pb57o",
+     "titulo": "EN VIVO | +NOTICIAS TARDE | 18 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
      "canal": "Antofagasta TV",
-     "publicado": "2026-12-18T11:59:42Z",
+     "publicado": "2026-12-18T16:03:39Z",
      "live": true,
-     "score": 7.96,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "EOHFObCuCwg",
-     "url": "https://www.youtube.com/watch?v=EOHFObCuCwg",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.5 Chile (Atacama) y M 5.9 Indonesia • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-18T03:18:02Z",
-     "live": true,
-     "score": 4.23,
+     "score": 7.85,
      "verificado": false,
      "embeddable": true
     }

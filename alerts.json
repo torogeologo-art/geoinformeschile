@@ -1,13 +1,71 @@
 {
- "generado": "2026-12-18T12:28:40+00:00",
+ "generado": "2026-12-18T17:49:03+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 13,
+ "total_vigentes": 10,
  "alertas": [
+  {
+   "id": "d50aa672d09c",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se mantiene vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A692-1 Probables tormentas eléctricas en las zonas de cordillera austral norte, insular norte, pampa patagónica norte y pampa patagónica sur. 18-12 19-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes modifica la cobertura de la Alerta Temprana Preventiva por tormentas eléctricas para las provincias de Magallanes, Tierra",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-18T14:30:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
+  {
+   "id": "4c0a4a50d381",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fueron cancelados los siguientes alertamientos meteorológicos para la Región de Los Ríos, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A690-1 Probables tormentas eléctricas en la región. Aviso A691-2 Precipitaciones normales a moderadas en corto periodo de tiempo en sectores de precordillera y cordillera. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Los Ríos cancela la Alerta Temprana Preventiva Regional por even",
+   "region": "Los Ríos",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-18T13:28:19.1919-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-16-12-50-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "71005c13857e",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Amarilla para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Coquimbo: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-5 Evento de altas temperaturas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos (22-33°C) 18-12 20-12 Abrir Aquí Sin embargo, las máximas temperaturas pronosticadas en este aviso para la Región de Coquimbo se encuentran bajo el umbral establecido en el Plan&nbsp;Nacional&nbsp;de&nbsp;Emergencia&nbsp;por Amenaza&nbsp;Calor&nbsp;E",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-18T13:00:08.088-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-calor-intenso-2026-12-15-16-21-59",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "8f75f2e18b6c",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , fueron cancelados los siguientes alertamientos meteorológicos para la Región de La Araucanía, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A691-2 Precipitaciones normales a moderadas en corto periodo de tiempo en zonas de precordillera y cordillera de la región. Aviso A690 Probables tormentas eléctricas en la región. En consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía cancela la Alerta Temprana Preventiva Re",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-18T12:05:49.4949-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "4e8231b2b02e",
    "nivel": "ATP",
@@ -60,22 +118,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "8a026c892f58",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A692 Probables tormentas eléctricas en cordillera austral norte e insular norte. 18-12 18-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes declara Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Última Esperanza , vigente desde hoy y hasta que las condiciones así lo ameriten. A partir de la decl",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-17T17:36:24.2424-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "5e1e8845c287",
@@ -134,6 +176,22 @@
    "regiones_extra": []
   },
   {
+   "id": "91e08438437e",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la provincia de Última Esperanza y comunas de Punta Arenas y Río Verde  por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , fueron cancelados los siguientes alertamientos meteorológicos para la Región de Magallanes, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A683 Precipitaciones normales a moderadas en cordillera austral norte, cordillera austral sur, insular norte, insular central y pampa patagónica norte. Aviso A687 Probables tormentas eléctricas con probabilidad de precipitaciones fuertes en un corto período de tiempo en zonas de la región. En consideración",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-17T10:49:13.1313-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
+  {
    "id": "a508bc96c255",
    "nivel": "ATP",
    "tipo": "incendio forestal",
@@ -148,20 +206,6 @@
    "regiones_extra": []
   },
   {
-   "id": "978aa0a91068",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A691 precipitaciones normales a moderadas en corto periodo de tiempo en zona de precordillera y cordillera de la región 17-12 17-12 Abrir aquí Aviso A690 Probables tormentas eléctricas en la Región de La Araucanía. 17-12 17-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED La Araucanía declara Alerta Temprana Preventiva Regi",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-16T15:27:47.4747-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "abf8497446c4",
    "nivel": "AMARILLA",
    "tipo": "evento meteorológico",
@@ -172,34 +216,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-16T14:19:51.5151-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "3b5236d23c2b",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A690 Probables tormentas eléctricas en la región. 17-12 17-12 Abrir aquí Aviso A691 Precipitaciones normales a moderadas en corto periodo de tiempo en sectores de precordillera y cordillera de la región. 17-12 17-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Los Ríos declara Alerta Temprana Preventiva Regional por evento m",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-16T12:46:50.5050-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-16-12-50-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "afa630fb420d",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Amarilla para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Coquimbo: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-3 Evento de altas temperaturas en zonas de litoral, cordillera de la costa y precordillera y valles precordilleranos de la región. 15-12 16-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Coquimbo declara Alerta Amarilla por calor intenso para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado,",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-15T16:20:26.2626-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-calor-intenso-2026-12-15-16-21-59",
    "origen": "senapred_web",
    "regiones_extra": []
   },
