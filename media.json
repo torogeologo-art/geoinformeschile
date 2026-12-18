@@ -1,8 +1,59 @@
 {
- "generado": "2026-12-17T21:03:26+00:00",
- "desde": "2026-12-15T21:03:25Z",
+ "generado": "2026-12-18T00:25:29+00:00",
+ "desde": "2026-12-16T00:25:27Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "los lagos": {
+   "comuna": "Los Lagos",
+   "region": "Los Lagos",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "8PHWlTWVhBo",
+     "url": "https://www.youtube.com/watch?v=8PHWlTWVhBo",
+     "titulo": "Puerto Montt: Senapred reporta 1 vivienda y persona afectadas por tornado",
+     "canal": "Canal Vértice TV",
+     "publicado": "2026-12-17T18:27:11Z",
+     "live": false,
+     "score": 5.5,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "rXvWPWGv76c",
+     "url": "https://www.youtube.com/watch?v=rXvWPWGv76c",
+     "titulo": "TRANSMISIÓN ESPECIAL: Tornado F0 Sectores: Puerta Sur - Mirasol (Bloque 2)",
+     "canal": "Cooperativa Red Los Lagos",
+     "publicado": "2026-12-17T21:56:52Z",
+     "live": false,
+     "score": 4.79,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "hOeutenDrfM",
+     "url": "https://www.youtube.com/watch?v=hOeutenDrfM",
+     "titulo": "TRANSMISIÓN ESPECIAL: Tornado F0 Sectores: Puerta Sur - Mirasol (Bloque 1)",
+     "canal": "Cooperativa Red Los Lagos",
+     "publicado": "2026-12-17T21:33:22Z",
+     "live": false,
+     "score": 4.76,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "XkUMYQJe7es",
+     "url": "https://www.youtube.com/watch?v=XkUMYQJe7es",
+     "titulo": "Tornado arranca techos en Puerto Montt 🌪️ #Shorts #Chile #Tornado #noticias",
+     "canal": "CONTEXTO DE CHILE Y MUNDO ",
+     "publicado": "2026-12-17T21:30:25Z",
+     "live": false,
+     "score": 0.76,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "atacama": {
    "comuna": "Atacama",
    "region": "Atacama",
@@ -15,7 +66,7 @@
      "canal": "Seismic Desk",
      "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 4.09,
+     "score": 3.81,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +78,35 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "vXqTNoev8Hs",
+     "url": "https://www.youtube.com/watch?v=vXqTNoev8Hs",
+     "titulo": "EN VIVO | +NOTICIAS CENTRAL | 17 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-17T21:31:20Z",
+     "live": true,
+     "score": 7.76,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "g-7KPOmLy2Y",
+     "url": "https://www.youtube.com/watch?v=g-7KPOmLy2Y",
+     "titulo": "LA MAGIA AZUL PRIME en @LaMetroTVCL | Con la Copa Chile bajo el brazo, U. DE CHILE cierra el 2026",
+     "canal": "AntunezSilva",
+     "publicado": "2026-12-17T19:19:31Z",
+     "live": true,
+     "score": 4.58,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "uiku0C30aho",
      "url": "https://www.youtube.com/watch?v=uiku0C30aho",
      "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.3 Chile (Colchane) y M 6.4 Nueva Zelanda • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-17T15:25:37Z",
      "live": true,
-     "score": 4.53,
+     "score": 4.25,
      "verificado": false,
      "embeddable": true
     }
