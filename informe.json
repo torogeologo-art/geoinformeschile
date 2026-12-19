@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-19T12:40:51+00:00",
+ "generado": "2026-12-19T17:19:33+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "09-12-2026",
   "hasta": "19-12-2026"
  },
  "totales": {
-  "alertas": 101,
+  "alertas": 97,
   "sae": 1,
   "comunas": 3,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 66,
-   "ROJA": 18,
-   "AMARILLA": 17
+   "ATP": 64,
+   "AMARILLA": 16,
+   "ROJA": 17
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    60
+    58
    ],
    [
     "evento meteorológico",
@@ -26,11 +26,11 @@
    ],
    [
     "desborde",
-    7
+    6
    ],
    [
     "viento",
-    6
+    5
    ],
    [
     "crecida de río",
@@ -53,15 +53,6 @@
  "tipos_detalle": {
   "tormentas eléctricas": [
    {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "09-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
     "lugar": "Región de Metropolitana de Santiago",
     "region": "Metropolitana de Santiago",
     "nivel": "AMARILLA",
@@ -71,22 +62,13 @@
     "region_link": "metropolitana de santiago"
    },
    {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "AMARILLA",
     "sae": false,
-    "ts": "09-12",
+    "ts": "10-12",
     "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   },
-   {
-    "lugar": "Región de Maule",
-    "region": "Maule",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "09-12",
-    "comuna_link": "",
-    "region_link": "maule"
+    "region_link": "atacama"
    },
    {
     "lugar": "Región de Biobío",
@@ -150,6 +132,24 @@
     "ts": "09-12",
     "comuna_link": "",
     "region_link": "libertador general bernardo o'higgins"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "10-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de Maule",
+    "region": "Maule",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "10-12",
+    "comuna_link": "",
+    "region_link": "maule"
    },
    {
     "lugar": "Región de La Araucanía",
@@ -232,7 +232,7 @@
     "region": "Coquimbo",
     "nivel": "ROJA",
     "sae": false,
-    "ts": "09-12",
+    "ts": "10-12",
     "comuna_link": "",
     "region_link": "coquimbo"
    },
@@ -247,15 +247,6 @@
    }
   ],
   "viento": [
-   {
-    "lugar": "Región de Antofagasta",
-    "region": "Antofagasta",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "09-12",
-    "comuna_link": "",
-    "region_link": "antofagasta"
-   },
    {
     "lugar": "Región de Valparaíso",
     "region": "Valparaíso",
@@ -319,7 +310,7 @@
     "region": "Valparaíso",
     "nivel": "ROJA",
     "sae": true,
-    "ts": "19-12",
+    "ts": "18-12",
     "comuna_link": "",
     "region_link": "valparaiso"
    },
@@ -366,23 +357,22 @@
   ]
  },
  "vigentes": {
-  "ROJA": 8,
+  "ROJA": 6,
   "AMARILLA": 0,
   "ATP": 7,
   "regiones_roja": [
    "Antofagasta",
    "Atacama",
    "Coquimbo",
-   "Los Lagos",
-   "Valparaíso"
+   "Los Lagos"
   ]
  },
  "serie": [
   {
    "fecha": "2026-12-09",
-   "ROJA": 1,
-   "AMARILLA": 1,
-   "ATP": 11,
+   "ROJA": 0,
+   "AMARILLA": 0,
+   "ATP": 8,
    "sae": 0
   },
   {
@@ -452,7 +442,7 @@
    "fecha": "2026-12-19",
    "ROJA": 1,
    "AMARILLA": 0,
-   "ATP": 0,
+   "ATP": 1,
    "sae": 1
   }
  ],
@@ -486,6 +476,39 @@
     {
      "nivel": "ROJA",
      "ts": "18-12 16:01",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
+   "lugar": "Región de Valparaíso",
+   "region": "Valparaíso",
+   "sae": true,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "09-12 19:38",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "10-12 22:46",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "10-12 22:47",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "11-12 16:40",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "18-12 21:30",
      "estado": "VIGENTE"
     }
    ]
@@ -552,39 +575,6 @@
     {
      "nivel": "ROJA",
      "ts": "17-12 16:56",
-     "estado": "VIGENTE"
-    }
-   ]
-  },
-  {
-   "lugar": "Región de Valparaíso",
-   "region": "Valparaíso",
-   "sae": true,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ATP",
-     "ts": "09-12 19:38",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "10-12 22:46",
-     "estado": "CANCELADA"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "10-12 22:47",
-     "estado": "CANCELADA"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "11-12 16:40",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "19-12 00:08",
      "estado": "VIGENTE"
     }
    ]
@@ -661,6 +651,24 @@
  ],
  "cronologia": [
   {
+   "ts": "19-12 13:09",
+   "nivel": "ROJA",
+   "lugar": "Región de Valparaíso",
+   "tipo": "incendio forestal",
+   "sae": true,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00"
+  },
+  {
+   "ts": "19-12 11:59",
+   "nivel": "ATP",
+   "lugar": "Región de Los Lagos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
+  },
+  {
    "ts": "18-12 21:30",
    "nivel": "ROJA",
    "lugar": "Región de Valparaíso",
@@ -668,15 +676,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00"
-  },
-  {
-   "ts": "19-12 00:08",
-   "nivel": "ROJA",
-   "lugar": "Región de Valparaíso",
-   "tipo": "incendio forestal",
-   "sae": true,
-   "estado": "VIGENTE",
-   "url": "https://t.me/SenapredChile/1715"
   },
   {
    "ts": "18-12 17:22",
@@ -776,15 +775,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05"
-  },
-  {
-   "ts": "18-12 07:36",
-   "nivel": "ATP",
-   "lugar": "Región de Arica y Parinacota",
-   "tipo": "marejadas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
