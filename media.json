@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T06:18:40+00:00",
- "desde": "2026-12-17T06:18:37Z",
+ "generado": "2026-12-19T11:53:15+00:00",
+ "desde": "2026-12-17T11:53:10Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -15,7 +15,18 @@
      "canal": "Marejadas UV",
      "publicado": "2026-12-19T00:12:18Z",
      "live": true,
-     "score": 7.49,
+     "score": 7.03,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "htuuWZdMcy0",
+     "url": "https://www.youtube.com/watch?v=htuuWZdMcy0",
+     "titulo": "Incendio en La Cruz: qué dijo la alcaldesa #Shorts",
+     "canal": "Noticiero de la gente",
+     "publicado": "2026-12-19T06:40:39Z",
+     "live": false,
+     "score": 5.57,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +37,29 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T03:57:40Z",
      "live": false,
-     "score": 5.8,
+     "score": 5.34,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "8yUWDs06GV8",
+     "url": "https://www.youtube.com/watch?v=8yUWDs06GV8",
+     "titulo": "Alerta roja en La Cruz, Chile: vecinos evacuados por incendio 🚨 #codigorojomundial #chile",
+     "canal": "Código Rojo Mundial",
+     "publicado": "2026-12-19T02:06:48Z",
+     "live": false,
+     "score": 5.19,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "YQO8nMst88I",
+     "url": "https://www.youtube.com/watch?v=YQO8nMst88I",
+     "titulo": "Dictan condenas por megaincendio de Valparaíso: Van de 20 a 38 años de cárcel",
+     "canal": "Meganoticias",
+     "publicado": "2026-12-18T20:47:53Z",
+     "live": false,
+     "score": 4.74,
      "verificado": false,
      "embeddable": true
     },
@@ -38,24 +71,6 @@
      "publicado": "2026-12-17T16:46:19Z",
      "live": false,
      "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "atacama": {
-   "comuna": "Atacama",
-   "region": "Atacama",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "h8YcVIcweV0",
-     "url": "https://www.youtube.com/watch?v=h8YcVIcweV0",
-     "titulo": "Temblor hoy en Chile y Argentina EN VIVO · Sismos y sismógrafos 24/7",
-     "canal": "Seismic Desk",
-     "publicado": "2026-12-17T10:09:23Z",
-     "live": true,
-     "score": 2.0,
      "verificado": false,
      "embeddable": true
     }
@@ -73,7 +88,7 @@
      "canal": "Under Sphere",
      "publicado": "2026-12-18T05:43:12Z",
      "live": false,
-     "score": 3.95,
+     "score": 3.49,
      "verificado": false,
      "embeddable": true
     },
@@ -84,7 +99,7 @@
      "canal": "Canal Vértice TV",
      "publicado": "2026-12-17T18:27:11Z",
      "live": false,
-     "score": 3.01,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -95,7 +110,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:56:52Z",
      "live": false,
-     "score": 2.3,
+     "score": 2.0,
      "verificado": false,
      "embeddable": true
     },
@@ -106,7 +121,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:33:22Z",
      "live": false,
-     "score": 2.27,
+     "score": 2.0,
      "verificado": false,
      "embeddable": true
     },
@@ -117,7 +132,7 @@
      "canal": "RADAR 24-7",
      "publicado": "2026-12-18T14:45:15Z",
      "live": false,
-     "score": 1.7,
+     "score": 1.24,
      "verificado": false,
      "embeddable": true
     },
@@ -128,7 +143,7 @@
      "canal": "CONTEXTO DE CHILE Y MUNDO ",
      "publicado": "2026-12-17T21:30:25Z",
      "live": false,
-     "score": -1.73,
+     "score": -2.0,
      "verificado": false,
      "embeddable": true
     },
@@ -139,7 +154,7 @@
      "canal": "EL COMERCIO",
      "publicado": "2026-12-18T14:16:32Z",
      "live": false,
-     "score": -2.34,
+     "score": -2.8,
      "verificado": false,
      "embeddable": true
     }
