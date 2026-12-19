@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T01:07:23+00:00",
+ "generado": "2026-12-19T06:00:05+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -23,15 +23,15 @@
    "sae": true
   },
   {
-   "id": "cf259be05f43",
+   "id": "58fcbaaba11f",
    "nivel": "ROJA",
    "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Roja para la comuna de La Cruz por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de La Cruz, se informa el siguiente detalle: Nombre del incendio Población 28 de marzo Superficie 5 hectáreas Estado En combate Recursos Cuerpo de Bomberos de Calera, Quillota y La Cruz 3 brigadas CONAF Observaciones Incendio se desarrolla cercano a sectores habitados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Valparaíso, la Dirección Regional de SENAPRED declara Ale",
+   "titulo": "Monitoreo Alerta Roja para la comuna de La Cruz por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de La Cruz, se informa el siguiente detalle: Nombre del incendio Población 28 de marzo Superficie 5 hectáreas Estado En combate Recursos Cuerpo de Bomberos de La Calera, Quillota, La Cruz, Hijuelas, Limache, Nogales y Villa Alemana 3 brigadas y 3 técnicos CONAF 1 aljibe y 1 SAMU Municipalidad de La Cruz, además de la presencia de su alcaldesa Observaciones Incendio se desarrolla cercano a sectores habitados. En consideración a estos antecedentes y en base a la información técnica",
    "region": "Valparaíso",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-18T21:30:00.000-03:00",
+   "ts": "2026-12-18T23:56:25.2525-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00",
    "origen": "senapred_web",
    "regiones_extra": []

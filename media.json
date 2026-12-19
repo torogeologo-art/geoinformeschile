@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T01:07:29+00:00",
- "desde": "2026-12-17T01:07:25Z",
+ "generado": "2026-12-19T06:00:10+00:00",
+ "desde": "2026-12-17T06:00:06Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -15,7 +15,18 @@
      "canal": "Marejadas UV",
      "publicado": "2026-12-19T00:12:18Z",
      "live": true,
-     "score": 7.92,
+     "score": 7.52,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "QwsW4G79cS4",
+     "url": "https://www.youtube.com/watch?v=QwsW4G79cS4",
+     "titulo": "Incendio forestal en La Cruz: evacuación y balance de la noche del 18 de diciembre",
+     "canal": "Noticiero de la gente",
+     "publicado": "2026-12-19T03:57:40Z",
+     "live": false,
+     "score": 5.83,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +37,7 @@
      "canal": "Puranoticia,cl",
      "publicado": "2026-12-17T16:46:19Z",
      "live": false,
-     "score": 3.3,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }
@@ -50,24 +61,6 @@
     }
    ]
   },
-  "antofagasta": {
-   "comuna": "Antofagasta",
-   "region": "Antofagasta",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "9JIGtXOmkeQ",
-     "url": "https://www.youtube.com/watch?v=9JIGtXOmkeQ",
-     "titulo": "🔴 EN VIVO | 🎄✨ 33° Concierto de Navidad desde las Ruinas de Huanchaca | Antofagasta TV",
-     "canal": "Antofagasta TV",
-     "publicado": "2026-12-18T21:11:55Z",
-     "live": true,
-     "score": 7.67,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "los lagos": {
    "comuna": "Los Lagos",
    "region": "Los Lagos",
@@ -80,7 +73,7 @@
      "canal": "Under Sphere",
      "publicado": "2026-12-18T05:43:12Z",
      "live": false,
-     "score": 4.38,
+     "score": 3.98,
      "verificado": false,
      "embeddable": true
     },
@@ -91,7 +84,7 @@
      "canal": "Canal Vértice TV",
      "publicado": "2026-12-17T18:27:11Z",
      "live": false,
-     "score": 3.44,
+     "score": 3.04,
      "verificado": false,
      "embeddable": true
     },
@@ -102,7 +95,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:56:52Z",
      "live": false,
-     "score": 2.74,
+     "score": 2.33,
      "verificado": false,
      "embeddable": true
     },
@@ -113,7 +106,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:33:22Z",
      "live": false,
-     "score": 2.7,
+     "score": 2.3,
      "verificado": false,
      "embeddable": true
     },
@@ -124,7 +117,7 @@
      "canal": "RADAR 24-7",
      "publicado": "2026-12-18T14:45:15Z",
      "live": false,
-     "score": 2.14,
+     "score": 1.73,
      "verificado": false,
      "embeddable": true
     },
@@ -135,7 +128,7 @@
      "canal": "CONTEXTO DE CHILE Y MUNDO ",
      "publicado": "2026-12-17T21:30:25Z",
      "live": false,
-     "score": -1.3,
+     "score": -1.71,
      "verificado": false,
      "embeddable": true
     },
@@ -146,7 +139,7 @@
      "canal": "EL COMERCIO",
      "publicado": "2026-12-18T14:16:32Z",
      "live": false,
-     "score": -1.9,
+     "score": -2.31,
      "verificado": false,
      "embeddable": true
     }
