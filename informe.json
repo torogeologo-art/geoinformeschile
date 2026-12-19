@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-18T21:48:14+00:00",
+ "generado": "2026-12-19T01:07:30+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "08-12-2026",
-  "hasta": "18-12-2026"
+  "desde": "09-12-2026",
+  "hasta": "19-12-2026"
  },
  "totales": {
-  "alertas": 99,
-  "sae": 0,
+  "alertas": 101,
+  "sae": 1,
   "comunas": 3,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 67,
-   "ROJA": 16,
-   "AMARILLA": 16
+   "ATP": 66,
+   "ROJA": 18,
+   "AMARILLA": 17
   },
   "por_tipo": [
    [
@@ -22,27 +22,27 @@
    ],
    [
     "evento meteorológico",
-    16
-   ],
-   [
-    "viento",
-    7
+    17
    ],
    [
     "desborde",
     7
    ],
    [
+    "viento",
+    6
+   ],
+   [
     "crecida de río",
     4
    ],
    [
-    "marejadas",
-    2
+    "incendio forestal",
+    3
    ],
    [
-    "incendio forestal",
-    1
+    "marejadas",
+    2
    ],
    [
     "remoción en masa",
@@ -226,16 +226,27 @@
     "region_link": "tarapaca"
    }
   ],
-  "viento": [
+  "desborde": [
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "09-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
    {
     "lugar": "Región de Valparaíso",
     "region": "Valparaíso",
-    "nivel": "ATP",
+    "nivel": "ROJA",
     "sae": false,
-    "ts": "08-12",
+    "ts": "10-12",
     "comuna_link": "",
     "region_link": "valparaiso"
-   },
+   }
+  ],
+  "viento": [
    {
     "lugar": "Región de Antofagasta",
     "region": "Antofagasta",
@@ -244,6 +255,15 @@
     "ts": "09-12",
     "comuna_link": "",
     "region_link": "antofagasta"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "10-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -273,26 +293,6 @@
     "region_link": "atacama"
    }
   ],
-  "desborde": [
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "09-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "10-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   }
-  ],
   "crecida de río": [
    {
     "lugar": "Región de Atacama",
@@ -311,6 +311,26 @@
     "ts": "10-12",
     "comuna_link": "",
     "region_link": "valparaiso"
+   }
+  ],
+  "incendio forestal": [
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "19-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   },
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "16-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
    }
   ],
   "marejadas": [
@@ -333,17 +353,6 @@
     "region_link": "arica y parinacota"
    }
   ],
-  "incendio forestal": [
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "16-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   }
-  ],
   "remoción en masa": [
    {
     "lugar": "Región de Los Lagos",
@@ -357,24 +366,18 @@
   ]
  },
  "vigentes": {
-  "ROJA": 6,
-  "AMARILLA": 1,
+  "ROJA": 8,
+  "AMARILLA": 0,
   "ATP": 7,
   "regiones_roja": [
    "Antofagasta",
    "Atacama",
    "Coquimbo",
-   "Los Lagos"
+   "Los Lagos",
+   "Valparaíso"
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-08",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-09",
    "ROJA": 1,
@@ -440,10 +443,17 @@
   },
   {
    "fecha": "2026-12-18",
-   "ROJA": 4,
-   "AMARILLA": 1,
+   "ROJA": 5,
+   "AMARILLA": 2,
    "ATP": 7,
    "sae": 0
+  },
+  {
+   "fecha": "2026-12-19",
+   "ROJA": 1,
+   "AMARILLA": 0,
+   "ATP": 0,
+   "sae": 1
   }
  ],
  "escalamientos": [
@@ -549,13 +559,13 @@
   {
    "lugar": "Región de Valparaíso",
    "region": "Valparaíso",
-   "sae": false,
+   "sae": true,
    "max": "ROJA",
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "08-12 21:39",
-     "estado": "CANCELADA"
+     "ts": "09-12 19:38",
+     "estado": "VIGENTE"
     },
     {
      "nivel": "AMARILLA",
@@ -570,6 +580,11 @@
     {
      "nivel": "ATP",
      "ts": "11-12 16:40",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "19-12 00:08",
      "estado": "VIGENTE"
     }
    ]
@@ -646,6 +661,24 @@
  ],
  "cronologia": [
   {
+   "ts": "18-12 21:30",
+   "nivel": "ROJA",
+   "lugar": "Región de Valparaíso",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00"
+  },
+  {
+   "ts": "19-12 00:08",
+   "nivel": "ROJA",
+   "lugar": "Región de Valparaíso",
+   "tipo": "incendio forestal",
+   "sae": true,
+   "estado": "VIGENTE",
+   "url": "https://t.me/SenapredChile/1715"
+  },
+  {
    "ts": "18-12 17:22",
    "nivel": "ROJA",
    "lugar": "Región de Atacama",
@@ -689,6 +722,15 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
+  },
+  {
+   "ts": "18-12 15:40",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Tarapacá",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01"
   },
   {
    "ts": "18-12 14:52",
@@ -743,33 +785,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22"
-  },
-  {
-   "ts": "18-12 02:51",
-   "nivel": "ROJA",
-   "lugar": "Región de Los Lagos",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
-  },
-  {
-   "ts": "17-12 20:33",
-   "nivel": "ROJA",
-   "lugar": "Región de Los Lagos",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
-  },
-  {
-   "ts": "17-12 16:56",
-   "nivel": "ROJA",
-   "lugar": "Región de Atacama",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
