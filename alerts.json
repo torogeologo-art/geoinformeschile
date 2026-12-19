@@ -1,27 +1,68 @@
 {
- "generado": "2026-12-19T17:19:26+00:00",
+ "generado": "2026-12-19T20:08:22+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 13,
+ "total_vigentes": 15,
  "alertas": [
   {
-   "id": "9fb76e145683",
-   "nivel": "ROJA",
+   "id": "a0cbf76993a5",
+   "nivel": "AMARILLA",
    "tipo": "incendio forestal",
-   "titulo": "Se cancela Alerta Roja y declara Alerta Amarilla para la Comuna de La Cruz por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED,&nbsp; respecto al incendio forestal en la&nbsp; comuna de La Cruz, se informa el siguiente detalle: Nombre del incendio población 28 de marzo Estado En combate Superficie 4.8 (ha) Recursos Cuerpo de bomberos de La Cruz y Quillota, 3 Brigadas de CONAF, 7 técnicos, 1Helicóptero, 1 avión, 1 Puesto Mando, 1 GRD Municipal, 1 GRD DPP, 1 Aljibe Municipal y 2 Aljibe CONAF. Afectación 15 personas evacuadas y 5 viviendas en Evaluación Observación Disminución de las condiciones que dieron origen a la declaración de Alerta R",
+   "titulo": "Se cancela Alerta Amarilla para la Comuna de La Cruz por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED,&nbsp; respecto al incendio forestal en la&nbsp; comuna de La Cruz, se informa el siguiente detalle: Nombre del incendio población 28 de marzo Estado Controlado Superficie 4.8 (ha) Recursos Cuerpo de bomberos de La Cruz y Quillota, 3 Brigadas de CONAF, 7 técnicos, 1Helicóptero, 1 avión, 1 Puesto Mando, 1 GRD Municipal, 1 GRD DPP, 1 Aljibe Municipal y 2 Aljibe CONAF. Afectación 15 personas evacuadas y 5 viviendas en Evaluación En consideración a estos antecedentes y en base a la información técnica proporcionada po",
    "region": "Valparaíso",
    "comunas": [],
    "estado": "CANCELADA",
-   "ts": "2026-12-19T13:09:00.000-03:00",
+   "ts": "2026-12-19T15:47:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00",
    "origen": "senapred_web",
-   "regiones_extra": [],
-   "sae": true
+   "regiones_extra": []
+  },
+  {
+   "id": "f2951c5b14b9",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de O´Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A696 Probables tormentas eléctricas, asociadas a chubascos aislados en cordillera de la región 19-12 19-12 Abrir aquí Aviso A699 Viento normal a moderado en cordillera de la región. 20-12 21-12 Abrir aquí Por otra parte, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy sábado 19 y el lunes 21 de diciemb",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T15:44:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "c118be6d9f76",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A689-1 Viento normal a moderado en el litoral de la Provincia de Huasco. 19-12 19-12 Abrir Aquí Aviso A698 Viento normal a moderado con probabilidad de tormentas de arena en litoral de la región. 20-12 21-12 Abrir Aquí Por otra parte, conforme a lo indicado en los alertamientos vigentes, las intensidades de viento estimados entre hoy sábado 19 y el lunes 21 de dic",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T15:14:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "8d91fd464574",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-8 Evento de altas temperaturas en zonas de litoral, pampa, precordillera occidental y precordillera salar (entre 27 y 36°C). 19-12 22-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Roja Regional por calor extremo , la cual se encuentra vigente desde el 17 de diciembre y hasta que las condici",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T14:34:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+   "origen": "senapred_web",
+   "regiones_extra": []
   },
   {
    "id": "00112d7f8972",
@@ -36,6 +77,20 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
+  },
+  {
+   "id": "9ae70e0d3af6",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "#SENAPREDInforma",
+   "descripcion": "#SENAPREDInforma\n¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Población 28 de Marzo, comuna de #LaCruz, Región de Valparaíso.\nPara reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. \nDurante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://www.senapred.cl/dimension-animal/",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T00:08:29+00:00",
+   "url": "https://t.me/SenapredChile/1715",
+   "origen": "telegram",
+   "sae": true
   },
   {
    "id": "82c278513895",
@@ -92,20 +147,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-18T16:36:05.055-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "bfaef710da06",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se modifica cobertura Alerta Roja para la Región de Antofagasta por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-6 Evento de altas temperaturas en zonas de litoral, pampa, precordillera occidental y precordillera salar (entre 27 y 36°C). 18-12 22-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta modifica la cobertura de la Alerta Roja por calor extremo a Regional , la cual se encuentra vigente desde el 17 de diciembre y ha",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T16:16:31.3131-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -264,20 +305,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-16T16:19:04.044-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "8d55a4075a19",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Atacama: Alertamiento Pronóstico Enlace Aviso A689 Viento normal a moderado en el litoral de la Provincia de Huasco. Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama declara Alerta Temprana Preventiva por viento para las comunas de Huasco y Freirina , vigente desde hoy y hasta que las condiciones así lo ameriten. A partir de la declaración de la alerta temprana preventiva, se llama a",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-15T16:09:56.5656-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
    "origen": "senapred_web",
    "regiones_extra": []
   },
