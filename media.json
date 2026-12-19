@@ -1,76 +1,21 @@
 {
- "generado": "2026-12-19T12:40:50+00:00",
- "desde": "2026-12-17T12:40:47Z",
+ "generado": "2026-12-19T16:48:32+00:00",
+ "desde": "2026-12-17T16:48:29Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "valparaiso": {
-   "comuna": "Valparaíso",
-   "region": "Valparaíso",
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "bk2M2KvdKo8",
-     "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
-     "titulo": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
-     "canal": "Marejadas UV",
-     "publicado": "2026-12-19T00:12:18Z",
+     "id": "nSoFziu-Pco",
+     "url": "https://www.youtube.com/watch?v=nSoFziu-Pco",
+     "titulo": "Club deportivo Lukalan Antofagasta está en vivo",
+     "canal": "Club deportivo Lukalan Antofagasta",
+     "publicado": "2026-12-19T16:02:23Z",
      "live": true,
-     "score": 6.96,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "htuuWZdMcy0",
-     "url": "https://www.youtube.com/watch?v=htuuWZdMcy0",
-     "titulo": "Incendio en La Cruz: qué dijo la alcaldesa #Shorts",
-     "canal": "Noticiero de la gente",
-     "publicado": "2026-12-19T06:40:39Z",
-     "live": false,
-     "score": 5.5,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "QwsW4G79cS4",
-     "url": "https://www.youtube.com/watch?v=QwsW4G79cS4",
-     "titulo": "Incendio forestal en La Cruz: evacuación y balance de la noche del 18 de diciembre",
-     "canal": "Noticiero de la gente",
-     "publicado": "2026-12-19T03:57:40Z",
-     "live": false,
-     "score": 5.27,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "8yUWDs06GV8",
-     "url": "https://www.youtube.com/watch?v=8yUWDs06GV8",
-     "titulo": "Alerta roja en La Cruz, Chile: vecinos evacuados por incendio 🚨 #codigorojomundial #chile",
-     "canal": "Código Rojo Mundial",
-     "publicado": "2026-12-19T02:06:48Z",
-     "live": false,
-     "score": 5.12,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "YQO8nMst88I",
-     "url": "https://www.youtube.com/watch?v=YQO8nMst88I",
-     "titulo": "Dictan condenas por megaincendio de Valparaíso: Van de 20 a 38 años de cárcel",
-     "canal": "Meganoticias",
-     "publicado": "2026-12-18T20:47:53Z",
-     "live": false,
-     "score": 4.68,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "zBq2YBu0S84",
-     "url": "https://www.youtube.com/watch?v=zBq2YBu0S84",
-     "titulo": "Valparaíso refuerza prevención de incendios forestales con desmalezado y cortafuegos en Placilla",
-     "canal": "Puranoticia,cl",
-     "publicado": "2026-12-17T16:46:19Z",
-     "live": false,
-     "score": 3.0,
+     "score": 7.94,
      "verificado": false,
      "embeddable": true
     }
@@ -88,7 +33,7 @@
      "canal": "Under Sphere",
      "publicado": "2026-12-18T05:43:12Z",
      "live": false,
-     "score": 3.42,
+     "score": 3.08,
      "verificado": false,
      "embeddable": true
     },
@@ -132,7 +77,7 @@
      "canal": "RADAR 24-7",
      "publicado": "2026-12-18T14:45:15Z",
      "live": false,
-     "score": 1.17,
+     "score": 0.83,
      "verificado": false,
      "embeddable": true
     },
@@ -154,7 +99,7 @@
      "canal": "EL COMERCIO",
      "publicado": "2026-12-18T14:16:32Z",
      "live": false,
-     "score": -2.87,
+     "score": -3.21,
      "verificado": false,
      "embeddable": true
     }
