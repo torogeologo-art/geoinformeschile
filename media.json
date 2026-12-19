@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T20:08:27+00:00",
- "desde": "2026-12-17T20:08:22Z",
+ "generado": "2026-12-19T20:27:47+00:00",
+ "desde": "2026-12-17T20:27:42Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -15,7 +15,7 @@
      "canal": "Marejadas UV",
      "publicado": "2026-12-19T00:12:18Z",
      "live": true,
-     "score": 6.34,
+     "score": 6.31,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +26,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T06:40:39Z",
      "live": false,
-     "score": 4.88,
+     "score": 4.85,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +37,7 @@
      "canal": "CHV Noticias",
      "publicado": "2026-12-19T03:56:52Z",
      "live": false,
-     "score": 4.65,
+     "score": 4.62,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +48,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T03:57:40Z",
      "live": false,
-     "score": 4.65,
+     "score": 4.62,
      "verificado": false,
      "embeddable": true
     },
@@ -59,7 +59,7 @@
      "canal": "Código Rojo Mundial",
      "publicado": "2026-12-19T02:06:48Z",
      "live": false,
-     "score": 4.5,
+     "score": 4.47,
      "verificado": false,
      "embeddable": true
     },
@@ -70,7 +70,18 @@
      "canal": "Geoplaneta",
      "publicado": "2026-12-18T21:15:21Z",
      "live": false,
-     "score": 4.09,
+     "score": 4.07,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "DoBULlOwLZ4",
+     "url": "https://www.youtube.com/watch?v=DoBULlOwLZ4",
+     "titulo": "Condenas por megaincendio en Valparaíso: 7 responsables reciben histórico castigo",
+     "canal": "ContraPlano Medios de Comunicación ",
+     "publicado": "2026-12-18T21:08:58Z",
+     "live": false,
+     "score": 4.06,
      "verificado": false,
      "embeddable": true
     },
@@ -81,18 +92,7 @@
      "canal": "Meganoticias",
      "publicado": "2026-12-18T20:47:53Z",
      "live": false,
-     "score": 4.05,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "i5i0xI23ctM",
-     "url": "https://www.youtube.com/watch?v=i5i0xI23ctM",
-     "titulo": "¡38 AÑOS! Penas por el megaincendio de Chile que dejó 138 muertos",
-     "canal": "Lo que pasa y no te dicen",
-     "publicado": "2026-12-18T19:46:03Z",
-     "live": false,
-     "score": 3.97,
+     "score": 4.03,
      "verificado": false,
      "embeddable": true
     }
@@ -143,7 +143,7 @@
      "canal": "RADAR 24-7",
      "publicado": "2026-12-18T14:45:15Z",
      "live": false,
-     "score": 0.55,
+     "score": 0.52,
      "verificado": false,
      "embeddable": true
     },
@@ -165,7 +165,7 @@
      "canal": "EL COMERCIO",
      "publicado": "2026-12-18T14:16:32Z",
      "live": false,
-     "score": -3.49,
+     "score": -3.52,
      "verificado": false,
      "embeddable": true
     }
