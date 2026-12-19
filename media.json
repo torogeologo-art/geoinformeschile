@@ -1,8 +1,37 @@
 {
- "generado": "2026-12-18T21:48:14+00:00",
- "desde": "2026-12-16T21:48:10Z",
+ "generado": "2026-12-19T00:55:13+00:00",
+ "desde": "2026-12-17T00:55:09Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "valparaiso": {
+   "comuna": "Valparaíso",
+   "region": "Valparaíso",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "bk2M2KvdKo8",
+     "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
+     "titulo": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
+     "canal": "Marejadas UV",
+     "publicado": "2026-12-19T00:12:18Z",
+     "live": true,
+     "score": 7.94,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "zBq2YBu0S84",
+     "url": "https://www.youtube.com/watch?v=zBq2YBu0S84",
+     "titulo": "Valparaíso refuerza prevención de incendios forestales con desmalezado y cortafuegos en Placilla",
+     "canal": "Puranoticia,cl",
+     "publicado": "2026-12-17T16:46:19Z",
+     "live": false,
+     "score": 3.32,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "atacama": {
    "comuna": "Atacama",
    "region": "Atacama",
@@ -15,7 +44,25 @@
      "canal": "Seismic Desk",
      "publicado": "2026-12-17T10:09:23Z",
      "live": true,
-     "score": 2.03,
+     "score": 2.0,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "9JIGtXOmkeQ",
+     "url": "https://www.youtube.com/watch?v=9JIGtXOmkeQ",
+     "titulo": "🔴 EN VIVO | 🎄✨ 33° Concierto de Navidad desde las Ruinas de Huanchaca | Antofagasta TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-18T21:11:55Z",
+     "live": true,
+     "score": 7.69,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +80,7 @@
      "canal": "Under Sphere",
      "publicado": "2026-12-18T05:43:12Z",
      "live": false,
-     "score": 4.66,
+     "score": 4.4,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +91,7 @@
      "canal": "Canal Vértice TV",
      "publicado": "2026-12-17T18:27:11Z",
      "live": false,
-     "score": 3.72,
+     "score": 3.46,
      "verificado": false,
      "embeddable": true
     },
@@ -55,7 +102,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:56:52Z",
      "live": false,
-     "score": 3.01,
+     "score": 2.75,
      "verificado": false,
      "embeddable": true
     },
@@ -66,7 +113,7 @@
      "canal": "Cooperativa Red Los Lagos",
      "publicado": "2026-12-17T21:33:22Z",
      "live": false,
-     "score": 2.98,
+     "score": 2.72,
      "verificado": false,
      "embeddable": true
     },
@@ -77,7 +124,7 @@
      "canal": "RADAR 24-7",
      "publicado": "2026-12-18T14:45:15Z",
      "live": false,
-     "score": 2.41,
+     "score": 2.15,
      "verificado": false,
      "embeddable": true
     },
@@ -88,7 +135,18 @@
      "canal": "CONTEXTO DE CHILE Y MUNDO ",
      "publicado": "2026-12-17T21:30:25Z",
      "live": false,
-     "score": -1.02,
+     "score": -1.28,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "LCC7aumMzrA",
+     "url": "https://www.youtube.com/watch?v=LCC7aumMzrA",
+     "titulo": "Tornado en Chile: devastadoras imágenes de los destrozos en Puerto Montt | El Comercio",
+     "canal": "EL COMERCIO",
+     "publicado": "2026-12-18T14:16:32Z",
+     "live": false,
+     "score": -1.89,
      "verificado": false,
      "embeddable": true
     }
