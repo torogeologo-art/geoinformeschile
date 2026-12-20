@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T23:24:32+00:00",
+ "generado": "2026-12-20T01:57:08+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,34 @@
  },
  "total_vigentes": 15,
  "alertas": [
+  {
+   "id": "17716ee044ed",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales",
+   "descripcion": "De acuerdo con el análisis del riesgo por parte de CONAF en relación con la Alerta Meteorológica AA211 de la Dirección Meteorológica de Chile (DMC) por evento de altas temperaturas extremas (máximas entre 32 y 38°C) en sectores de cordillera de la costa, valles, pampa y precordillera de la región entre el 20 y 22 de diciembre, señala que existen zonas en las provincias de Copiapó y Huasco con alta probabilidad de generación y propagación de incendios forestales. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED d",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T21:43:31.3131-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-copiapo-y-huasco-por-amenaza-de-incendios-forestales-2026-12-19-21-44-30",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "66c0c963fa15",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , mediante su informe técnico de categorización del tornado en la comuna de Puerto Montt, se indica que el fenómeno ocurrió alrededor de las 14:20 hora local, afectando principalmente a los sectores de Puerta Sur y Mirasol, y revela un patrón de daños estructurales y arbóreos altamente consistente, concentrados en viviendas unifamiliares de madera y albañilería, las cuales experimentaron el levantamiento parcial de sus cubiertas y la pérdida focalizada de revestimientos de techo de zinc, esta caracterizac",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-19T21:22:49.4949-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "c3c6f5858137",
    "nivel": "ROJA",
@@ -61,20 +89,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-19T15:44:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "c118be6d9f76",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A689-1 Viento normal a moderado en el litoral de la Provincia de Huasco. 19-12 19-12 Abrir Aquí Aviso A698 Viento normal a moderado con probabilidad de tormentas de arena en litoral de la región. 20-12 21-12 Abrir Aquí Por otra parte, conforme a lo indicado en los alertamientos vigentes, las intensidades de viento estimados entre hoy sábado 19 y el lunes 21 de dic",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-19T15:14:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -233,20 +247,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-18T12:05:49.4949-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "7ce3af0fa138",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido emitida una clasificación preliminar de tornado de acuerdo con el siguiente detalle: Alertamiento Detalles Fecha Hora TTT8/2026 Clasificación preliminar de tornado EF-0 en sector Puerta Sur, comuna de Puerto Montt (105-137 km/h). 17-12-2026 14:00 Producto de este evento, al momento se reportan los siguientes daños a viviendas: Sector Destruidas Daño Mayor Daño Menor Puerta Sur - 2 24 Mirasol 2 5 48 Total 2 7 72 Adicionalmente, se reportaron 3 personas lesionadas quienes fueron atendidas en el mis",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T02:51:22.2222-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -796,7 +796,7 @@
    "descripcion": "En atención a los antecedentes proporcionados por el S ervicio Agrícola y Ganadero (SAG) , se encuentran vigentes las siguientes Resoluciones Exentas en la Región de Los Ríos: Resolución Exenta N° 1833 de 2026 Declaración de Emergencia Sanitaria, por la presencia del virus aviar de alta patogenicidad H5N1 (IAPP). Resolución Exenta N° 585 de 2026 Confirmación de presencia de virus aviar de alta patogenicidad H5N1 (IAPP) en la Región de Los Ríos. Activación de protocolos de vigilancia junto con formación del Centro de Operación Regional. Resolución Exenta N° 1406 de 2026 Dispone la despoblación,",
    "region": "Los Ríos",
    "comunas": [],
-   "estado": "EXPIRADA",
+   "estado": "CANCELADA",
    "ts": "2026-12-04T19:45:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-zoosanitario-2026-04-13-15-31-03",
    "origen": "senapred_web",
@@ -1262,34 +1262,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-20T09:09:15.1515-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-11-14-14-22-49",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "45fa49df0c73",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , ha sido cancelado el siguiente alertamiento meteorológico para la Región de Antofagasta, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Enlace Aviso A622-3 Viento normal a moderado en cordillera de la región. Abrir Aquí En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional de Antofagasta, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva por viento para la provincia de El Loa y las comunas de Antofag",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-19T22:53:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-11-09-14-14-37",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1efed183fc2c",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , ha sido cancelado el siguiente alertamiento meteorológico para la Región de Los Ríos, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Enlace Aviso A630-1 Probables tormentas eléctricas en litoral, cordillera costa, valle, precordillera y cordillera de la región. Abrir aquí En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional de Los Ríos, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva Regional por",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-19T22:51:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-11-14-14-06-56",
    "origen": "senapred_web",
    "regiones_extra": []
   },
