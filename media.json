@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T18:30:49+00:00",
- "desde": "2026-12-18T18:30:42Z",
+ "generado": "2026-12-20T18:55:35+00:00",
+ "desde": "2026-12-18T18:55:31Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -8,6 +8,17 @@
    "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
+    {
+     "id": "Py-YClySyYc",
+     "url": "https://www.youtube.com/watch?v=Py-YClySyYc",
+     "titulo": "FIESTAS DE DICIEMBRE Y TIANGUIS CON MUCHA LLUVIA VALPARAÍSO, ZACATECAS 2026",
+     "canal": "Salvador Piña",
+     "publicado": "2026-12-20T18:30:32Z",
+     "live": true,
+     "score": 7.97,
+     "verificado": false,
+     "embeddable": true
+    },
     {
      "id": "bk2M2KvdKo8",
      "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
@@ -31,24 +42,13 @@
      "embeddable": true
     },
     {
-     "id": "Bvm7S1sWBtE",
-     "url": "https://www.youtube.com/watch?v=Bvm7S1sWBtE",
-     "titulo": "Marejadas UV || Av. Perú || Viña del Mar || Chile en vivo",
-     "canal": "Marejadas UV",
-     "publicado": "2026-12-19T00:10:25Z",
-     "live": true,
-     "score": -2.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
      "id": "MIZicaBpOzc",
      "url": "https://www.youtube.com/watch?v=MIZicaBpOzc",
      "titulo": "#valparaiso  incendio que provocó el desalojo de los vecinos de #lacruz #cruz",
      "canal": "Bombero Christian Martinez Sosa",
      "publicado": "2026-12-19T21:37:02Z",
      "live": false,
-     "score": 4.26,
+     "score": 4.22,
      "verificado": false,
      "embeddable": true
     },
@@ -59,7 +59,7 @@
      "canal": "Meganoticias",
      "publicado": "2026-12-19T12:25:29Z",
      "live": false,
-     "score": 3.49,
+     "score": 3.46,
      "verificado": false,
      "embeddable": true
     },
@@ -70,7 +70,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T06:40:39Z",
      "live": false,
-     "score": 3.01,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
