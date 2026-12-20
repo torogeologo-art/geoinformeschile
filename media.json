@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T08:25:06+00:00",
- "desde": "2026-12-18T08:25:03Z",
+ "generado": "2026-12-20T14:11:45+00:00",
+ "desde": "2026-12-18T14:11:41Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -9,13 +9,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "TOW7C7akjD8",
+     "url": "https://www.youtube.com/watch?v=TOW7C7akjD8",
+     "titulo": "Culto da Família I 20.12.2026 - 10h",
+     "canal": "Comunidade das Nações Valparaiso Oficial",
+     "publicado": "2026-12-20T12:17:32Z",
+     "live": true,
+     "score": 7.84,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "bk2M2KvdKo8",
      "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
      "titulo": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
      "canal": "Marejadas UV",
      "publicado": "2026-12-19T00:12:18Z",
      "live": true,
-     "score": 5.32,
+     "score": 5.0,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +37,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T06:40:39Z",
      "live": false,
-     "score": 3.85,
+     "score": 3.37,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +48,7 @@
      "canal": "CHV Noticias",
      "publicado": "2026-12-19T03:56:52Z",
      "live": false,
-     "score": 3.63,
+     "score": 3.15,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +59,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T03:57:40Z",
      "live": false,
-     "score": 3.63,
+     "score": 3.15,
      "verificado": false,
      "embeddable": true
     },
@@ -59,7 +70,7 @@
      "canal": "Noticias Mundial",
      "publicado": "2026-12-19T03:33:58Z",
      "live": false,
-     "score": 3.6,
+     "score": 3.11,
      "verificado": false,
      "embeddable": true
     },
@@ -70,7 +81,7 @@
      "canal": "Código Rojo Mundial",
      "publicado": "2026-12-19T02:06:48Z",
      "live": false,
-     "score": 3.47,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -81,18 +92,7 @@
      "canal": "Geoplaneta",
      "publicado": "2026-12-18T21:15:21Z",
      "live": false,
-     "score": 3.07,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "DoBULlOwLZ4",
-     "url": "https://www.youtube.com/watch?v=DoBULlOwLZ4",
-     "titulo": "Condenas por megaincendio en Valparaíso: 7 responsables reciben histórico castigo",
-     "canal": "ContraPlano Medios de Comunicación ",
-     "publicado": "2026-12-18T21:08:58Z",
-     "live": false,
-     "score": 3.06,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }
