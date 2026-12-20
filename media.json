@@ -1,43 +1,61 @@
 {
- "generado": "2026-12-20T18:55:35+00:00",
- "desde": "2026-12-18T18:55:31Z",
+ "generado": "2026-12-20T21:57:05+00:00",
+ "desde": "2026-12-18T21:57:02Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "2feqDPhyehc",
+     "url": "https://www.youtube.com/watch?v=2feqDPhyehc",
+     "titulo": "🔴[En vivo] CULTO NAVIDAD 20/12/26 |Desde Antofagasta, Chile",
+     "canal": "Iglesia Cristiana Cosecha",
+     "publicado": "2026-12-20T19:31:48Z",
+     "live": true,
+     "score": 7.8,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "Py-YClySyYc",
-     "url": "https://www.youtube.com/watch?v=Py-YClySyYc",
-     "titulo": "FIESTAS DE DICIEMBRE Y TIANGUIS CON MUCHA LLUVIA VALPARAÍSO, ZACATECAS 2026",
-     "canal": "Salvador Piña",
-     "publicado": "2026-12-20T18:30:32Z",
+     "id": "_u5Teq457Cc",
+     "url": "https://www.youtube.com/watch?v=_u5Teq457Cc",
+     "titulo": "Reunión General 20 de diciembre | Cruzada de Poder Valparaíso",
+     "canal": "Ministerio Evangelistico Cruzada de Poder",
+     "publicado": "2026-12-20T20:59:11Z",
      "live": true,
-     "score": 7.97,
+     "score": 7.92,
      "verificado": false,
      "embeddable": true
     },
     {
-     "id": "bk2M2KvdKo8",
-     "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
-     "titulo": "Marejadas UV || Playa Las Torpederas || Valparaíso || chile en vivo",
-     "canal": "Marejadas UV",
-     "publicado": "2026-12-19T00:12:18Z",
+     "id": "VAroXh0BDv8",
+     "url": "https://www.youtube.com/watch?v=VAroXh0BDv8",
+     "titulo": "BIENVENIDOS A NUESTRO CULTO NAVIDEÑO🎅🎄🦌",
+     "canal": "IDEA Valparaíso Oficial",
+     "publicado": "2026-12-20T20:49:57Z",
      "live": true,
-     "score": 5.0,
+     "score": 7.91,
      "verificado": false,
      "embeddable": true
     },
     {
-     "id": "ud-ZgLL870Y",
-     "url": "https://www.youtube.com/watch?v=ud-ZgLL870Y",
-     "titulo": "Marejadas UV || Playa Acapulco || Viña del Mar || Chile en vivo",
-     "canal": "Marejadas UV",
-     "publicado": "2026-12-18T23:32:52Z",
+     "id": "jNz3VgRHkzU",
+     "url": "https://www.youtube.com/watch?v=jNz3VgRHkzU",
+     "titulo": "La obra de la cruz",
+     "canal": "Iglesia de Valparaíso del Dios Vivo",
+     "publicado": "2026-12-20T20:32:53Z",
      "live": true,
-     "score": -2.0,
+     "score": 7.88,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +66,18 @@
      "canal": "Bombero Christian Martinez Sosa",
      "publicado": "2026-12-19T21:37:02Z",
      "live": false,
-     "score": 4.22,
+     "score": 3.97,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "Va8v-Z8XiFs",
+     "url": "https://www.youtube.com/watch?v=Va8v-Z8XiFs",
+     "titulo": "¡LAS LLAMAS LLEGARON A METROS DE LAS CASAS! ¿QUÉ PASÓ EN LA CRUZ?",
+     "canal": "Noticia del día",
+     "publicado": "2026-12-19T15:15:21Z",
+     "live": false,
+     "score": 3.44,
      "verificado": false,
      "embeddable": true
     },
@@ -59,7 +88,18 @@
      "canal": "Meganoticias",
      "publicado": "2026-12-19T12:25:29Z",
      "live": false,
-     "score": 3.46,
+     "score": 3.21,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "IIB22hLsgFk",
+     "url": "https://www.youtube.com/watch?v=IIB22hLsgFk",
+     "titulo": "Chile: hasta 38 años de cárcel a bomberos por el incendio de Viña del Mar | Noticias al Día",
+     "canal": "Noticias al Día",
+     "publicado": "2026-12-19T08:40:28Z",
+     "live": false,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -73,26 +113,22 @@
      "score": 3.0,
      "verificado": false,
      "embeddable": true
-    },
+    }
+   ]
+  },
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
     {
-     "id": "rnbMoAn5zZU",
-     "url": "https://www.youtube.com/watch?v=rnbMoAn5zZU",
-     "titulo": "Incendio en La Cruz arrasó con cinco viviendas: Hay 15 personas evacuadas - CHV Noticias",
-     "canal": "CHV Noticias",
-     "publicado": "2026-12-19T03:56:52Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "QwsW4G79cS4",
-     "url": "https://www.youtube.com/watch?v=QwsW4G79cS4",
-     "titulo": "Incendio forestal en La Cruz: evacuación y balance de la noche del 18 de diciembre",
-     "canal": "Noticiero de la gente",
-     "publicado": "2026-12-19T03:57:40Z",
-     "live": false,
-     "score": 3.0,
+     "id": "01ItPKmPjsk",
+     "url": "https://www.youtube.com/watch?v=01ItPKmPjsk",
+     "titulo": "🌡️ OLA DE CALOR EN LA REGIÓN DE COQUIMBO | REVISA LA TEMPERATURA EN VIVO DE TU CIUDAD AQUÍ 🥵🥵🥵",
+     "canal": "Radio Riquelme",
+     "publicado": "2026-12-20T19:41:55Z",
+     "live": true,
+     "score": 7.81,
      "verificado": false,
      "embeddable": true
     }
