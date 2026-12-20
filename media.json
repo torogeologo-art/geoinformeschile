@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T21:57:05+00:00",
- "desde": "2026-12-18T21:57:02Z",
+ "generado": "2026-12-20T22:13:46+00:00",
+ "desde": "2026-12-18T22:13:42Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "antofagasta": {
@@ -15,7 +15,7 @@
      "canal": "Iglesia Cristiana Cosecha",
      "publicado": "2026-12-20T19:31:48Z",
      "live": true,
-     "score": 7.8,
+     "score": 7.78,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +27,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "MfEF5AYbwfo",
+     "url": "https://www.youtube.com/watch?v=MfEF5AYbwfo",
+     "titulo": "CULTO DE ADORAÇÃO  -  AO VIVO - ADGO Valparaíso - Domingo - 20/12/26",
+     "canal": "ADGO Valparaíso",
+     "publicado": "2026-12-20T22:00:24Z",
+     "live": true,
+     "score": 7.98,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "_u5Teq457Cc",
      "url": "https://www.youtube.com/watch?v=_u5Teq457Cc",
      "titulo": "Reunión General 20 de diciembre | Cruzada de Poder Valparaíso",
      "canal": "Ministerio Evangelistico Cruzada de Poder",
      "publicado": "2026-12-20T20:59:11Z",
      "live": true,
-     "score": 7.92,
+     "score": 7.9,
      "verificado": false,
      "embeddable": true
     },
@@ -43,17 +54,6 @@
      "titulo": "BIENVENIDOS A NUESTRO CULTO NAVIDEÑO🎅🎄🦌",
      "canal": "IDEA Valparaíso Oficial",
      "publicado": "2026-12-20T20:49:57Z",
-     "live": true,
-     "score": 7.91,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "jNz3VgRHkzU",
-     "url": "https://www.youtube.com/watch?v=jNz3VgRHkzU",
-     "titulo": "La obra de la cruz",
-     "canal": "Iglesia de Valparaíso del Dios Vivo",
-     "publicado": "2026-12-20T20:32:53Z",
      "live": true,
      "score": 7.88,
      "verificado": false,
@@ -66,7 +66,18 @@
      "canal": "Bombero Christian Martinez Sosa",
      "publicado": "2026-12-19T21:37:02Z",
      "live": false,
-     "score": 3.97,
+     "score": 3.95,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "cUgLvOlipks",
+     "url": "https://www.youtube.com/watch?v=cUgLvOlipks",
+     "titulo": "Condenan a 7 bomberos por incendio con 138 muertos en Chile",
+     "canal": "Conexion Global",
+     "publicado": "2026-12-19T18:00:04Z",
+     "live": false,
+     "score": 3.65,
      "verificado": false,
      "embeddable": true
     },
@@ -77,7 +88,7 @@
      "canal": "Noticia del día",
      "publicado": "2026-12-19T15:15:21Z",
      "live": false,
-     "score": 3.44,
+     "score": 3.42,
      "verificado": false,
      "embeddable": true
     },
@@ -88,7 +99,7 @@
      "canal": "Meganoticias",
      "publicado": "2026-12-19T12:25:29Z",
      "live": false,
-     "score": 3.21,
+     "score": 3.18,
      "verificado": false,
      "embeddable": true
     },
@@ -98,17 +109,6 @@
      "titulo": "Chile: hasta 38 años de cárcel a bomberos por el incendio de Viña del Mar | Noticias al Día",
      "canal": "Noticias al Día",
      "publicado": "2026-12-19T08:40:28Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "htuuWZdMcy0",
-     "url": "https://www.youtube.com/watch?v=htuuWZdMcy0",
-     "titulo": "Incendio en La Cruz: qué dijo la alcaldesa #Shorts",
-     "canal": "Noticiero de la gente",
-     "publicado": "2026-12-19T06:40:39Z",
      "live": false,
      "score": 3.0,
      "verificado": false,
@@ -128,7 +128,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
-     "score": 7.81,
+     "score": 7.79,
      "verificado": false,
      "embeddable": true
     }
