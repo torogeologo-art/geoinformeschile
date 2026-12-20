@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T14:45:19+00:00",
+ "generado": "2026-12-20T18:30:41+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 14,
  "alertas": [
+  {
+   "id": "372a4146f7e7",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en litoral, Chiloé y litoral interior de la región. 21-12 21-12 Abrir aquí Aviso A700 Precipitaciones normales a moderadas en precordillera Chiloé, litoral interior y cordillera austral de la región. 21-12 24-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-20T14:47:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "6fd3e8f69bed",
    "nivel": "ATP",
@@ -105,20 +119,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-19T15:44:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "00112d7f8972",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en litoral, Chiloé y litoral interior de la región. 21-12 21-12 Abrir aquí Adicionalmente, fue cancelado el Aviso A694-1 que pronostico Probables tormentas eléctricas en zonas de valle, precordillera y litoral interior de la región, debido al debilitamiento de las condiciones meteorológicas que lo originaron. Por otra parte, conforme a lo",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-19T11:59:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },

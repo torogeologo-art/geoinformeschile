@@ -1,42 +1,13 @@
 {
- "generado": "2026-12-20T14:45:31+00:00",
- "desde": "2026-12-18T14:45:28Z",
+ "generado": "2026-12-20T18:30:49+00:00",
+ "desde": "2026-12-18T18:30:42Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "antofagasta": {
-   "comuna": "Antofagasta",
-   "region": "Antofagasta",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "RiAvsx1nATk",
-     "url": "https://www.youtube.com/watch?v=RiAvsx1nATk",
-     "titulo": "CULTO EN VIVO 20-12-2026",
-     "canal": "Jesús te llama Antofagasta",
-     "publicado": "2026-12-20T14:29:22Z",
-     "live": true,
-     "score": 7.98,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
-    {
-     "id": "TOW7C7akjD8",
-     "url": "https://www.youtube.com/watch?v=TOW7C7akjD8",
-     "titulo": "Culto da Família I 20.12.2026 - 10h",
-     "canal": "Comunidade das Nações Valparaiso Oficial",
-     "publicado": "2026-12-20T12:17:32Z",
-     "live": true,
-     "score": 7.79,
-     "verificado": false,
-     "embeddable": true
-    },
     {
      "id": "bk2M2KvdKo8",
      "url": "https://www.youtube.com/watch?v=bk2M2KvdKo8",
@@ -49,13 +20,57 @@
      "embeddable": true
     },
     {
+     "id": "ud-ZgLL870Y",
+     "url": "https://www.youtube.com/watch?v=ud-ZgLL870Y",
+     "titulo": "Marejadas UV || Playa Acapulco || Viña del Mar || Chile en vivo",
+     "canal": "Marejadas UV",
+     "publicado": "2026-12-18T23:32:52Z",
+     "live": true,
+     "score": -2.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "Bvm7S1sWBtE",
+     "url": "https://www.youtube.com/watch?v=Bvm7S1sWBtE",
+     "titulo": "Marejadas UV || Av. Perú || Viña del Mar || Chile en vivo",
+     "canal": "Marejadas UV",
+     "publicado": "2026-12-19T00:10:25Z",
+     "live": true,
+     "score": -2.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "MIZicaBpOzc",
+     "url": "https://www.youtube.com/watch?v=MIZicaBpOzc",
+     "titulo": "#valparaiso  incendio que provocó el desalojo de los vecinos de #lacruz #cruz",
+     "canal": "Bombero Christian Martinez Sosa",
+     "publicado": "2026-12-19T21:37:02Z",
+     "live": false,
+     "score": 4.26,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "hf-t9v6HmTk",
+     "url": "https://www.youtube.com/watch?v=hf-t9v6HmTk",
+     "titulo": "Hasta 38 años de cárcel: Condenan a autores de megaincendio de Valparaíso 2024",
+     "canal": "Meganoticias",
+     "publicado": "2026-12-19T12:25:29Z",
+     "live": false,
+     "score": 3.49,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "htuuWZdMcy0",
      "url": "https://www.youtube.com/watch?v=htuuWZdMcy0",
      "titulo": "Incendio en La Cruz: qué dijo la alcaldesa #Shorts",
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T06:40:39Z",
      "live": false,
-     "score": 3.33,
+     "score": 3.01,
      "verificado": false,
      "embeddable": true
     },
@@ -66,7 +81,7 @@
      "canal": "CHV Noticias",
      "publicado": "2026-12-19T03:56:52Z",
      "live": false,
-     "score": 3.1,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -77,80 +92,7 @@
      "canal": "Noticiero de la gente",
      "publicado": "2026-12-19T03:57:40Z",
      "live": false,
-     "score": 3.1,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "cev2TeIFxrQ",
-     "url": "https://www.youtube.com/watch?v=cev2TeIFxrQ",
-     "titulo": "🔥🇨🇱 ¡Hasta 38 años de cárcel para los bomberos que provocaron el megaincendio en Chile!",
-     "canal": "Noticias Mundial",
-     "publicado": "2026-12-19T03:33:58Z",
-     "live": false,
-     "score": 3.07,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "8yUWDs06GV8",
-     "url": "https://www.youtube.com/watch?v=8yUWDs06GV8",
-     "titulo": "Alerta roja en La Cruz, Chile: vecinos evacuados por incendio 🚨 #codigorojomundial #chile",
-     "canal": "Código Rojo Mundial",
-     "publicado": "2026-12-19T02:06:48Z",
-     "live": false,
      "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "d4ikrzU2ydE",
-     "url": "https://www.youtube.com/watch?v=d4ikrzU2ydE",
-     "titulo": "Megaincendio Valparaiso 2024",
-     "canal": "Geoplaneta",
-     "publicado": "2026-12-18T21:15:21Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "QxyRH3AiKgY",
-     "url": "https://www.youtube.com/watch?v=QxyRH3AiKgY",
-     "titulo": "🔴 En vivo | Reunión Especial de Navidad | FCC | 20 dic 2026 (1)",
-     "canal": "fratercctv",
-     "publicado": "2026-12-20T14:17:12Z",
-     "live": true,
-     "score": 7.96,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "xA51hxdKMpA",
-     "url": "https://www.youtube.com/watch?v=xA51hxdKMpA",
-     "titulo": "🔴 En vivo | Reunión Especial de Navidad | FCC | 20 dic 2026 (1)",
-     "canal": "Fraternidad Cristiana Carismática",
-     "publicado": "2026-12-20T14:17:12Z",
-     "live": true,
-     "score": 7.96,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "VIM0DJK9L6c",
-     "url": "https://www.youtube.com/watch?v=VIM0DJK9L6c",
-     "titulo": "Transmisión en vivo de iglesia filadelfia coquimbo",
-     "canal": "iglesia filadelfia coquimbo",
-     "publicado": "2026-12-20T14:10:14Z",
-     "live": true,
-     "score": 7.95,
      "verificado": false,
      "embeddable": true
     }
