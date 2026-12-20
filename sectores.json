@@ -1,17 +1,5 @@
 {
- "generado": "2026-12-19T23:24:33+00:00",
+ "generado": "2026-12-20T02:14:18+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
- "sectores": [
-  {
-   "nombre": "sector Puerta Sur",
-   "lat": -41.46879,
-   "lon": -72.98665,
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "lugar": "Los Lagos",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
-   "ts": "2026-12-18T02:51"
-  }
- ]
+ "sectores": []
 }

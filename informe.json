@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-19T23:24:36+00:00",
+ "generado": "2026-12-20T02:14:22+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "09-12-2026",
-  "hasta": "19-12-2026"
+  "desde": "10-12-2026",
+  "hasta": "20-12-2026"
  },
  "totales": {
-  "alertas": 94,
+  "alertas": 95,
   "sae": 1,
   "comunas": 3,
   "regiones": 15,
   "por_nivel": {
    "ATP": 58,
    "AMARILLA": 17,
-   "ROJA": 19
+   "ROJA": 20
   },
   "por_tipo": [
    [
@@ -22,7 +22,7 @@
    ],
    [
     "evento meteorológico",
-    19
+    20
    ],
    [
     "desborde",
@@ -434,7 +434,7 @@
   },
   {
    "fecha": "2026-12-19",
-   "ROJA": 3,
+   "ROJA": 4,
    "AMARILLA": 1,
    "ATP": 3,
    "sae": 1
@@ -593,6 +593,11 @@
      "nivel": "ATP",
      "ts": "18-12 14:52",
      "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "19-12 21:22",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -639,6 +644,15 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "19-12 21:22",
+   "nivel": "ROJA",
+   "lugar": "Región de Los Lagos",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
+  },
   {
    "ts": "19-12 19:31",
    "nivel": "ROJA",
@@ -755,15 +769,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
-  },
-  {
-   "ts": "18-12 15:40",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Tarapacá",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
