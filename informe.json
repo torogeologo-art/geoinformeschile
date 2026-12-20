@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-20T02:14:22+00:00",
+ "generado": "2026-12-20T08:25:07+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "10-12-2026",
   "hasta": "20-12-2026"
  },
  "totales": {
-  "alertas": 95,
+  "alertas": 96,
   "sae": 1,
   "comunas": 3,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 58,
+   "ATP": 59,
    "AMARILLA": 17,
    "ROJA": 20
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    52
+    53
    ],
    [
     "evento meteorológico",
@@ -359,7 +359,7 @@
  "vigentes": {
   "ROJA": 7,
   "AMARILLA": 0,
-  "ATP": 8,
+  "ATP": 7,
   "regiones_roja": [
    "Antofagasta",
    "Atacama",
@@ -438,6 +438,13 @@
    "AMARILLA": 1,
    "ATP": 3,
    "sae": 1
+  },
+  {
+   "fecha": "2026-12-20",
+   "ROJA": 0,
+   "AMARILLA": 0,
+   "ATP": 1,
+   "sae": 0
   }
  ],
  "escalamientos": [
@@ -645,6 +652,15 @@
  ],
  "cronologia": [
   {
+   "ts": "20-12 00:04",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21"
+  },
+  {
    "ts": "19-12 21:22",
    "nivel": "ROJA",
    "lugar": "Región de Los Lagos",
@@ -760,15 +776,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
-  },
-  {
-   "ts": "18-12 16:01",
-   "nivel": "ROJA",
-   "lugar": "Región de Coquimbo",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
