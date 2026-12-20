@@ -1,13 +1,29 @@
 {
- "generado": "2026-12-20T02:14:18+00:00",
+ "generado": "2026-12-20T07:53:59+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 15,
+ "total_vigentes": 14,
  "alertas": [
+  {
+   "id": "6fd3e8f69bed",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , fue cancelado el siguiente alertamiento meteorológico para la Región de Magallanes, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A692-1 Probables tormentas eléctricas en las zonas de cordillera austral norte, insular norte, pampa patagónica norte y pampa patagónica sur. En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes cancela la Alerta Temprana Preventiva por tormentas eléctricas para las provincias de Magal",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-20T00:04:40.4040-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "17716ee044ed",
    "nivel": "ATP",
@@ -191,22 +207,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "d50aa672d09c",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se modifica cobertura Alerta Temprana Preventiva para las provincias de Magallanes, Tierra del Fuego y Última Esperanza por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se mantiene vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A692-1 Probables tormentas eléctricas en las zonas de cordillera austral norte, insular norte, pampa patagónica norte y pampa patagónica sur. 18-12 19-12 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Magallanes modifica la cobertura de la Alerta Temprana Preventiva por tormentas eléctricas para las provincias de Magallanes, Tierra",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T14:30:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "4c0a4a50d381",
