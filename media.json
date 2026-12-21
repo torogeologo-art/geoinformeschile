@@ -1,63 +1,23 @@
 {
- "generado": "2026-12-20T22:13:46+00:00",
- "desde": "2026-12-18T22:13:42Z",
+ "generado": "2026-12-21T01:04:44+00:00",
+ "desde": "2026-12-19T01:04:41Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "antofagasta": {
-   "comuna": "Antofagasta",
-   "region": "Antofagasta",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "2feqDPhyehc",
-     "url": "https://www.youtube.com/watch?v=2feqDPhyehc",
-     "titulo": "🔴[En vivo] CULTO NAVIDAD 20/12/26 |Desde Antofagasta, Chile",
-     "canal": "Iglesia Cristiana Cosecha",
-     "publicado": "2026-12-20T19:31:48Z",
-     "live": true,
-     "score": 7.78,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "MfEF5AYbwfo",
-     "url": "https://www.youtube.com/watch?v=MfEF5AYbwfo",
-     "titulo": "CULTO DE ADORAÇÃO  -  AO VIVO - ADGO Valparaíso - Domingo - 20/12/26",
-     "canal": "ADGO Valparaíso",
-     "publicado": "2026-12-20T22:00:24Z",
+     "id": "H3QULytmc7A",
+     "url": "https://www.youtube.com/watch?v=H3QULytmc7A",
+     "titulo": "Viña del Mar EN VIVO 🇨🇱 Cámara urbana | Chile Live Webcam",
+     "canal": "Viña CAM",
+     "publicado": "2026-12-20T17:42:30Z",
      "live": true,
-     "score": 7.98,
+     "score": -2.61,
      "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "_u5Teq457Cc",
-     "url": "https://www.youtube.com/watch?v=_u5Teq457Cc",
-     "titulo": "Reunión General 20 de diciembre | Cruzada de Poder Valparaíso",
-     "canal": "Ministerio Evangelistico Cruzada de Poder",
-     "publicado": "2026-12-20T20:59:11Z",
-     "live": true,
-     "score": 7.9,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "VAroXh0BDv8",
-     "url": "https://www.youtube.com/watch?v=VAroXh0BDv8",
-     "titulo": "BIENVENIDOS A NUESTRO CULTO NAVIDEÑO🎅🎄🦌",
-     "canal": "IDEA Valparaíso Oficial",
-     "publicado": "2026-12-20T20:49:57Z",
-     "live": true,
-     "score": 7.88,
-     "verificado": false,
-     "embeddable": true
+     "embeddable": false
     },
     {
      "id": "MIZicaBpOzc",
@@ -66,7 +26,7 @@
      "canal": "Bombero Christian Martinez Sosa",
      "publicado": "2026-12-19T21:37:02Z",
      "live": false,
-     "score": 3.95,
+     "score": 3.71,
      "verificado": false,
      "embeddable": true
     },
@@ -77,7 +37,7 @@
      "canal": "Conexion Global",
      "publicado": "2026-12-19T18:00:04Z",
      "live": false,
-     "score": 3.65,
+     "score": 3.41,
      "verificado": false,
      "embeddable": true
     },
@@ -88,7 +48,7 @@
      "canal": "Noticia del día",
      "publicado": "2026-12-19T15:15:21Z",
      "live": false,
-     "score": 3.42,
+     "score": 3.18,
      "verificado": false,
      "embeddable": true
     },
@@ -99,7 +59,7 @@
      "canal": "Meganoticias",
      "publicado": "2026-12-19T12:25:29Z",
      "live": false,
-     "score": 3.18,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -109,6 +69,28 @@
      "titulo": "Chile: hasta 38 años de cárcel a bomberos por el incendio de Viña del Mar | Noticias al Día",
      "canal": "Noticias al Día",
      "publicado": "2026-12-19T08:40:28Z",
+     "live": false,
+     "score": 3.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "htuuWZdMcy0",
+     "url": "https://www.youtube.com/watch?v=htuuWZdMcy0",
+     "titulo": "Incendio en La Cruz: qué dijo la alcaldesa #Shorts",
+     "canal": "Noticiero de la gente",
+     "publicado": "2026-12-19T06:40:39Z",
+     "live": false,
+     "score": 3.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "rnbMoAn5zZU",
+     "url": "https://www.youtube.com/watch?v=rnbMoAn5zZU",
+     "titulo": "Incendio en La Cruz arrasó con cinco viviendas: Hay 15 personas evacuadas - CHV Noticias",
+     "canal": "CHV Noticias",
+     "publicado": "2026-12-19T03:56:52Z",
      "live": false,
      "score": 3.0,
      "verificado": false,
@@ -128,7 +110,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
-     "score": 7.79,
+     "score": 7.55,
      "verificado": false,
      "embeddable": true
     }
