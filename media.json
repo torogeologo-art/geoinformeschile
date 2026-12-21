@@ -1,6 +1,94 @@
 {
- "generado": "2026-12-21T07:45:56+00:00",
- "desde": "2026-12-19T07:45:55Z",
+ "generado": "2026-12-21T17:05:27+00:00",
+ "desde": "2026-12-19T17:05:23Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "F3AsOVsl-qE",
+     "url": "https://www.youtube.com/watch?v=F3AsOVsl-qE",
+     "titulo": "EN VIVO | +NOTICIAS TARDE | 21 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-21T16:53:25Z",
+     "live": true,
+     "score": 7.98,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "valparaiso": {
+   "comuna": "Valparaíso",
+   "region": "Valparaíso",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "H3QULytmc7A",
+     "url": "https://www.youtube.com/watch?v=H3QULytmc7A",
+     "titulo": "Viña del Mar EN VIVO 🇨🇱 Cámara urbana | Chile Live Webcam",
+     "canal": "Viña CAM",
+     "publicado": "2026-12-20T17:42:30Z",
+     "live": true,
+     "score": -3.95,
+     "verificado": false,
+     "embeddable": false
+    },
+    {
+     "id": "MIZicaBpOzc",
+     "url": "https://www.youtube.com/watch?v=MIZicaBpOzc",
+     "titulo": "#valparaiso  incendio que provocó el desalojo de los vecinos de #lacruz #cruz",
+     "canal": "Bombero Christian Martinez Sosa",
+     "publicado": "2026-12-19T21:37:02Z",
+     "live": false,
+     "score": 3.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "cUgLvOlipks",
+     "url": "https://www.youtube.com/watch?v=cUgLvOlipks",
+     "titulo": "Condenan a 7 bomberos por incendio con 138 muertos en Chile",
+     "canal": "Conexion Global",
+     "publicado": "2026-12-19T18:00:04Z",
+     "live": false,
+     "score": 3.0,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "m9etGAmjUIU",
+     "url": "https://www.youtube.com/watch?v=m9etGAmjUIU",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-12-21T15:01:01Z",
+     "live": true,
+     "score": 7.83,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "01ItPKmPjsk",
+     "url": "https://www.youtube.com/watch?v=01ItPKmPjsk",
+     "titulo": "🌡️ OLA DE CALOR EN LA REGIÓN DE COQUIMBO | REVISA LA TEMPERATURA EN VIVO DE TU CIUDAD AQUÍ 🥵🥵🥵",
+     "canal": "Radio Riquelme",
+     "publicado": "2026-12-20T19:41:55Z",
+     "live": true,
+     "score": 6.22,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }
