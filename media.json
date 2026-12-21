@@ -1,21 +1,39 @@
 {
- "generado": "2026-12-21T17:46:17+00:00",
- "desde": "2026-12-19T17:46:13Z",
+ "generado": "2026-12-21T23:36:09+00:00",
+ "desde": "2026-12-19T23:36:06Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "pFIr7bh_j7M",
+     "url": "https://www.youtube.com/watch?v=pFIr7bh_j7M",
+     "titulo": "EN VIVO | Gran Gala Lírica desde el Centro Cultural Atacama.",
+     "canal": "AGENDA CULTURA",
+     "publicado": "2026-12-21T03:25:01Z",
+     "live": true,
+     "score": 6.32,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "antofagasta": {
    "comuna": "Antofagasta",
    "region": "Antofagasta",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "F3AsOVsl-qE",
-     "url": "https://www.youtube.com/watch?v=F3AsOVsl-qE",
-     "titulo": "EN VIVO | +NOTICIAS TARDE | 21 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "id": "B-bwtb9KyXA",
+     "url": "https://www.youtube.com/watch?v=B-bwtb9KyXA",
+     "titulo": "EN VIVO | +NOTICIAS CENTRAL | 21 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
      "canal": "Antofagasta TV",
-     "publicado": "2026-12-21T16:53:25Z",
+     "publicado": "2026-12-21T20:47:25Z",
      "live": true,
-     "score": 7.93,
+     "score": 7.77,
      "verificado": false,
      "embeddable": true
     }
@@ -33,31 +51,9 @@
      "canal": "Viña CAM",
      "publicado": "2026-12-20T17:42:30Z",
      "live": true,
-     "score": -4.01,
+     "score": -4.49,
      "verificado": false,
      "embeddable": false
-    },
-    {
-     "id": "MIZicaBpOzc",
-     "url": "https://www.youtube.com/watch?v=MIZicaBpOzc",
-     "titulo": "#valparaiso  incendio que provocó el desalojo de los vecinos de #lacruz #cruz",
-     "canal": "Bombero Christian Martinez Sosa",
-     "publicado": "2026-12-19T21:37:02Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "cUgLvOlipks",
-     "url": "https://www.youtube.com/watch?v=cUgLvOlipks",
-     "titulo": "Condenan a 7 bomberos por incendio con 138 muertos en Chile",
-     "canal": "Conexion Global",
-     "publicado": "2026-12-19T18:00:04Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
     }
    ]
   },
@@ -73,7 +69,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-21T15:01:01Z",
      "live": true,
-     "score": 7.77,
+     "score": 7.28,
      "verificado": false,
      "embeddable": true
     },
@@ -84,7 +80,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
-     "score": 6.16,
+     "score": 5.67,
      "verificado": false,
      "embeddable": true
     }

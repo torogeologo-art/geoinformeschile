@@ -1,13 +1,127 @@
 {
- "generado": "2026-12-21T17:46:05+00:00",
+ "generado": "2026-12-21T23:36:05+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 21,
+ "total_vigentes": 22,
  "alertas": [
+  {
+   "id": "b1a18d7a3479",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-1 Evento de altas temperaturas extremas en precordillera de la región. 21-12 22-12 Abrir aquí Aviso A684-10 Altas temperaturas en litoral, cordillera de la costa, sectores de valles y pampa de la región. 20-12 24-12 Abrir Aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama mantiene la Alerta Roja Regional por calor extremo,",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T19:51:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "7f52d60aec88",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 21-12 27-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota mantiene la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T19:03:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "b4e41c26cf6f",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y Taltal",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 27-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y T",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T18:51:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ab33ee3cb166",
+   "nivel": "ROJA",
+   "tipo": "tornado - tromba marina",
+   "titulo": "Se cancela Alerta Roja para la comuna de Puerto Montt por tornado",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Los Lagos, ha finalizado la etapa la aplicación de fichas FIBE, para la detección de daños a raíz del tornado ocurrido en la comuna de Puerto Montt. Del mismo modo, se han desmovilizado la mayoría de los medios desplegados en terreno, enfocándose en la entrega de elementos por parte de SENAPRED, Municipalidad y otras instituciones sectoriales. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Los Lagos cancela la Alerta Roja por tornado para la comuna de Puerto Montt , que se mantuvo vigen",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-21T18:41:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ad196ee9343b",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-1 Precipitaciones normales a moderadas en precordillera de la región. 21-12 24-12 Abrir aquí Aviso A705 Probables tormentas eléctricas en valle, precordillera y cordillera de la región. 22-12 22-12 Abrir aquí Aviso A706 Probable desarrollo de nubes convectivas de características tornádicas en litoral, valle y precordillera de la región. 22-12 22-12 Abrir aquí",
+   "region": "Los Ríos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T18:37:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "26c4884ba95a",
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Tierra Amarilla por crecida",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA), se informa sobre el incremento de los caudales del río Pastillo, en la comuna de Tierra Amarilla, alcanzando los 18 m³/s, manteniéndose en umbral azul. Esta condición se encuentra asociada al proceso de deshielo producto de las altas temperaturas registradas en sectores precordilleranos y cordilleranos. Asimismo, el embalse Lautaro presenta un volumen almacenado equivalente al 69,06 % de su capacidad, con un caudal de ingreso de 8.546 l/s y una descarga de 8.010 l/s hacia el río Copiapó. Adicionalmente según e",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T16:31:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "3503501ac37d",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en litoral, Chiloé y litoral interior de la región. 21-12 21-12 Abrir aquí Aviso A700-1 Precipitaciones normales a moderadas en precordillera, Chiloé, litoral interior y cordillera austral de la región. 21-12 24-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T16:07:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "aa138ae74393",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Ñuble por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Ñuble: Alertamiento Pronóstico Inicio Fin Enlace Aviso A704 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en precordillera y cordillera. 23-12 23-12 Abrir aquí Adicionalmente, el Aviso Especial N° 25/PTM del Centro Zonal de Meteorología Marina de Talcahuano, prevé la probabilidad de ocurrencia de nubes convectivas, con potencial para generar trombas marinas en sectores oceánico",
+   "region": "Ñuble",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T15:51:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "621ce3d34e82",
    "nivel": "ATP",
@@ -48,20 +162,6 @@
    ]
   },
   {
-   "id": "3503501ac37d",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en litoral, Chiloé y litoral interior de la región. 21-12 21-12 Abrir aquí Aviso A700 Precipitaciones normales a moderadas en precordillera Chiloé, litoral interior y cordillera austral de la región. 21-12 24-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en li",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T09:05:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "de83cc70ccfd",
    "nivel": "AMARILLA",
    "tipo": "evento meteorológico",
@@ -90,20 +190,6 @@
    "regiones_extra": []
   },
   {
-   "id": "39747b1d138f",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211 Evento de altas temperaturas extremas en cordillera de la costa y sectores de valles, pampa y precordillera de la región. 20-12 22-12 Abrir aquí Aviso A684-10 Altas temperaturas en litoral, cordillera de la costa, sectores de valles y pampa de la región. 20-12 20-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T17:26:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "cb358ec349ac",
    "nivel": "ROJA",
    "tipo": "evento meteorológico",
@@ -128,20 +214,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-20T16:37:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "5de88c771263",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en litoral de la región. 21-12 21-12 Abrir aquí Aviso A700 Precipitaciones normales a moderadas en precordillera de la región. 23-12 23-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle precordillera y cordillera de la reg",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T16:18:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -204,20 +276,6 @@
    "regiones_extra": []
   },
   {
-   "id": "66c0c963fa15",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Puerto Montt por tornado",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , mediante su informe técnico de categorización del tornado en la comuna de Puerto Montt, se indica que el fenómeno ocurrió alrededor de las 14:20 hora local, afectando principalmente a los sectores de Puerta Sur y Mirasol, y revela un patrón de daños estructurales y arbóreos altamente consistente, concentrados en viviendas unifamiliares de madera y albañilería, las cuales experimentaron el levantamiento parcial de sus cubiertas y la pérdida focalizada de revestimientos de techo de zinc, esta caracterizac",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-19T21:22:49.4949-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "a0cbf76993a5",
    "nivel": "AMARILLA",
    "tipo": "incendio forestal",
@@ -244,36 +302,6 @@
    "url": "https://t.me/SenapredChile/1715",
    "origen": "telegram",
    "sae": true
-  },
-  {
-   "id": "6f2ab8aa18cf",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Provincia de El Loa y comunas de Antofagasta y Taltal por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 20-12 23-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Antofagasta declara Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y comunas de Antofagasta y Taltal ,",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T17:15:41.4141-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "81aef81012a5",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 20-12 23-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota declara Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna de Ca",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T16:50:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "ebdc86e1ff93",
@@ -358,6 +386,31 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-16-15-29-05",
    "origen": "senapred_web",
    "regiones_extra": []
+  },
+  {
+   "id": "4e8231b2b02e",
+   "nivel": "ATP",
+   "tipo": "marejadas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas",
+   "descripcion": "El Centro Meteorológico Marítimo Regional de Valparaíso, dependiente de la Gobernación Marítima de Valparaíso, informa que han finalizado las condiciones de mar que se proyectaron como marejadas anormales del noroeste, producto del paso de un sistema frontal en el hemisferio norte, lo que supone una disminución del riesgo asociado a esta variable. En consideración a estos antecedentes, SENAPRED cancela la Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández en la Región de Valparaíso, por",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-18T07:36:18.1818-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota",
+    "Tarapacá",
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Libertador General Bernardo O'Higgins",
+    "Maule",
+    "Biobío",
+    "Ñuble"
+   ]
   },
   {
    "id": "3a80915c14a7",
@@ -940,22 +993,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "47714fe421f8",
-   "nivel": "ROJA",
-   "tipo": "crecida de río",
-   "titulo": "Se declara Alerta Amarilla por crecida para la comuna de Tierra Amarilla y se cancela Alerta Roja por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección General de Aguas (DGA), se informa sobre un alza de los caudales durante los últimos días en la cuenca alta del río Copiapó, aguas arriba del embalse Lautaro, lo anterior debido al aumento sostenido de las temperaturas. Asimismo, se ha evidenciado un ascenso de la isoterma cero durante los últimos días, favoreciendo los procesos de deshielo en la cordillera, lo que ha generado un aumento de caudal de 13 m³/s en la Estación Pastillo de Tierra Amarilla. Por otra parte, respecto de la interrupción de conectividad en la Ruta C-453 produc",
-   "region": "Atacama",
-   "comunas": [
-    "Tierra Amarilla"
-   ],
-   "estado": "CANCELADA",
-   "ts": "2026-12-03T15:10:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "eb4ec038b54b",
@@ -1957,7 +1994,7 @@
    "comunas": [
     "Tierra Amarilla"
    ],
-   "estado": "CANCELADA",
+   "estado": "EXPIRADA",
    "ts": "2026-08-12T13:24:27+00:00",
    "url": "https://t.me/SenapredChile/1517",
    "origen": "telegram",
@@ -3238,7 +3275,7 @@
    "comunas": [
     "Tierra Amarilla"
    ],
-   "estado": "CANCELADA",
+   "estado": "EXPIRADA",
    "ts": "2026-07-18T23:36:30+00:00",
    "url": "https://t.me/SenapredChile/1339",
    "origen": "telegram",
