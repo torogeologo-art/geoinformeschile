@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-21T01:21:08+00:00",
+ "generado": "2026-12-21T07:17:49+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 18,
+ "total_vigentes": 19,
  "alertas": [
+  {
+   "id": "de83cc70ccfd",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-1 Evento de altas temperaturas en zonas de pampa de la región (entre 35 – 37 °C). 21-12 22-12 Abrir Aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Tarapacá declara Alerta Amarilla por calor intenso para la Provincia del Tamarugal, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. A partir de la declaraci",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-20T22:40:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "3b192ae700b2",
    "nivel": "ATP",
