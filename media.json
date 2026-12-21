@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T01:04:44+00:00",
- "desde": "2026-12-19T01:04:41Z",
+ "generado": "2026-12-21T01:21:12+00:00",
+ "desde": "2026-12-19T01:21:10Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -9,24 +9,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "H3QULytmc7A",
-     "url": "https://www.youtube.com/watch?v=H3QULytmc7A",
-     "titulo": "Viña del Mar EN VIVO 🇨🇱 Cámara urbana | Chile Live Webcam",
-     "canal": "Viña CAM",
-     "publicado": "2026-12-20T17:42:30Z",
-     "live": true,
-     "score": -2.61,
-     "verificado": false,
-     "embeddable": false
-    },
-    {
      "id": "MIZicaBpOzc",
      "url": "https://www.youtube.com/watch?v=MIZicaBpOzc",
      "titulo": "#valparaiso  incendio que provocó el desalojo de los vecinos de #lacruz #cruz",
      "canal": "Bombero Christian Martinez Sosa",
      "publicado": "2026-12-19T21:37:02Z",
      "live": false,
-     "score": 3.71,
+     "score": 3.69,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +26,7 @@
      "canal": "Conexion Global",
      "publicado": "2026-12-19T18:00:04Z",
      "live": false,
-     "score": 3.41,
+     "score": 3.39,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +37,7 @@
      "canal": "Noticia del día",
      "publicado": "2026-12-19T15:15:21Z",
      "live": false,
-     "score": 3.18,
+     "score": 3.16,
      "verificado": false,
      "embeddable": true
     },
@@ -95,22 +84,15 @@
      "score": 3.0,
      "verificado": false,
      "embeddable": true
-    }
-   ]
-  },
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
+    },
     {
-     "id": "01ItPKmPjsk",
-     "url": "https://www.youtube.com/watch?v=01ItPKmPjsk",
-     "titulo": "🌡️ OLA DE CALOR EN LA REGIÓN DE COQUIMBO | REVISA LA TEMPERATURA EN VIVO DE TU CIUDAD AQUÍ 🥵🥵🥵",
-     "canal": "Radio Riquelme",
-     "publicado": "2026-12-20T19:41:55Z",
-     "live": true,
-     "score": 7.55,
+     "id": "QwsW4G79cS4",
+     "url": "https://www.youtube.com/watch?v=QwsW4G79cS4",
+     "titulo": "Incendio forestal en La Cruz: evacuación y balance de la noche del 18 de diciembre",
+     "canal": "Noticiero de la gente",
+     "publicado": "2026-12-19T03:57:40Z",
+     "live": false,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }
