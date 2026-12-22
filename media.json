@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T06:57:59+00:00",
- "desde": "2026-12-20T06:57:56Z",
+ "generado": "2026-12-22T11:58:34+00:00",
+ "desde": "2026-12-20T11:58:31Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -11,11 +11,11 @@
     {
      "id": "vr2F9QfZNME",
      "url": "https://www.youtube.com/watch?v=vr2F9QfZNME",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 5.6 Chile (Temuco) y M 5.0 Argentina • 24/7",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-22T02:17:29Z",
      "live": true,
-     "score": 4.61,
+     "score": 4.19,
      "verificado": false,
      "embeddable": true
     },
@@ -49,24 +49,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "wO44f75FK_g",
-     "url": "https://www.youtube.com/watch?v=wO44f75FK_g",
-     "titulo": "Herradura N-E · Webcam en vivo Coquimbo – Bahía y clima 24/7",
-     "canal": "Casa Herradura",
-     "publicado": "2026-12-21T22:48:54Z",
-     "live": true,
-     "score": 7.32,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
      "id": "m9etGAmjUIU",
      "url": "https://www.youtube.com/watch?v=m9etGAmjUIU",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-21T15:01:01Z",
      "live": true,
-     "score": 6.67,
+     "score": 6.25,
      "verificado": false,
      "embeddable": true
     },
@@ -77,7 +66,18 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
-     "score": 5.06,
+     "score": 5.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "vr2F9QfZNME",
+     "url": "https://www.youtube.com/watch?v=vr2F9QfZNME",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-22T02:17:29Z",
+     "live": true,
+     "score": 4.19,
      "verificado": false,
      "embeddable": true
     }
