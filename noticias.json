@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:46:12+00:00",
+ "generado": "2026-12-22T00:19:01+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1075,6 +1075,20 @@
    "comuna": "Alto del Carmen",
    "noticias": [
     {
+     "titulo": "Seremi de Bienes Nacionales Atacama encabezó el lanzamiento de la Primera Ruta Patrimonial de la Virgen del Carmen en la región - RadioGennesis",
+     "medio": "RadioGennesis",
+     "fecha": "2026-12-21T20:32:04+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOGc4YnBzeDliSk1tLXUyd2J4VWJ2cUR2OWRmYnJoaUlQV0dXRlp1RGNZVmZhbEhtYUpKMnNTc2tJMGdEVUh4c0VIZ2lCamsxZktEblAweHJDU0E1WklhVm10cXdTNVduaGFEamZQTnBhM2tFQS1EQm1LNV9fR1I2TlBLUElqdElKWXZwYlItNEpmbmxmQk1RbzFabUxQNDRGeDZPeWVCaEhMVndaQmIyTVJCUkZkRlQwVmh5TDVmcy04SW9zUG1CWnpQWERRb0NsNHVkSUFBZzBrd0FwQ0RpVFg5YVVfSHpzVW1ZNjFBZzFPS1ljUXNONVZFMWM?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Columna de El Zorro Nortino: «Casos Pascua Lama y Los Bronces; Dos ríos, dos países» - Medio digital El Zorro Nortino",
+     "medio": "Medio digital El Zorro Nortino",
+     "fecha": "2026-12-21T17:47:26+00:00",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSncwaG5lengyVE1XaU1ucUd3ekRyQkFYTW5ZSFJ3Tzd0bWtxaVFmZlh6R1lzdkRBWXVSTFN6TnVuNTRlbzN4NkRpQ0QwbFdFSU44aVZOd01VaTNZUGF1SnlseTJ2c1hic01yTUdlNmJhdGNrcXNYLXlWLXMtcWhUVFh3YmdXLWo2NlBxT09nRnNDWkdtQ2ZKWkFhYWtvM2psMVRJR0JtYXB5Q1BNLUR3Mm5sUTA4eU50YUF2M1NR?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Chañaral inaugura el primer hito regional de la ruta del Carmen - Diario Chañarcillo",
      "medio": "Diario Chañarcillo",
      "fecha": "2026-12-21T12:15:29+00:00",
@@ -1128,20 +1142,6 @@
      "medio": "Medio digital El Zorro Nortino",
      "fecha": "2026-11-28T04:07:39+00:00",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczEzeWExU1RwbXFaUDJLb1psT05hZEZTQTZraFpqNDROaHBoU2pRSlI3dTEyR2lRQVhQbEJtazlLVzdQZ1hDVVBSYkQ0X1R3VzhTa0cxSldoM3VjRU5Cd3ZhTHRIaWZRanNkUkJUVWR0eHkyUDJHMTBKX2xIWnB5OTRNMWZ0c1BWMC05b09mektHdFNHV3NDcWJmbHFxX1RVTFdmbEg4ektwWVlLTzFTcnhB?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Sustraen $1 millón en productos de farmacia de Providencia: sucursal sufrió otro robo hace una semana - Atacama Noticias",
-     "medio": "Atacama Noticias",
-     "fecha": "2026-11-27T19:27:04+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbDRibXltR1l1R2YzUkpFc0gxbzhmYXdCejVVZElKNEsyY1lVRXpreE5ITmkzc2lHTTRIYUxaamZKVVByNm5qWS1IclZ1dkZEMXVJSlcyR18za1JicWd6aXpxSDUzVE5fbVJvdS1iRWRLNWhWdndSTTV4SEIySW1XVllMU0tMa1IxTU52WWZWbExYczdmMmxuelpiRUh4Y1lTUHZReG1qY0dsZmJwSzY1bV9FS0ZLTndZdHRpZnFlNl9OdzRoV2F6NlA1WExwVXg1Z2JQcFhsYmh6QQ?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "El otro dolor de Musiala: Bayern confirma que será baja indefinida tras recaída de lesión - Atacama Noticias",
-     "medio": "Atacama Noticias",
-     "fecha": "2026-11-27T17:54:32+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRGpHTU1mMTROTFpEc3hlVE5WSkFkUGNzaXc3Q01kdG9ad1dsLVVUWGRLT0cxVTNoZTgwc09xeTd2NDZvMi1BSmhzQWFUcWdkamo3T1dZZFN0RUQ5X0I1YXN2X2x0bFJaZ2s2ZWh2aWl3SEpZZ0VLeE1tOW5xV1dZVGdsc1l5TlVvOGUxR3pud0dxOEpVTWozRmU3RERmS1pkMjIwS1hPQjU2bnk1QWNucWtFckp5TVd5VzVwSmZZajZnc1BDdGw3bC0tWQ?oc=5",
      "sector": null
     }
    ]
@@ -4640,6 +4640,13 @@
    "comuna": "Pencahue",
    "noticias": [
     {
+     "titulo": "Cuerpo de Bomberos de Pencahue refuerza su capacidad de combate de incendios forestales con nueva camioneta 4×4 - El Maule Informa",
+     "medio": "El Maule Informa",
+     "fecha": "2026-12-21T20:02:37+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0tDanlOLXNLeDFHdGFlN05NZkJfRi1MSDhyeHJ1d1c1Q21zbTFGQzF1aVAxYXI2UmhWSkR5YTA3Z1E0d0xfRjBFQy1tSWhDZUozN2xBV1RnZk45S05GQXZ1TDZxa1NMbmFWYmNRenZkZnY1OE9PM3l6RzF2a0RHWHNHUWF5eGxFZVBKYnd1S1FRc1lkV2dUVUM4b214a2owMWxubWNxNzJKVi01MVJic3hPck9wTXlvZXhZQlRuOHNhck5yN3RvNDg0SllSMXduSXptMA?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Incendio forestal afectó cerca de 50 hectáreas en Rinconada de Botalcura - MauleHoy",
      "medio": "MauleHoy",
      "fecha": "2026-12-10T02:02:52+00:00",
@@ -4700,13 +4707,6 @@
      "medio": "Teletrece",
      "fecha": "2026-12-08T18:14:15+00:00",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjhxUnZ6b0stZ3lYeXJ4X0l1R2V3aG1HVHVxRWZfakpMLU95LThYRjVrQ1ctUDdGeW9qZ2h4Z0h5czN2b2VnQlpqUHNnTy1ZaWo4WHlRT3FJaUlZRVRwelFud0xyN1FsenNpM05jcG8wNWR5YkdtdURrb3RwYUNuYUlmZGg0S1YyU3RoSk1pUVlKSnZjS1dQRFNpajVxNzFkYi1iZnRtb3ZhQ0FlRFh1STlUSmo?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Cancelan Alerta Roja en Pencahue por incendio forestal que ha consumido 7 hectáreas - BioBioChile",
-     "medio": "BioBioChile",
-     "fecha": "2026-12-08T17:24:30+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdXkzbWZhYUxSREZhMnl1WC1SVmNVdUhRa09sTGliTUpEX2hzbjVpWmRMa0JDOXhPM2ZwT2VacEZNZW1BQ1hjTXlrTm5KbGh3S2ZHME81Z3JucVc4V3M2V2ljT3ZjeTlMeVJVTnptNkZZT1RBZm1nbWtmS3lEOFl0TmhXY0tFcDF1Qk51WklPMmpUOVlnbEJnMjhERVNjODluQWdab1QzZEwzcTNsbWVDQ3JoUmV1bTFPZThXZElVc3NudFZMRXI5alV2dGxrSk91cHV0aHpxNXN3WUFpV0tsUy1hSWR6TVhQRjlkT1VvTGR3Y1pOSDhoNDBWd1l6Zw?oc=5",
      "sector": null
     }
    ]

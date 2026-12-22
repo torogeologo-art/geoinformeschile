@@ -1,31 +1,35 @@
 {
- "generado": "2026-12-21T17:46:17+00:00",
+ "generado": "2026-12-22T00:19:05+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "11-12-2026",
-  "hasta": "21-12-2026"
+  "desde": "12-12-2026",
+  "hasta": "22-12-2026"
  },
  "totales": {
-  "alertas": 88,
+  "alertas": 89,
   "sae": 1,
   "comunas": 3,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 54,
-   "AMARILLA": 14,
-   "ROJA": 20
+   "ATP": 52,
+   "AMARILLA": 15,
+   "ROJA": 22
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    48
+    47
    ],
    [
     "evento meteorológico",
-    22
+    23
    ],
    [
     "desborde",
+    4
+   ],
+   [
+    "crecida de río",
     4
    ],
    [
@@ -37,12 +41,8 @@
     3
    ],
    [
-    "crecida de río",
-    3
-   ],
-   [
     "viento",
-    2
+    1
    ],
    [
     "remoción en masa",
@@ -71,60 +71,6 @@
     "region_link": "metropolitana de santiago"
    },
    {
-    "lugar": "Región de Los Ríos",
-    "region": "Los Ríos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "los rios"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Los Lagos",
-    "region": "Los Lagos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "los lagos"
-   },
-   {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "la araucania"
-   },
-   {
-    "lugar": "Región de Ñuble",
-    "region": "Ñuble",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "nuble"
-   },
-   {
-    "lugar": "Región de Libertador General Bernardo O'Higgins",
-    "region": "Libertador General Bernardo O'Higgins",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "libertador general bernardo o'higgins"
-   },
-   {
     "lugar": "Región de Valparaíso",
     "region": "Valparaíso",
     "nivel": "ATP",
@@ -143,6 +89,15 @@
     "region_link": "antofagasta"
    },
    {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "12-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
     "region": "Magallanes y de la Antártica Chilena",
     "nivel": "ATP",
@@ -150,6 +105,24 @@
     "ts": "12-12",
     "comuna_link": "",
     "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "13-12",
+    "comuna_link": "",
+    "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Los Lagos",
+    "region": "Los Lagos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "13-12",
+    "comuna_link": "",
+    "region_link": "los lagos"
    },
    {
     "lugar": "Región de Biobío",
@@ -161,6 +134,15 @@
     "region_link": "biobio"
    },
    {
+    "lugar": "Región de Los Ríos",
+    "region": "Los Ríos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "14-12",
+    "comuna_link": "",
+    "region_link": "los rios"
+   },
+   {
     "lugar": "Región de Maule",
     "region": "Maule",
     "nivel": "ATP",
@@ -170,6 +152,24 @@
     "region_link": "maule"
    },
    {
+    "lugar": "Región de Ñuble",
+    "region": "Ñuble",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "14-12",
+    "comuna_link": "",
+    "region_link": "nuble"
+   },
+   {
+    "lugar": "Región de Libertador General Bernardo O'Higgins",
+    "region": "Libertador General Bernardo O'Higgins",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "14-12",
+    "comuna_link": "",
+    "region_link": "libertador general bernardo o'higgins"
+   },
+   {
     "lugar": "Región de Aysén del General Carlos Ibáñez del Campo",
     "region": "Aysén del General Carlos Ibáñez del Campo",
     "nivel": "ATP",
@@ -177,6 +177,15 @@
     "ts": "20-12",
     "comuna_link": "",
     "region_link": "aysen del general carlos ibanez del campo"
+   },
+   {
+    "lugar": "Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "21-12",
+    "comuna_link": "",
+    "region_link": "arica y parinacota"
    }
   ],
   "evento meteorológico": [
@@ -246,6 +255,26 @@
     "region_link": "coquimbo"
    }
   ],
+  "crecida de río": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "14-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "17-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   }
+  ],
   "incendio forestal": [
    {
     "lugar": "Región de Valparaíso",
@@ -286,36 +315,7 @@
     "region_link": "arica y parinacota"
    }
   ],
-  "crecida de río": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "14-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "17-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   }
-  ],
   "viento": [
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "11-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   },
    {
     "lugar": "Región de Atacama",
     "region": "Atacama",
@@ -339,25 +339,17 @@
   ]
  },
  "vigentes": {
-  "ROJA": 7,
-  "AMARILLA": 1,
-  "ATP": 13,
+  "ROJA": 6,
+  "AMARILLA": 2,
+  "ATP": 14,
   "regiones_roja": [
    "Antofagasta",
    "Atacama",
    "Coquimbo",
-   "Los Lagos",
    "Valparaíso"
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-11",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 7,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-12",
    "ROJA": 0,
@@ -423,13 +415,79 @@
   },
   {
    "fecha": "2026-12-21",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 3,
+   "ROJA": 2,
+   "AMARILLA": 1,
+   "ATP": 8,
    "sae": 0
   }
  ],
  "escalamientos": [
+  {
+   "lugar": "Región de Atacama",
+   "region": "Atacama",
+   "sae": false,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ROJA",
+     "ts": "19-12 19:31",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "20-12 16:37",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "20-12 17:26",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "21-12 16:31",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "21-12 19:51",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
+   "lugar": "Región de Antofagasta",
+   "region": "Antofagasta",
+   "sae": false,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "AMARILLA",
+     "ts": "15-12 15:02",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "17-12 15:53",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "18-12 17:15",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "19-12 14:34",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "21-12 18:51",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
   {
    "lugar": "Región de Coquimbo",
    "region": "Coquimbo",
@@ -470,11 +528,6 @@
    "max": "ROJA",
    "pasos": [
     {
-     "nivel": "ATP",
-     "ts": "11-12 15:58",
-     "estado": "VIGENTE"
-    },
-    {
      "nivel": "ROJA",
      "ts": "17-12 20:33",
      "estado": "VIGENTE"
@@ -493,72 +546,11 @@
      "nivel": "ATP",
      "ts": "20-12 14:47",
      "estado": "VIGENTE"
-    }
-   ]
-  },
-  {
-   "lugar": "Región de Atacama",
-   "region": "Atacama",
-   "sae": false,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "17-12 16:56",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "19-12 15:14",
-     "estado": "VIGENTE"
     },
     {
      "nivel": "ROJA",
-     "ts": "19-12 19:31",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "20-12 16:37",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "20-12 17:26",
-     "estado": "VIGENTE"
-    }
-   ]
-  },
-  {
-   "lugar": "Región de Antofagasta",
-   "region": "Antofagasta",
-   "sae": false,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ATP",
-     "ts": "12-12 16:32",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "15-12 15:02",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "17-12 15:53",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "18-12 17:15",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "19-12 14:34",
-     "estado": "VIGENTE"
+     "ts": "21-12 18:41",
+     "estado": "CANCELADA"
     }
    ]
   },
@@ -570,7 +562,7 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "11-12 16:40",
+     "ts": "12-12 01:37",
      "estado": "VIGENTE"
     },
     {
@@ -629,6 +621,78 @@
  ],
  "cronologia": [
   {
+   "ts": "21-12 20:39",
+   "nivel": "ATP",
+   "lugar": "Región de La Araucanía",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
+  },
+  {
+   "ts": "21-12 19:51",
+   "nivel": "ROJA",
+   "lugar": "Región de Atacama",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
+  },
+  {
+   "ts": "21-12 19:03",
+   "nivel": "ATP",
+   "lugar": "Región de Arica y Parinacota",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
+  },
+  {
+   "ts": "21-12 18:51",
+   "nivel": "ATP",
+   "lugar": "Región de Antofagasta",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53"
+  },
+  {
+   "ts": "21-12 18:41",
+   "nivel": "ROJA",
+   "lugar": "Región de Los Lagos",
+   "tipo": "tornado - tromba marina",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
+  },
+  {
+   "ts": "21-12 18:37",
+   "nivel": "ATP",
+   "lugar": "Región de Los Ríos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58"
+  },
+  {
+   "ts": "21-12 16:31",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Atacama",
+   "tipo": "crecida de río",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08"
+  },
+  {
+   "ts": "21-12 15:51",
+   "nivel": "ATP",
+   "lugar": "Región de Ñuble",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23"
+  },
+  {
    "ts": "21-12 14:09",
    "nivel": "ATP",
    "lugar": "Región de Biobío",
@@ -681,78 +745,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
-  },
-  {
-   "ts": "20-12 17:15",
-   "nivel": "ROJA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
-  },
-  {
-   "ts": "20-12 16:37",
-   "nivel": "ATP",
-   "lugar": "Región de Atacama",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
-  },
-  {
-   "ts": "20-12 16:18",
-   "nivel": "ATP",
-   "lugar": "Región de Los Ríos",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58"
-  },
-  {
-   "ts": "20-12 15:43",
-   "nivel": "ATP",
-   "lugar": "Región de Aysén del General Carlos Ibáñez del Campo",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15"
-  },
-  {
-   "ts": "20-12 15:29",
-   "nivel": "ATP",
-   "lugar": "Región de La Araucanía",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
-  },
-  {
-   "ts": "20-12 14:47",
-   "nivel": "ATP",
-   "lugar": "Región de Los Lagos",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
-  },
-  {
-   "ts": "20-12 00:04",
-   "nivel": "ATP",
-   "lugar": "Región de Magallanes y de la Antártica Chilena",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21"
-  },
-  {
-   "ts": "19-12 21:22",
-   "nivel": "ROJA",
-   "lugar": "Región de Los Lagos",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

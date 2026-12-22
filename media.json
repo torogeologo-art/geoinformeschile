@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T23:36:09+00:00",
- "desde": "2026-12-19T23:36:06Z",
+ "generado": "2026-12-22T00:19:05+00:00",
+ "desde": "2026-12-20T00:19:02Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -15,7 +15,7 @@
      "canal": "AGENDA CULTURA",
      "publicado": "2026-12-21T03:25:01Z",
      "live": true,
-     "score": 6.32,
+     "score": 6.26,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +33,7 @@
      "canal": "Antofagasta TV",
      "publicado": "2026-12-21T20:47:25Z",
      "live": true,
-     "score": 7.77,
+     "score": 7.71,
      "verificado": false,
      "embeddable": true
     }
@@ -51,7 +51,7 @@
      "canal": "Viña CAM",
      "publicado": "2026-12-20T17:42:30Z",
      "live": true,
-     "score": -4.49,
+     "score": -4.55,
      "verificado": false,
      "embeddable": false
     }
@@ -63,13 +63,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "wO44f75FK_g",
+     "url": "https://www.youtube.com/watch?v=wO44f75FK_g",
+     "titulo": "Herradura N-E · Webcam en vivo Coquimbo – Bahía y clima 24/7",
+     "canal": "Casa Herradura",
+     "publicado": "2026-12-21T22:48:54Z",
+     "live": true,
+     "score": 7.87,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "m9etGAmjUIU",
      "url": "https://www.youtube.com/watch?v=m9etGAmjUIU",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-21T15:01:01Z",
      "live": true,
-     "score": 7.28,
+     "score": 7.22,
      "verificado": false,
      "embeddable": true
     },
@@ -80,7 +91,7 @@
      "canal": "Radio Riquelme",
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
-     "score": 5.67,
+     "score": 5.62,
      "verificado": false,
      "embeddable": true
     }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T23:36:05+00:00",
+ "generado": "2026-12-22T00:18:51+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 22,
  "alertas": [
+  {
+   "id": "656e906399ad",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en el litoral de la región. 21-12 21-12 Abrir aquí Aviso A700-1 Precipitaciones normales a moderadas en precordillera de la región. 23-12 23-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en precordillera de la región. 21-12 21-12 Abrir aquí Aviso A705 Prob",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T20:39:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "b1a18d7a3479",
    "nivel": "ROJA",
@@ -228,20 +242,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-20T15:43:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "cf85052055eb",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A697 Viento normal a moderado en el litoral de la región. 21-12 21-12 Abrir aquí Aviso A700 Precipitaciones normales a moderadas en precordillera de la región. 23-12 23-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en precordillera de la región. 21-12 21-12 Abrir aquí Aviso A703 Probab",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T15:29:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1296,22 +1296,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincia-de-san-felipe-y-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-11-21-08-18",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "22196c003a87",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para las provincias de Magallanes, Última Esperanza y Tierra del Fuego por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se han cancelado los siguientes alertamientos meteorológicos para la Región de Magallanes, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A631 Probables tormentas eléctricas en cordillera austral norte, insular norte, pampa patagónica norte y pampa patagónica sur de la región Aviso A633 Probables tormentas eléctricas en las comunas de Torres del Paine, Natales, Laguna Blanca y San Gregorio En consideración a lo anterior y en coordinación con l",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-21T11:06:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-ultima-esperanza-y-tierra-del-fuego-por-tormentas-electricas-2026-11-18-17-33-59",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "57b697f77469",
