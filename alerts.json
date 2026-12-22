@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:45:03+00:00",
+ "generado": "2026-12-22T23:51:17+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 21,
  "alertas": [
+  {
+   "id": "9e653a69c2ba",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-2 Precipitaciones normales a moderadas en precordillera. 21-12 24-12 Abrir aquí Aviso A705 Probables tormentas eléctricas en valle, precordillera y cordillera. 22-12 22-12 Abrir aquí Aviso A706 Probable desarrollo de nubes convectivas de características tornádicas en litoral, valle y precordillera. 22-12 22-12 Abrir aquí El Servicio Nacional de Geología y Min",
+   "region": "Los Ríos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T18:05:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "7016de59ee39",
    "nivel": "ROJA",
@@ -189,20 +203,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-21T18:41:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "ad196ee9343b",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-1 Precipitaciones normales a moderadas en precordillera de la región. 21-12 24-12 Abrir aquí Aviso A705 Probables tormentas eléctricas en valle, precordillera y cordillera de la región. 22-12 22-12 Abrir aquí Aviso A706 Probable desarrollo de nubes convectivas de características tornádicas en litoral, valle y precordillera de la región. 22-12 22-12 Abrir aquí",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T18:37:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
    "origen": "senapred_web",
    "regiones_extra": []
   },

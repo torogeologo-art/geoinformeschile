@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T20:45:07+00:00",
- "desde": "2026-12-20T20:45:05Z",
+ "generado": "2026-12-22T23:51:20+00:00",
+ "desde": "2026-12-20T23:51:18Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "antofagasta": {
@@ -11,11 +11,11 @@
     {
      "id": "DeZjgfgAvb8",
      "url": "https://www.youtube.com/watch?v=DeZjgfgAvb8",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.4 Islandia • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-22T14:09:56Z",
      "live": true,
-     "score": 4.45,
+     "score": 4.19,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +27,35 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "1jFUV_aQqZo",
+     "url": "https://www.youtube.com/watch?v=1jFUV_aQqZo",
+     "titulo": "CULTO DE VITORIA  -  AO VIVO - ADGO Valparaíso - Terça Feira- 22/12/26",
+     "canal": "ADGO Valparaíso",
+     "publicado": "2026-12-22T22:47:17Z",
+     "live": true,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "G57SjnsTF-o",
+     "url": "https://www.youtube.com/watch?v=G57SjnsTF-o",
+     "titulo": "#ContingenciaPolítica desde el #GranValparaíso - CAP 93  - TEMP 06 - en vivo y en directo",
+     "canal": "FTV Chile",
+     "publicado": "2026-12-22T22:40:13Z",
+     "live": true,
+     "score": 7.9,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "DeZjgfgAvb8",
      "url": "https://www.youtube.com/watch?v=DeZjgfgAvb8",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.4 Islandia • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-22T14:09:56Z",
      "live": true,
-     "score": 4.45,
+     "score": 4.19,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +66,7 @@
      "canal": "MAÑANA CERO",
      "publicado": "2026-12-21T14:03:47Z",
      "live": false,
-     "score": 0.44,
+     "score": 0.18,
      "verificado": false,
      "embeddable": true
     }
@@ -56,13 +78,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "M0u4vbNvCK8",
+     "url": "https://www.youtube.com/watch?v=M0u4vbNvCK8",
+     "titulo": "Herradura N-E · Webcam en vivo Coquimbo – Bahía y clima 24/7",
+     "canal": "Casa Herradura",
+     "publicado": "2026-12-22T22:45:07Z",
+     "live": true,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "m9etGAmjUIU",
      "url": "https://www.youtube.com/watch?v=m9etGAmjUIU",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-21T15:01:01Z",
      "live": true,
-     "score": 5.52,
+     "score": 5.26,
      "verificado": false,
      "embeddable": true
     }
