@@ -1,13 +1,69 @@
 {
- "generado": "2026-12-22T14:54:32+00:00",
+ "generado": "2026-12-22T19:09:15+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 20,
+ "total_vigentes": 21,
  "alertas": [
+  {
+   "id": "7e5b6b576eb0",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Biobío: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-2 Viento normal a moderado en cordillera. 22-12 25-12 Abrir aquí Aviso A700-2 Precipitaciones normales a moderadas en precordillera y cordillera. 22-12 24-12 Abrir aquí Aviso A704 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. 23-12 23-12 Abr",
+   "region": "Biobío",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T14:15:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ef73555f1765",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-2 Viento normal a moderado en cordillera. 22-12 25-12 Abrir aquí A704 Probables tormentas eléctricas en cordillera, con probabilidad de granizos y fuertes rachas de vientos locales. 23-12 23-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy martes 22 y el jueves 24 de diciembre s",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T13:51:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "badaa2563da1",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Amarilla para la Provincia de Tamarugal por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-2 Evento de altas temperaturas extremas en pampa. 22-12 22-12 Abrir Aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Tarapacá mantiene la Alerta Amarilla por calor intenso para la Provincia de Tamarugal , que se encuentra vigente desde el 12 de diciembre de 2026 y hasta que las condiciones del evento así lo ameriten.&nbsp; A partir de",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T13:25:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ed7ef6cba101",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-2 Evento de altas temperaturas extremas en precordillera. 22-12 22-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama mantiene la Alerta Roja Regional por calor extremo, que permanece vigente desde el 17 de diciembre y hasta que las condiciones así lo ameriten. Con esta alerta roja, se debe tener presente que las temper",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T13:17:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "9c2e85f200e0",
    "nivel": "ATP",
@@ -61,20 +117,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-21T20:39:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "b1a18d7a3479",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-1 Evento de altas temperaturas extremas en precordillera de la región. 21-12 22-12 Abrir aquí Aviso A684-10 Altas temperaturas en litoral, cordillera de la costa, sectores de valles y pampa de la región. 20-12 24-12 Abrir Aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama mantiene la Alerta Roja Regional por calor extremo,",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T19:51:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -165,20 +207,6 @@
    "regiones_extra": []
   },
   {
-   "id": "621ce3d34e82",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Biobío : Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-1 Viento normal a moderado en cordillera. 20-12 23-12 Abrir aquí Aviso A700-1 Precipitaciones normales a moderadas en precordillera y cordillera. 21-12 24-12 Abrir aquí Aviso A704 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. 23-12 23-12 Ab",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T14:09:17.1717-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "09925a3c2537",
    "nivel": "ATP",
    "tipo": "marejadas",
@@ -202,20 +230,6 @@
     "Parinacota",
     "Ñuble"
    ]
-  },
-  {
-   "id": "de83cc70ccfd",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-1 Evento de altas temperaturas en zonas de pampa de la región (entre 35 – 37 °C). 21-12 22-12 Abrir Aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Tarapacá declara Alerta Amarilla por calor intenso para la Provincia del Tamarugal, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. A partir de la declaraci",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T22:40:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "3b192ae700b2",
