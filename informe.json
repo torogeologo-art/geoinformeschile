@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-22T00:19:05+00:00",
+ "generado": "2026-12-22T06:57:59+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "12-12-2026",
   "hasta": "22-12-2026"
  },
  "totales": {
-  "alertas": 89,
+  "alertas": 90,
   "sae": 1,
   "comunas": 3,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 52,
    "AMARILLA": 15,
-   "ROJA": 22
+   "ATP": 52,
+   "ROJA": 23
   },
   "por_tipo": [
    [
@@ -22,7 +22,7 @@
    ],
    [
     "evento meteorológico",
-    23
+    24
    ],
    [
     "desborde",
@@ -71,15 +71,6 @@
     "region_link": "metropolitana de santiago"
    },
    {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "12-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   },
-   {
     "lugar": "Región de Antofagasta",
     "region": "Antofagasta",
     "nivel": "ATP",
@@ -123,6 +114,15 @@
     "ts": "13-12",
     "comuna_link": "",
     "region_link": "los lagos"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "13-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
    },
    {
     "lugar": "Región de Biobío",
@@ -339,7 +339,7 @@
   ]
  },
  "vigentes": {
-  "ROJA": 6,
+  "ROJA": 5,
   "AMARILLA": 2,
   "ATP": 14,
   "regiones_roja": [
@@ -354,7 +354,7 @@
    "fecha": "2026-12-12",
    "ROJA": 0,
    "AMARILLA": 3,
-   "ATP": 5,
+   "ATP": 4,
    "sae": 0
   },
   {
@@ -415,9 +415,9 @@
   },
   {
    "fecha": "2026-12-21",
-   "ROJA": 2,
+   "ROJA": 3,
    "AMARILLA": 1,
-   "ATP": 8,
+   "ATP": 9,
    "sae": 0
   }
  ],
@@ -428,11 +428,6 @@
    "sae": false,
    "max": "ROJA",
    "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "19-12 19:31",
-     "estado": "VIGENTE"
-    },
     {
      "nivel": "ATP",
      "ts": "20-12 16:37",
@@ -451,6 +446,11 @@
     {
      "nivel": "ROJA",
      "ts": "21-12 19:51",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "21-12 22:10",
      "estado": "VIGENTE"
     }
    ]
@@ -562,8 +562,8 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "12-12 01:37",
-     "estado": "VIGENTE"
+     "ts": "13-12 22:51",
+     "estado": "CANCELADA"
     },
     {
      "nivel": "ROJA",
@@ -620,6 +620,24 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "21-12 22:10",
+   "nivel": "ATP",
+   "lugar": "Región de Atacama",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
+  },
+  {
+   "ts": "21-12 21:32",
+   "nivel": "ROJA",
+   "lugar": "Región de Coquimbo",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00"
+  },
   {
    "ts": "21-12 20:39",
    "nivel": "ATP",
@@ -727,24 +745,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51"
-  },
-  {
-   "ts": "20-12 17:57",
-   "nivel": "ATP",
-   "lugar": "Región de Libertador General Bernardo O'Higgins",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
-  },
-  {
-   "ts": "20-12 17:26",
-   "nivel": "ROJA",
-   "lugar": "Región de Atacama",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
