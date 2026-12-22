@@ -1,13 +1,41 @@
 {
- "generado": "2026-12-22T00:18:51+00:00",
+ "generado": "2026-12-22T04:17:56+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 22,
+ "total_vigentes": 21,
  "alertas": [
+  {
+   "id": "5a05f1e1d157",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A701 Viento normal a moderado con probabilidad de tormentas de arena en el litoral de la Provincia de Huasco. 22-12 24-12 Abrir Aquí Cabe señalar, que la DMC ha cancelado el aviso A698/2026 que pronosticó Viento normal a moderado con probabilidad de tormentas de arena en litoral de la región, debido al debilitamiento de las condiciones que lo originaron. En consideración",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-21T22:10:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "7f527a534ef0",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Roja para la Región de Coquimbo por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se ha cancelado el siguientes alertamientos meteorológicos para la Región de Coquimbo, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Alerta AA210-1 Evento de altas temperaturas extremas en zonas litoral, cordillera costa, precordillera y valles precordilleranos de la región. Cabe señalar que, se mantiene vigente el siguiente Aviso Meteorológico en la región: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-10 Evento de altas temperaturas en zon",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-21T21:32:40.4040-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "656e906399ad",
    "nivel": "ATP",
@@ -218,20 +246,6 @@
    "regiones_extra": []
   },
   {
-   "id": "fb4b146c73e5",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Aviso A698 Viento normal a moderado con probabilidad de tormentas de arena en litoral de la región. 20-12 21-12 Abrir Aquí Aviso A701 Viento normal a moderado con probabilidad de tormentas de arena en el litoral de la Provincia de Huasco. 22-12 24-12 Abrir Aquí Cabe señalar, que la DMC ha cancelado el aviso A689-1/2026 que pronosticó la ocurrencia de viento normal a mode",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T16:37:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "9005f7807d21",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -314,20 +328,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-18T16:36:05.055-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "f87e53ad0e38",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Roja para la Región de Coquimbo por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Coquimbo: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA210 Evento de altas temperaturas extremas en zonas litoral, cordillera costa, precordillera y valles precordilleranos (entre 26 y 37°C). 19-12 21-12 Abrir aquí Aviso A684-6 Evento de altas temperaturas en zonas litoral, cordillera costa, precordillera y valles precordilleranos. 18-12 22-12 Abrir aquí En consideración a este antecedente, la Dirección Regional d",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-18T16:01:11.1111-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00",
    "origen": "senapred_web",
    "regiones_extra": []
   },
