@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-22T06:57:59+00:00",
+ "generado": "2026-12-22T14:54:42+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "12-12-2026",
   "hasta": "22-12-2026"
  },
  "totales": {
-  "alertas": 90,
+  "alertas": 91,
   "sae": 1,
   "comunas": 3,
   "regiones": 16,
   "por_nivel": {
    "AMARILLA": 15,
-   "ATP": 52,
+   "ATP": 53,
    "ROJA": 23
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    47
+    48
    ],
    [
     "evento meteorológico",
@@ -339,7 +339,7 @@
   ]
  },
  "vigentes": {
-  "ROJA": 5,
+  "ROJA": 4,
   "AMARILLA": 2,
   "ATP": 14,
   "regiones_roja": [
@@ -418,6 +418,13 @@
    "ROJA": 3,
    "AMARILLA": 1,
    "ATP": 9,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-22",
+   "ROJA": 0,
+   "AMARILLA": 0,
+   "ATP": 1,
    "sae": 0
   }
  ],
@@ -528,11 +535,6 @@
    "max": "ROJA",
    "pasos": [
     {
-     "nivel": "ROJA",
-     "ts": "17-12 20:33",
-     "estado": "VIGENTE"
-    },
-    {
      "nivel": "ATP",
      "ts": "18-12 14:52",
      "estado": "VIGENTE"
@@ -551,6 +553,11 @@
      "nivel": "ROJA",
      "ts": "21-12 18:41",
      "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "22-12 08:43",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -620,6 +627,15 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "22-12 08:43",
+   "nivel": "ATP",
+   "lugar": "Región de Los Lagos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
+  },
   {
    "ts": "21-12 22:10",
    "nivel": "ATP",
@@ -736,15 +752,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
-  },
-  {
-   "ts": "20-12 22:40",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Tarapacá",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

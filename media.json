@@ -1,24 +1,49 @@
 {
- "generado": "2026-12-22T11:58:34+00:00",
- "desde": "2026-12-20T11:58:31Z",
+ "generado": "2026-12-22T14:54:42+00:00",
+ "desde": "2026-12-20T14:54:39Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "9N2_tHjeMkQ",
+     "url": "https://www.youtube.com/watch?v=9N2_tHjeMkQ",
+     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 22 de diciembre 2026.",
+     "canal": "Atacama Noticias",
+     "publicado": "2026-12-22T11:50:30Z",
+     "live": true,
+     "score": 7.74,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "OeJBR4ulR3I",
+     "url": "https://www.youtube.com/watch?v=OeJBR4ulR3I",
+     "titulo": "EN VIVO | EL MATINAL DE ANTOFAGASTA | 22 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-22T12:01:26Z",
+     "live": true,
+     "score": 7.76,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
    "alerta": "ROJA",
    "videos": [
-    {
-     "id": "vr2F9QfZNME",
-     "url": "https://www.youtube.com/watch?v=vr2F9QfZNME",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-22T02:17:29Z",
-     "live": true,
-     "score": 4.19,
-     "verificado": false,
-     "embeddable": true
-    },
     {
      "id": "H3QULytmc7A",
      "url": "https://www.youtube.com/watch?v=H3QULytmc7A",
@@ -31,13 +56,13 @@
      "embeddable": false
     },
     {
-     "id": "exX8d4279Os",
-     "url": "https://www.youtube.com/watch?v=exX8d4279Os",
-     "titulo": "Comenzaron los Incendios en la Región de Valparaíso .",
-     "canal": "Chile informa",
-     "publicado": "2026-12-20T12:14:13Z",
+     "id": "5ia2VvHjLao",
+     "url": "https://www.youtube.com/watch?v=5ia2VvHjLao",
+     "titulo": "Megaincendio de Chile 138 muertos y bomberos condenados por provocarlo #noticias #hechos",
+     "canal": "MAÑANA CERO",
+     "publicado": "2026-12-21T14:03:47Z",
      "live": false,
-     "score": 3.0,
+     "score": 0.93,
      "verificado": false,
      "embeddable": true
     }
@@ -55,7 +80,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-21T15:01:01Z",
      "live": true,
-     "score": 6.25,
+     "score": 6.01,
      "verificado": false,
      "embeddable": true
     },
@@ -67,17 +92,6 @@
      "publicado": "2026-12-20T19:41:55Z",
      "live": true,
      "score": 5.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "vr2F9QfZNME",
-     "url": "https://www.youtube.com/watch?v=vr2F9QfZNME",
-     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Temuco) y M 5.5 Alaska • 24/7",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-22T02:17:29Z",
-     "live": true,
-     "score": 4.19,
      "verificado": false,
      "embeddable": true
     }

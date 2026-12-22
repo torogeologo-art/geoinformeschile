@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-22T11:58:30+00:00",
+ "generado": "2026-12-22T14:54:32+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 21,
+ "total_vigentes": 20,
  "alertas": [
   {
    "id": "9c2e85f200e0",
@@ -478,7 +478,7 @@
    "descripcion": "1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RESUMEN DE LA SITUACIÓN: De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreo mantienen el siguiente registro en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 50,8 Por otra parte, de acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama, tras nuevas evaluaciones se registran las siguientes situaciones de emergencia producto de desbordes, activaciones de quebradas y crecidas de cauces en la región: 2.&nbsp;&nbsp;&nbsp;&",
    "region": "Atacama",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-15T11:20:54.5454-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
    "origen": "senapred_web",
