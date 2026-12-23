@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T20:31:19+00:00",
- "desde": "2026-12-21T20:31:17Z",
+ "generado": "2026-12-23T23:48:48+00:00",
+ "desde": "2026-12-21T23:48:45Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "antofagasta": {
@@ -9,13 +9,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "1GHkVe-S0Tk",
+     "url": "https://www.youtube.com/watch?v=1GHkVe-S0Tk",
+     "titulo": "EN VIVO | +NOTICIAS CENTRAL | 23 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-23T21:43:45Z",
+     "live": true,
+     "score": 7.83,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "hBjv5SYmA1Y",
      "url": "https://www.youtube.com/watch?v=hBjv5SYmA1Y",
      "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Atacama) y M 5.0 Svalbard • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 4.45,
+     "score": 4.18,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +44,7 @@
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 7.45,
+     "score": 7.18,
      "verificado": false,
      "embeddable": true
     }
@@ -45,13 +56,79 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "lU2kzpY2wBU",
+     "url": "https://www.youtube.com/watch?v=lU2kzpY2wBU",
+     "titulo": "Culto Bem Mais Que Vencedores | 23.12.2026 - 20h",
+     "canal": "Comunidade das Nações Valparaiso Oficial",
+     "publicado": "2026-12-23T22:50:09Z",
+     "live": true,
+     "score": 7.92,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "MtIaKLMQJZM",
+     "url": "https://www.youtube.com/watch?v=MtIaKLMQJZM",
+     "titulo": "#ContingenciaPolítica desde el #GranValparaíso - CAP 94  - TEMP 06 - en vivo y en directo",
+     "canal": "FTV Chile",
+     "publicado": "2026-12-23T22:43:18Z",
+     "live": true,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "_KNKD9bSBys",
+     "url": "https://www.youtube.com/watch?v=_KNKD9bSBys",
+     "titulo": "En el camino a Emaús",
+     "canal": "Iglesia de Valparaíso del Dios Vivo",
+     "publicado": "2026-12-23T22:21:14Z",
+     "live": true,
+     "score": 7.88,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "vAP6TOCy3Gg",
+     "url": "https://www.youtube.com/watch?v=vAP6TOCy3Gg",
+     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
+     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
+     "publicado": "2026-12-23T21:15:27Z",
+     "live": false,
+     "score": 5.79,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "AIX7lzuyuRw",
+     "url": "https://www.youtube.com/watch?v=AIX7lzuyuRw",
+     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
+     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
+     "publicado": "2026-12-23T21:00:01Z",
+     "live": false,
+     "score": 5.77,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "RNKpdudagSw",
+     "url": "https://www.youtube.com/watch?v=RNKpdudagSw",
+     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
+     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
+     "publicado": "2026-12-23T20:45:19Z",
+     "live": false,
+     "score": 5.75,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "gnQmp30y5p4",
      "url": "https://www.youtube.com/watch?v=gnQmp30y5p4",
      "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:30:18Z",
      "live": false,
-     "score": 6.0,
+     "score": 5.72,
      "verificado": false,
      "embeddable": true
     },
@@ -62,18 +139,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:15:23Z",
      "live": false,
-     "score": 5.98,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "clMBpYH3OVk",
-     "url": "https://www.youtube.com/watch?v=clMBpYH3OVk",
-     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
-     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
-     "publicado": "2026-12-23T20:00:02Z",
-     "live": false,
-     "score": 5.96,
+     "score": 5.7,
      "verificado": false,
      "embeddable": true
     }
@@ -85,13 +151,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "3lJ_soAPmzM",
+     "url": "https://www.youtube.com/watch?v=3lJ_soAPmzM",
+     "titulo": "🔴#EnVivo | Servicio Especial Navidad Miércoles 23 de Diciembre - #IMPCHCoquimbo",
+     "canal": "IMPCH COQUIMBO",
+     "publicado": "2026-12-23T12:03:34Z",
+     "live": true,
+     "score": 7.02,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "hBjv5SYmA1Y",
      "url": "https://www.youtube.com/watch?v=hBjv5SYmA1Y",
      "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Atacama) y M 5.0 Svalbard • 24/7",
      "canal": "Sismosfera 3D • Terremotos en Vivo",
      "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 4.45,
+     "score": 4.18,
      "verificado": false,
      "embeddable": true
     },
@@ -102,7 +179,7 @@
      "canal": "La Serena Drone",
      "publicado": "2026-12-23T16:18:36Z",
      "live": true,
-     "score": -2.35,
+     "score": -2.63,
      "verificado": false,
      "embeddable": true
     }

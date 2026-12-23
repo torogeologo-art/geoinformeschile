@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:31:14+00:00",
+ "generado": "2026-12-23T23:48:44+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,48 @@
  },
  "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "fb72dd2655f7",
+   "nivel": "ATP",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+   "descripcion": "Tras los análisis realizados por CONAF se informa del termino de las condiciones que originaron esta alerta, reduciendo el riesgo de ignición y propagación de incendios forestales. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales , que se mantuvo vigente desde el 16 de diciembre de 2026.",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-23T19:45:05.055-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "5bec04088483",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información preliminar proporcionada por la Dirección Regional del SENAPRED La Araucanía, se han reportado fuertes rachas de viento en la comuna de Villarrica, presentando la siguiente afectación: Interrumpida se encuentra la Ruta Internacional CH-199 en el km 6, tras la caída de árboles de gran dimensión, manteniendo una ruta alternativa por sector segunda faja. 1.750 clientes se mantienen sin suministro eléctrico en sectores de borde lago entre Villarrica y Pucón. 1 vivienda con daños producto de un incendio estructural, debido por la caída de un árbol sobre línea energizad",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-23T19:27:22.2222-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "976793e3e1d6",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso A707 Probables tormentas eléctricas en valle, precordillera, Chiloé, litoral interior y cordillera austral de la región. 23-12 23-12 Abrir aquí Aviso A711 Probable desarrollo de Nubes Convectivas c",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-23T18:04:38.3838-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "47cdfc18d01f",
    "nivel": "ATP",
@@ -39,20 +81,6 @@
    "regiones_extra": []
   },
   {
-   "id": "5bec04088483",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-2 Precipitaciones normales a moderadas en precordillera de la región. 23-12 25-12 Abrir aquí Aviso A707 Probable desarrollo de Tormentas eléctricas en zonas del valle y precordillera. 23-12 23-12 Abrir aquí viso A711 Probable desarrollo de nubes convectivas con características tornádicas en valle y precordillera de la región. 23-12 23-12 Abrir aquí Adicio",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T15:12:23.2323-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "928932242468",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -67,20 +95,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "976793e3e1d6",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-2 Precipitaciones normales a moderadas en precordillera, Chiloé, litoral interior y cordillera austral. 21-12 24-12 Abrir aquí Aviso A707 Probables tormentas eléctricas en valle, precordillera, Chiloé, litoral interior y cordillera austral de la región. 23-12 23-12 Abrir aquí Aviso A711 Probable desarrollo de Nubes Convectivas con características tornádicas",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T13:15:43.4343-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "f0458604b706",
@@ -499,20 +513,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "a508bc96c255",
-   "nivel": "ATP",
-   "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
-   "descripcion": "​De acuerdo con la información proporcionada por CONAF, tras el análisis técnico del Aviso CNA&nbsp;B10-01/2026, de los Mapas de Riesgo y el informe de Botón Rojo preparado por el Departamento de&nbsp;Desarrollo e Investigación de la gerencia de protección contra incendios forestales de CONAF, prevé un&nbsp;aumento de las condiciones para el inicio y propagación de incendios de forestales. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la&nbsp;Dirección Regional de SENAPRED Coquimbo declara Alerta Temprana Preventiva Regional por amenaza&nbsp;",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "EXPIRADA",
-   "ts": "2026-12-16T16:19:04.044-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "88ca39743a42",
