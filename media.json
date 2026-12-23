@@ -1,8 +1,26 @@
 {
- "generado": "2026-12-23T07:00:19+00:00",
- "desde": "2026-12-21T07:00:17Z",
+ "generado": "2026-12-23T12:42:30+00:00",
+ "desde": "2026-12-21T12:42:27Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "antofagasta": {
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "D1WOfdvMA0A",
+     "url": "https://www.youtube.com/watch?v=D1WOfdvMA0A",
+     "titulo": "EN VIVO | EL MATINAL DE ANTOFAGASTA | 23 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
+     "canal": "Antofagasta TV",
+     "publicado": "2026-12-23T11:58:54Z",
+     "live": true,
+     "score": 7.94,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
