@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-23T05:30:29+00:00",
+ "generado": "2026-12-23T07:00:10+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 22,
+ "total_vigentes": 23,
  "alertas": [
+  {
+   "id": "1b2aa473bcfd",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Temprana Preventiva para la comuna de Tocopilla por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A709 Precipitaciones normales a moderadas en el sector de Tocopilla. 23-12 23-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta declara Alerta Temprana Preventiva por precipitaciones para la comuna de Tocopilla , vigente desde hoy y hasta que las condiciones así lo ameriten. Con la declaración de esta alerta, la comun",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-23T03:10:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-23-03-13-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "314c23f71107",
    "nivel": "ATP",
