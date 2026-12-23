@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T14:48:15+00:00",
- "desde": "2026-12-21T14:48:12Z",
+ "generado": "2026-12-23T19:20:24+00:00",
+ "desde": "2026-12-21T19:20:22Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "antofagasta": {
@@ -9,13 +9,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "D1WOfdvMA0A",
-     "url": "https://www.youtube.com/watch?v=D1WOfdvMA0A",
-     "titulo": "EN VIVO | EL MATINAL DE ANTOFAGASTA | 23 DE DICIEMBRE 2026 | ANTOFAGASTA TV",
-     "canal": "Antofagasta TV",
-     "publicado": "2026-12-23T11:58:54Z",
+     "id": "hBjv5SYmA1Y",
+     "url": "https://www.youtube.com/watch?v=hBjv5SYmA1Y",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Atacama) y M 5.0 Svalbard • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 7.76,
+     "score": 4.55,
      "verificado": false,
      "embeddable": true
     }
@@ -27,31 +27,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "1mGiKEWuuGc",
-     "url": "https://www.youtube.com/watch?v=1mGiKEWuuGc",
-     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 23 de diciembre 2026",
-     "canal": "Atacama Noticias",
-     "publicado": "2026-12-23T12:49:17Z",
+     "id": "hBjv5SYmA1Y",
+     "url": "https://www.youtube.com/watch?v=hBjv5SYmA1Y",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Atacama) y M 5.0 Svalbard • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 7.83,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  },
-  "valparaiso": {
-   "comuna": "Valparaíso",
-   "region": "Valparaíso",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "TlMOG0cqVVc",
-     "url": "https://www.youtube.com/watch?v=TlMOG0cqVVc",
-     "titulo": "Caleta de pescadores  El Quisco En Vivo",
-     "canal": "sanantonioimagen",
-     "publicado": "2026-12-21T18:19:12Z",
-     "live": true,
-     "score": -2.0,
+     "score": 7.55,
      "verificado": false,
      "embeddable": true
     }
@@ -63,13 +45,24 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "m9etGAmjUIU",
-     "url": "https://www.youtube.com/watch?v=m9etGAmjUIU",
-     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
-     "canal": "QUINTA COQUIMBO",
-     "publicado": "2026-12-21T15:01:01Z",
+     "id": "hBjv5SYmA1Y",
+     "url": "https://www.youtube.com/watch?v=hBjv5SYmA1Y",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: Sismo M 4.9 Chile (Atacama) y M 5.0 Svalbard • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-23T13:54:50Z",
      "live": true,
-     "score": 5.0,
+     "score": 4.55,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "TvIprPU24co",
+     "url": "https://www.youtube.com/watch?v=TvIprPU24co",
+     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
+     "canal": "La Serena Drone",
+     "publicado": "2026-12-23T16:18:36Z",
+     "live": true,
+     "score": -2.25,
      "verificado": false,
      "embeddable": true
     }
