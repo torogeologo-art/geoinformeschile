@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-23T07:00:20+00:00",
+ "generado": "2026-12-23T14:48:16+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "13-12-2026",
   "hasta": "23-12-2026"
  },
  "totales": {
-  "alertas": 93,
+  "alertas": 94,
   "sae": 1,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
    "AMARILLA": 13,
-   "ATP": 55,
+   "ATP": 56,
    "ROJA": 25
   },
   "por_tipo": [
@@ -22,7 +22,7 @@
    ],
    [
     "evento meteorológico",
-    27
+    28
    ],
    [
     "desborde",
@@ -341,7 +341,7 @@
  "vigentes": {
   "ROJA": 4,
   "AMARILLA": 2,
-  "ATP": 17,
+  "ATP": 15,
   "regiones_roja": [
    "Antofagasta",
    "Atacama",
@@ -424,7 +424,7 @@
    "fecha": "2026-12-23",
    "ROJA": 0,
    "AMARILLA": 0,
-   "ATP": 1,
+   "ATP": 2,
    "sae": 0
   }
  ],
@@ -628,6 +628,15 @@
  ],
  "cronologia": [
   {
+   "ts": "23-12 10:41",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-punta-arenas-por-precipitaciones-2026-12-22-23-53-31"
+  },
+  {
    "ts": "23-12 03:10",
    "nivel": "ATP",
    "lugar": "Región de Antofagasta",
@@ -743,15 +752,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
-  },
-  {
-   "ts": "21-12 19:51",
-   "nivel": "ROJA",
-   "lugar": "Región de Atacama",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

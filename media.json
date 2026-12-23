@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T12:42:30+00:00",
- "desde": "2026-12-21T12:42:27Z",
+ "generado": "2026-12-23T14:48:15+00:00",
+ "desde": "2026-12-21T14:48:12Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "antofagasta": {
@@ -15,7 +15,25 @@
      "canal": "Antofagasta TV",
      "publicado": "2026-12-23T11:58:54Z",
      "live": true,
-     "score": 7.94,
+     "score": 7.76,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "1mGiKEWuuGc",
+     "url": "https://www.youtube.com/watch?v=1mGiKEWuuGc",
+     "titulo": "Comienza Nuestro Matinal  “Un Nuevo Día”  de 23 de diciembre 2026",
+     "canal": "Atacama Noticias",
+     "publicado": "2026-12-23T12:49:17Z",
+     "live": true,
+     "score": 7.83,
      "verificado": false,
      "embeddable": true
     }
@@ -34,17 +52,6 @@
      "publicado": "2026-12-21T18:19:12Z",
      "live": true,
      "score": -2.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "5ia2VvHjLao",
-     "url": "https://www.youtube.com/watch?v=5ia2VvHjLao",
-     "titulo": "Megaincendio de Chile 138 muertos y bomberos condenados por provocarlo #noticias #hechos",
-     "canal": "MAÑANA CERO",
-     "publicado": "2026-12-21T14:03:47Z",
-     "live": false,
-     "score": 0.0,
      "verificado": false,
      "embeddable": true
     }
