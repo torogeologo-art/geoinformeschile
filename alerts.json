@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T23:51:17+00:00",
+ "generado": "2026-12-23T00:48:36+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 21,
  "alertas": [
+  {
+   "id": "7016de59ee39",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A684-12 Altas temperaturas en zonas de litoral, pampa, precordillera occidental y precordillera salar de la región 22-12 24-12 Abrir aquí Asimismo, la DMC ha cancelado el siguiente alertamiento, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Enlace Alerta AA211-2 Evento de altas temperaturas en precordillera sala",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-22T21:26:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "9e653a69c2ba",
    "nivel": "ATP",
@@ -19,20 +33,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-22T18:05:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "7016de59ee39",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la Región de Antofagasta por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-2 Evento de altas temperaturas en precordillera salar. 22-12 22-12 Abrir aquí Aviso A684-12 Altas temperaturas en zonas de litoral, pampa, precordillera occidental y precordillera salar. 22-12 24-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene Alerta Roja Regional por calor extremo , que se enc",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T16:49:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1294,20 +1294,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-23T18:30:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-11-17-19-36-44",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1431ee89fffa",
-   "nivel": "ATP",
-   "tipo": "crecida de río",
-   "titulo": "Se cancela Alerta Temprana Preventiva para las comunas de Concón, Quintero, Quillota y Limache por crecida",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de Valparaíso, a través de las estaciones fluviométricas del Río Aconcagua , se puede observar una disminución significativa y estabilización de sus caudales , manteniéndose actualmente dentro de parámetros normales correspondientes al umbral verde . En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional de Valparaíso, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva por crecida para las comunas de Concón, Quintero, Quillota y Limache , que se mantuvo vigente d",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-22T10:18:14.1414-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincia-de-san-felipe-y-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-11-21-08-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
