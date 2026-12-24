@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-23T20:31:20+00:00",
+ "generado": "2026-12-24T00:54:59+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "13-12-2026",
-  "hasta": "23-12-2026"
+  "desde": "14-12-2026",
+  "hasta": "24-12-2026"
  },
  "totales": {
-  "alertas": 96,
+  "alertas": 97,
   "sae": 1,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
    "ROJA": 26,
-   "ATP": 57,
+   "ATP": 58,
    "AMARILLA": 13
   },
   "por_tipo": [
@@ -25,15 +25,15 @@
     30
    ],
    [
+    "incendio forestal",
+    5
+   ],
+   [
     "desborde",
     4
    ],
    [
     "crecida de río",
-    4
-   ],
-   [
-    "incendio forestal",
     4
    ],
    [
@@ -244,6 +244,26 @@
     "region_link": "magallanes y de la antartica chilena"
    }
   ],
+  "incendio forestal": [
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "18-12",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   },
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "16-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   }
+  ],
   "desborde": [
    {
     "lugar": "Región de Coquimbo",
@@ -273,26 +293,6 @@
     "ts": "17-12",
     "comuna_link": "",
     "region_link": "valparaiso"
-   }
-  ],
-  "incendio forestal": [
-   {
-    "lugar": "Región de Valparaíso",
-    "region": "Valparaíso",
-    "nivel": "ROJA",
-    "sae": true,
-    "ts": "18-12",
-    "comuna_link": "",
-    "region_link": "valparaiso"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "16-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
    }
   ],
   "marejadas": [
@@ -424,7 +424,7 @@
    "fecha": "2026-12-23",
    "ROJA": 1,
    "AMARILLA": 1,
-   "ATP": 5,
+   "ATP": 6,
    "sae": 0
   }
  ],
@@ -435,11 +435,6 @@
    "sae": false,
    "max": "ROJA",
    "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "15-12 19:00",
-     "estado": "VIGENTE"
-    },
     {
      "nivel": "ATP",
      "ts": "16-12 16:19",
@@ -459,6 +454,11 @@
      "nivel": "ROJA",
      "ts": "18-12 16:01",
      "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "23-12 19:45",
+     "estado": "CANCELADA"
     }
    ]
   },
@@ -628,6 +628,15 @@
  ],
  "cronologia": [
   {
+   "ts": "23-12 19:45",
+   "nivel": "ATP",
+   "lugar": "Región de Coquimbo",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18"
+  },
+  {
    "ts": "23-12 15:31",
    "nivel": "AMARILLA",
    "lugar": "Región de Tarapacá",
@@ -743,15 +752,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56"
-  },
-  {
-   "ts": "22-12 13:25",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Tarapacá",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T23:48:44+00:00",
+ "generado": "2026-12-24T00:54:49+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "5bec04088483",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información preliminar proporcionada por la Dirección Regional del SENAPRED La Araucanía, se han reportado fuertes rachas de viento en la comuna de Villarrica, presentando la siguiente afectación: 1.245 clientes se mantienen sin suministro eléctrico en sectores de borde lago entre Villarrica y Pucón, producto de caída de árboles sobre línea de media tensión. 2 personas damnificadas y 1 vivienda con daño mayor producto de un incendio estructural, debido por la caída de un árbol sobre línea energizada, en el sector de Cruz Blanca, comuna de Villarrica. Restablecido se encuentra",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-23T20:55:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "fb72dd2655f7",
    "nivel": "ATP",
@@ -19,20 +33,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-23T19:45:05.055-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "5bec04088483",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información preliminar proporcionada por la Dirección Regional del SENAPRED La Araucanía, se han reportado fuertes rachas de viento en la comuna de Villarrica, presentando la siguiente afectación: Interrumpida se encuentra la Ruta Internacional CH-199 en el km 6, tras la caída de árboles de gran dimensión, manteniendo una ruta alternativa por sector segunda faja. 1.750 clientes se mantienen sin suministro eléctrico en sectores de borde lago entre Villarrica y Pucón. 1 vivienda con daños producto de un incendio estructural, debido por la caída de un árbol sobre línea energizad",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T19:27:22.2222-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1296,34 +1296,6 @@
    "estado": "CANCELADA",
    "ts": "2026-11-24T00:10:21.2121-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-viento-2026-11-14-17-33-44",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "5e240a279a44",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para las comunas de La Higuera, Paihuano, Vicuña, Río Hurtado, Monte Patria, Combarbalá, Illapel y Salamanca por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Coquimbo, debido al debilitamiento de las condiciones que lo originaron: Alertamiento Pronóstico Enlace Aviso A637 Probables tormentas eléctricas asociadas con chubascos aislados en cordillera. Abrir aquí En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de Coquimbo, la Dirección Regional del SENAPRED cancela la Alerta Temprana Preventiva por tormentas eléctricas para las comunas de La Hi",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-23T22:00:41.4141-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-la-higuera-paihuano-vicuna-rio-hurtado-monte-patria-combarbala-illapel-y-salamanca-por-tormentas-electricas-2026-11-22-13-04-16",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "37ddee789edd",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se cancela Alerta Amarilla para las Provincia de El Loa y comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Antofagasta, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A628-3 Altas temperaturas en los sectores de pampa, precordillera occidental y precordillera salar. En consideración a estos antecedentes y en coordinación con la Delegación Presidencial Regional de Antofagasta, la Dirección Regional del SENAPRED cancela la Alerta Amarilla por calor intenso para las Provincia de El",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-23T18:30:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-11-17-19-36-44",
    "origen": "senapred_web",
    "regiones_extra": []
   },
