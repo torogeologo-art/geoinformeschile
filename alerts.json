@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T19:27:23+00:00",
+ "generado": "2026-12-24T20:32:07+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "18ced3024161",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA214 Tormentas eléctricas preferentemente durante la tarde-noche, con precipitaciones aisladas en cordillera. 24-12 24-12 Abrir aquí Aviso A712 Precipitaciones normales a moderadas en precordillera y cordillera 25-12 26-12 Abrir aquí Aviso A695-2 Probables Tormentas Eléctricas en precordillera y cordillera 21-12 27-12 Abrir aquí El Servicio Nacional de Geología",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-24T16:27:19.1919-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "0cbdde36ae35",
    "nivel": "ATP",
@@ -51,20 +65,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-24T15:47:45.4545-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "18ced3024161",
-   "nivel": "ATP",
-   "tipo": "aluvión",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712 Precipitaciones normales a moderadas en precordillera y cordillera 25-12 26-12 Abrir aquí Aviso A695-1 Probables Tormentas Eléctricas en precordillera y cordillera 21-12 27-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (fl",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-24T15:37:16.1616-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
