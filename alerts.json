@@ -1,56 +1,100 @@
 {
- "generado": "2026-12-24T14:56:01+00:00",
+ "generado": "2026-12-24T19:27:23+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 21,
+ "total_vigentes": 20,
  "alertas": [
   {
-   "id": "2b24df8d1f76",
+   "id": "0cbdde36ae35",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712 Precipitaciones normales a moderadas en precordillera y cordillera 25-12 26-12 Abrir aquí Aviso A695-1 Probables Tormentas Eléctricas en precordillera y cordillera 21-12 27-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Tarapacá declara Alerta Temprana Preventiva por evento meteorológico para la provincia del Tamarugal",
-   "region": "Tarapacá",
+   "titulo": "Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A710 Probables tormentas eléctricas con probabilidad de precipitaciones fuertes en un corto periodo de tiempo. 23-12 24-12 Abrir aquí Aviso A717 Viento normal a moderado en las zonas de cordillera austral norte, cordillera austral sur, insular central, pampa patagónica norte y pampa patagónica sur. 24-12 26-12 Abrir aquí Aviso A716 Precipitaciones normales a moderadas",
+   "region": "Magallanes y de la Antártica Chilena",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-24T10:25:07.077-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "ts": "2026-12-24T16:12:54.5454-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07",
    "origen": "senapred_web",
-   "regiones_extra": []
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
+  {
+   "id": "c5cb0863d0b4",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA214 Tormentas eléctricas preferentemente durante la tarde-noche, con precipitaciones aisladas en cordillera. 24-12 24-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 24-12 29-12 Abrir aquí Aviso A712 Precipitaciones normales a moderadas en se",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-24T16:09:05.055-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
   },
   {
    "id": "01585aa36d4b",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
    "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso 713 Probables Tormentas Eléctricas en sectores de Litoral, Cordillera Costa, Valle, Chiloé, y Litoral Interior 24-12 24-12 Abrir aquí Adicionalmente, la DMC ha cancelado los siguientes alertamiento",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso 713 Probables Tormentas Eléctricas en sectores de Litoral, Cordillera Costa, Valle, Chiloé, y Litoral Interior 24-12 24-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), media",
    "region": "Los Lagos",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-24T08:54:30.3030-03:00",
+   "ts": "2026-12-24T15:47:45.4545-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
   {
-   "id": "dfcd157e9193",
+   "id": "18ced3024161",
    "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 21-12 27-12 Abrir aquí Aviso A712 Precipitaciones Normales a moderadas en sectores de precordillera y cordillera. 25-12 26-12 Abrir aquí Del mismo modo, debido al debilitamiento de las condiciones que lo originaron ha",
-   "region": "Arica y Parinacota",
+   "tipo": "aluvión",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712 Precipitaciones normales a moderadas en precordillera y cordillera 25-12 26-12 Abrir aquí Aviso A695-1 Probables Tormentas Eléctricas en precordillera y cordillera 21-12 27-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (fl",
+   "region": "Tarapacá",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-24T00:37:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+   "ts": "2026-12-24T15:37:16.1616-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
    "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
+   "regiones_extra": []
+  },
+  {
+   "id": "0a0e51d91cf3",
+   "nivel": "ROJA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA213 Evento de altas temperaturas extremas en sectores de cordillera costa, valles y pampa de la región. 24-12 24-12 Abrir aquí Aviso A684-14 Altas temperaturas en el sector de precordillera de la región 24-12 24-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama mantiene la Alerta Roja Regional por calor extremo, que",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-24T15:33:17.1717-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "868a1dbd68f6",
+   "nivel": "ATP",
+   "tipo": "aluvión",
+   "titulo": "Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la provincia de El Loa y las comunas de Antofagasta y Taltal",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 27-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (flujos de detritos) y derrumbes (desli",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-24T14:19:36.3636-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
   },
   {
    "id": "5bec04088483",
@@ -95,22 +139,6 @@
    "regiones_extra": []
   },
   {
-   "id": "928932242468",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A710 Probables tormentas eléctricas con probabilidad de precipitaciones fuertes en un corto periodo de tiempo. 23-12 24-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Magallanes declara Alerta Temprana Preventiva regional por tormentas eléctricas , vigente desde hoy y hasta que las condiciones así lo ameriten. A partir de la de",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T13:40:20.2020-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
-  },
-  {
    "id": "f0458604b706",
    "nivel": "ROJA",
    "tipo": "evento meteorológico",
@@ -137,6 +165,22 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-23-03-13-18",
    "origen": "senapred_web",
    "regiones_extra": []
+  },
+  {
+   "id": "80895b4f5ad5",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la comuna de Punta Arenas por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Magallanes, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Enlace Aviso A708 Precipitaciones normales a moderadas en corto periodo de tiempo en la comuna de Punta Arenas. Abrir aquí En consideración a lo anterior, la Dirección Regional del SENAPRED Magallanes cancela la Alerta Temprana Preventiva por precipitaciones para la comuna de Punta Arenas , que se mantuvo vigente desde",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-23T10:41:17.1717-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-punta-arenas-por-precipitaciones-2026-12-22-23-53-31",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
   },
   {
    "id": "9e653a69c2ba",
@@ -195,20 +239,6 @@
    "regiones_extra": []
   },
   {
-   "id": "ed7ef6cba101",
-   "nivel": "ROJA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Roja para la Región de Atacama por calor extremo",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Atacama: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA211-2 Evento de altas temperaturas extremas en precordillera. 22-12 22-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Atacama mantiene la Alerta Roja Regional por calor extremo, que permanece vigente desde el 17 de diciembre y hasta que las condiciones así lo ameriten. Con esta alerta roja, se debe tener presente que las temper",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T13:17:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "5a05f1e1d157",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -233,20 +263,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-21T21:32:40.4040-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "b4e41c26cf6f",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y Taltal",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 27-12 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de El Loa y las comunas de Antofagasta y T",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T18:51:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -506,7 +522,7 @@
    "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al aumento del Rio Choapa, se registran daños en el Puente Fiscal generándose un desnivel, permaneciendo habilitado únicamente para tránsito peatonal con precaución y medidas de seguridad. Continúan los trabajos en los sectores de Cuncumén, Puente Co",
    "region": "Coquimbo",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-17T13:15:04.044-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
    "origen": "senapred_web",
@@ -527,20 +543,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "88ca39743a42",
-   "nivel": "ROJA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-   "descripcion": "1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RESUMEN DE LA SITUACIÓN: De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreo mantienen el siguiente registro en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 50,8 Por otra parte, de acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama, tras nuevas evaluaciones se registran las siguientes situaciones de emergencia producto de desbordes, activaciones de quebradas y crecidas de cauces en la región: 2.&nbsp;&nbsp;&nbsp;&",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "EXPIRADA",
-   "ts": "2026-12-15T11:20:54.5454-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "c9517b03dc07",
