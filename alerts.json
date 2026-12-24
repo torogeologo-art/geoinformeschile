@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T07:14:41+00:00",
+ "generado": "2026-12-24T12:49:13+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "01585aa36d4b",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso 713 Probables Tormentas Eléctricas en sectores de Litoral, Cordillera Costa, Valle, Chiloé, y Litoral Interior 24-12 24-12 Abrir aquí Adicionalmente, la DMC ha cancelado los siguientes alertamiento",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-24T08:54:30.3030-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "dfcd157e9193",
    "nivel": "ATP",
@@ -49,20 +63,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-23T19:45:05.055-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "976793e3e1d6",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso A707 Probables tormentas eléctricas en valle, precordillera, Chiloé, litoral interior y cordillera austral de la región. 23-12 23-12 Abrir aquí Aviso A711 Probable desarrollo de Nubes Convectivas c",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T18:04:38.3838-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
