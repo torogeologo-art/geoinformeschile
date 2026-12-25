@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T15:14:10+00:00",
+ "generado": "2026-12-25T17:37:52+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 17,
  "alertas": [
+  {
+   "id": "8afc2b82ae91",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en precordillera de la región. 23-12 25-12 Abrir aquí Aviso A720 Probables tormentas eléctricas en valle de la región. 25-12 25-12 Abrir aquí Asimismo, el Centro Zonal de Meteorología Marina de Talcahuano mediante el Aviso Especial N° 25/PTM, indica la probabilidad de ocurrencia de nubes convectivas asociadas a trom",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T12:36:12.1212-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "41c1bba8d304",
    "nivel": "AMARILLA",
@@ -150,20 +164,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-24T14:19:36.3636-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "5bec04088483",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información preliminar proporcionada por la Dirección Regional del SENAPRED La Araucanía, se han reportado fuertes rachas de viento en la comuna de Villarrica, presentando la siguiente afectación: 1.245 clientes se mantienen sin suministro eléctrico en sectores de borde lago entre Villarrica y Pucón, producto de caída de árboles sobre línea de media tensión. 2 personas damnificadas y 1 vivienda con daño mayor producto de un incendio estructural, debido por la caída de un árbol sobre línea energizada, en el sector de Cruz Blanca, comuna de Villarrica. Restablecido se encuentra",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-23T20:55:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
    "origen": "senapred_web",
    "regiones_extra": []
   },
