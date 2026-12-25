@@ -1,13 +1,85 @@
 {
- "generado": "2026-12-25T17:37:52+00:00",
+ "generado": "2026-12-25T20:39:06+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 17,
+ "total_vigentes": 18,
  "alertas": [
+  {
+   "id": "3695a6e1b5dc",
+   "nivel": "ATP",
+   "tipo": "incendio forestal",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
+   "descripcion": "Según el análisis técnico de CONAF las condiciones atmosféricas previstas determinan zonas con alta probabilidad de generación y propagación de incendios forestales. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. La declaración de dicha alerta se constituye como un estado de re",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T17:33:10.1010-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "52c9970c1de7",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 24-12 29-12 Abrir aquí Aviso A712-1 Precipitaciones normales a moderadas en sectores de precordillera y cordillera. 25-12 27-12 Abrir aquí Adicionalmente, conforme a lo indicado en el alertamiento vigente y en el Inf",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T16:39:18.1818-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "1e723fceb918",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí A714-1 Probables tormentas eléctricas, con probabilidad de granizos y fuetes rachas de vientos locales, en sectores de litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las c",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T16:35:37.3737-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "432d6f8a1254",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al aumento del Rio Choapa, se registran daños en el Puente Fiscal generándose un desnivel, permaneciendo habilitado únicamente para tránsito peatonal con precaución y medidas de seguridad. Continúan los trabajos en los sectores de Cuncumén, Puente Co",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T14:55:02.022-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ba68178b6efb",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Biobío: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí Aviso A700-3 Precipitaciones normales a moderadas en precordillera y cordillera. 23-12 25-12 Abrir aquí Aviso A714-1 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 A",
+   "region": "Biobío",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T14:45:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "8afc2b82ae91",
    "nivel": "ATP",
@@ -33,20 +105,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-25T11:45:37.3737-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1e723fceb918",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí A714-1 Probables tormentas eléctricas, con probabilidad de granizos y fuetes rachas de vientos locales, en sectores de litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las c",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T09:00:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -78,22 +136,6 @@
    "origen": "senapred_web",
    "regiones_extra": [],
    "sae": true
-  },
-  {
-   "id": "52c9970c1de7",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 24-12 29-12 Abrir aquí Aviso A712 Precipitaciones normales a moderadas en sectores de precordillera y cordillera. 25-12 26-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Téc",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T01:05:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "b75b5533e200",
@@ -250,20 +292,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-22T16:15:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "7e5b6b576eb0",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Biobío: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-2 Viento normal a moderado en cordillera. 22-12 25-12 Abrir aquí Aviso A700-2 Precipitaciones normales a moderadas en precordillera y cordillera. 22-12 24-12 Abrir aquí Aviso A704 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. 23-12 23-12 Abr",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T14:15:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -428,7 +456,7 @@
    "descripcion": "De acuerdo con la información proporcionada por el Observatorio Volcánico de los Andes del Sur (OVDAS) del Servicio Nacional de Geología y Minería (SERNAGEOMIN), el Complejo Volcánico Nevados de Chillán se encuentra en Estado de Actividad Volcánica EAV 3 - Erupción Menor [1] . En relación con el Reporte de Actividad Volcánica (RAV) emitido hoy viernes 18 de diciembre, se puede indicar que durante la primera quincena de diciembre, el Complejo Volcánico Nevados de Chillan mantuvo una elevada sismicidad asociada a la dinámica de fluidos al interior de los conductos volcánicos, con predominio de e",
    "region": "Ñuble",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-18T16:36:05.055-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-pinto-y-coihueco-por-actividad-del-complejo-volcanico-nevados-de-chillan-2026-06-15-18-49-10",
    "origen": "senapred_web",
@@ -526,20 +554,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-17T13:26:58.5858-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "7b9b76705227",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al aumento del Rio Choapa, se registran daños en el Puente Fiscal generándose un desnivel, permaneciendo habilitado únicamente para tránsito peatonal con precaución y medidas de seguridad. Continúan los trabajos en los sectores de Cuncumén, Puente Co",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "EXPIRADA",
-   "ts": "2026-12-17T13:15:04.044-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
    "origen": "senapred_web",
    "regiones_extra": []
   },

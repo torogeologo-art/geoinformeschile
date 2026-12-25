@@ -1,8 +1,26 @@
 {
- "generado": "2026-12-25T17:37:54+00:00",
- "desde": "2026-12-23T17:37:53Z",
+ "generado": "2026-12-25T20:39:09+00:00",
+ "desde": "2026-12-23T20:39:08Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "NrBYYNV-_Nc",
+     "url": "https://www.youtube.com/watch?v=NrBYYNV-_Nc",
+     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
+     "canal": "La Serena Drone",
+     "publicado": "2026-12-25T00:44:13Z",
+     "live": true,
+     "score": -3.66,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "valparaiso": {
    "comuna": "Valparaíso",
    "region": "Valparaíso",
@@ -36,39 +54,6 @@
      "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:45:19Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "gnQmp30y5p4",
-     "url": "https://www.youtube.com/watch?v=gnQmp30y5p4",
-     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
-     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
-     "publicado": "2026-12-23T20:30:18Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "4AIiWg-lLtE",
-     "url": "https://www.youtube.com/watch?v=4AIiWg-lLtE",
-     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
-     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
-     "publicado": "2026-12-23T20:15:23Z",
-     "live": false,
-     "score": 3.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "clMBpYH3OVk",
-     "url": "https://www.youtube.com/watch?v=clMBpYH3OVk",
-     "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
-     "canal": "JUEGOS DEL PODER 🏛️ ♟️",
-     "publicado": "2026-12-23T20:00:02Z",
      "live": false,
      "score": 3.0,
      "verificado": false,
