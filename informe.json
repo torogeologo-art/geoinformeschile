@@ -1,28 +1,28 @@
 {
- "generado": "2026-12-25T00:51:16+00:00",
+ "generado": "2026-12-25T07:32:28+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "15-12-2026",
   "hasta": "25-12-2026"
  },
  "totales": {
-  "alertas": 92,
-  "sae": 1,
+  "alertas": 95,
+  "sae": 2,
   "comunas": 0,
   "regiones": 15,
   "por_nivel": {
-   "ATP": 54,
+   "ROJA": 27,
    "AMARILLA": 12,
-   "ROJA": 26
+   "ATP": 56
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    41
+    40
    ],
    [
     "evento meteorológico",
-    31
+    33
    ],
    [
     "incendio forestal",
@@ -37,11 +37,11 @@
     3
    ],
    [
-    "viento",
-    2
+    "remoción en masa",
+    3
    ],
    [
-    "remoción en masa",
+    "viento",
     2
    ],
    [
@@ -52,24 +52,6 @@
  },
  "tipos_detalle": {
   "tormentas eléctricas": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "15-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Antofagasta",
-    "region": "Antofagasta",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "14-12",
-    "comuna_link": "",
-    "region_link": "antofagasta"
-   },
    {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
     "region": "Magallanes y de la Antártica Chilena",
@@ -105,6 +87,24 @@
     "ts": "18-12",
     "comuna_link": "",
     "region_link": "los lagos"
+   },
+   {
+    "lugar": "Región de Antofagasta",
+    "region": "Antofagasta",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "18-12",
+    "comuna_link": "",
+    "region_link": "antofagasta"
+   },
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "19-12",
+    "comuna_link": "",
+    "region_link": "atacama"
    },
    {
     "lugar": "Región de Libertador General Bernardo O'Higgins",
@@ -172,10 +172,19 @@
   ],
   "evento meteorológico": [
    {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "17-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
     "lugar": "Región de Antofagasta",
     "region": "Antofagasta",
     "nivel": "ROJA",
-    "sae": false,
+    "sae": true,
     "ts": "17-12",
     "comuna_link": "",
     "region_link": "antofagasta"
@@ -197,15 +206,6 @@
     "ts": "17-12",
     "comuna_link": "",
     "region_link": "los lagos"
-   },
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "17-12",
-    "comuna_link": "",
-    "region_link": "atacama"
    },
    {
     "lugar": "Región de Tarapacá",
@@ -277,17 +277,6 @@
     "region_link": "coquimbo"
    }
   ],
-  "viento": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "15-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   }
-  ],
   "remoción en masa": [
    {
     "lugar": "Región de Antofagasta",
@@ -306,6 +295,26 @@
     "ts": "16-12",
     "comuna_link": "",
     "region_link": "los lagos"
+   },
+   {
+    "lugar": "Región de Tarapacá",
+    "region": "Tarapacá",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "tarapaca"
+   }
+  ],
+  "viento": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "15-12",
+    "comuna_link": "",
+    "region_link": "atacama"
    }
   ],
   "marejadas": [
@@ -330,22 +339,14 @@
   ]
  },
  "vigentes": {
-  "ROJA": 2,
+  "ROJA": 1,
   "AMARILLA": 1,
-  "ATP": 14,
+  "ATP": 15,
   "regiones_roja": [
-   "Antofagasta",
    "Valparaíso"
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-14",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-15",
    "ROJA": 2,
@@ -415,42 +416,16 @@
    "AMARILLA": 0,
    "ATP": 6,
    "sae": 0
+  },
+  {
+   "fecha": "2026-12-25",
+   "ROJA": 1,
+   "AMARILLA": 0,
+   "ATP": 3,
+   "sae": 1
   }
  ],
  "escalamientos": [
-  {
-   "lugar": "Región de Antofagasta",
-   "region": "Antofagasta",
-   "sae": false,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "22-12 16:49",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "23-12 03:10",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "23-12 12:32",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "24-12 14:19",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "24-12 18:58",
-     "estado": "VIGENTE"
-    }
-   ]
-  },
   {
    "lugar": "Región de Atacama",
    "region": "Atacama",
@@ -481,6 +456,39 @@
      "nivel": "ATP",
      "ts": "24-12 19:57",
      "estado": "CANCELADA"
+    }
+   ]
+  },
+  {
+   "lugar": "Región de Antofagasta",
+   "region": "Antofagasta",
+   "sae": true,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "23-12 03:10",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "23-12 12:32",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "24-12 14:19",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "24-12 18:58",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "25-12 03:39",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -604,6 +612,42 @@
  ],
  "cronologia": [
   {
+   "ts": "25-12 03:39",
+   "nivel": "ATP",
+   "lugar": "Región de Antofagasta",
+   "tipo": "activación de quebradas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02"
+  },
+  {
+   "ts": "25-12 01:09",
+   "nivel": "ROJA",
+   "lugar": "Región de Antofagasta",
+   "tipo": "evento meteorológico",
+   "sae": true,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
+  },
+  {
+   "ts": "25-12 01:05",
+   "nivel": "ATP",
+   "lugar": "Región de Arica y Parinacota",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
+  },
+  {
+   "ts": "25-12 00:59",
+   "nivel": "ATP",
+   "lugar": "Región de Tarapacá",
+   "tipo": "remoción en masa",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
+  },
+  {
    "ts": "24-12 19:57",
    "nivel": "ATP",
    "lugar": "Región de Atacama",
@@ -692,42 +736,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-20-23-09-51"
-  },
-  {
-   "ts": "23-12 15:12",
-   "nivel": "ATP",
-   "lugar": "Región de La Araucanía",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
-  },
-  {
-   "ts": "23-12 13:32",
-   "nivel": "ATP",
-   "lugar": "Región de Arica y Parinacota",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
-  },
-  {
-   "ts": "23-12 13:15",
-   "nivel": "ATP",
-   "lugar": "Región de Los Lagos",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
-  },
-  {
-   "ts": "23-12 12:32",
-   "nivel": "ROJA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
