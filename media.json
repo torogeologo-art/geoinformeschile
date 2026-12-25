@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T07:32:27+00:00",
- "desde": "2026-12-23T07:32:26Z",
+ "generado": "2026-12-25T10:58:53+00:00",
+ "desde": "2026-12-23T10:58:53Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "valparaiso": {
@@ -9,13 +9,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "liuf3ZQvL_o",
+     "url": "https://www.youtube.com/watch?v=liuf3ZQvL_o",
+     "titulo": "🔴 TEMBLOR HOY EN VIVO: México, Chile y Argentina • Sismo M 4.5 Bolivia • 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-25T01:32:09Z",
+     "live": true,
+     "score": 4.21,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "vAP6TOCy3Gg",
      "url": "https://www.youtube.com/watch?v=vAP6TOCy3Gg",
      "titulo": "Incendios Forestales Chile 2024 #IncendiosForestales #chile  #Megaincendio #ViñaDelMar #Valparaiso",
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T21:15:27Z",
      "live": false,
-     "score": 3.14,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -26,7 +37,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T21:00:01Z",
      "live": false,
-     "score": 3.12,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -37,7 +48,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:45:19Z",
      "live": false,
-     "score": 3.1,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -48,7 +59,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:30:18Z",
      "live": false,
-     "score": 3.08,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -59,7 +70,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:15:23Z",
      "live": false,
-     "score": 3.06,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     },
@@ -70,7 +81,7 @@
      "canal": "JUEGOS DEL PODER 🏛️ ♟️",
      "publicado": "2026-12-23T20:00:02Z",
      "live": false,
-     "score": 3.04,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }

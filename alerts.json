@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T07:32:18+00:00",
+ "generado": "2026-12-25T10:58:52+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 17,
  "alertas": [
+  {
+   "id": "41c1bba8d304",
+   "nivel": "AMARILLA",
+   "tipo": "precipitaciones - sistema frontal",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta, se mantiene el registro de precipitaciones en la comuna de Tocopilla. Al momento, el tránsito vehicular en el kilómetro 190 de la Ruta 1 se encuentra interrumpido producto de un desprendimiento de material sobre las vías. Asimismo, el municipio estableció como punto de resguardo el Polideportivo, hasta el término de este evento. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Amarilla por precipitaciones para la comuna de Tocopilla , que se enc",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T06:51:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "0b340794b482",
    "nivel": "ROJA",
@@ -22,20 +36,6 @@
    "origen": "senapred_web",
    "regiones_extra": [],
    "sae": true
-  },
-  {
-   "id": "0af23dd6863e",
-   "nivel": "ATP",
-   "tipo": "activación de quebradas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la comuna de Tocopilla por precipitaciones",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta, a la hora de este informe se registran precipitaciones en la comuna de Tocopilla, principalmente en el sector norte, donde se reporta la activación de la quebrada El Limón en el sector Tres Marías y Pacífico Norte. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta declara Alerta Temprana Preventiva por precipitaciones para la comuna de Tocopilla , vigente desde hoy y hasta que las condiciones así lo ameriten. A partir de la declaración de la alerta temprana prevent",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T03:39:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "52c9970c1de7",
