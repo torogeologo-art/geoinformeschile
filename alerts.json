@@ -1,13 +1,99 @@
 {
- "generado": "2026-12-25T20:39:06+00:00",
+ "generado": "2026-12-25T22:11:53+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 18,
+ "total_vigentes": 17,
  "alertas": [
+  {
+   "id": "8bdd6502f80a",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "Se declara Alerta Roja para la comuna de Renca por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf ,respecto al incendio forestal en la comuna de Renca se informa el siguiente detalle: Nombre del incendio Cerro Colorado Superficie 3 (ha) Estado En combate Recursos Bomberos de Santiago, Quinta Normal y Ñuñoa; 3 brigadas y 1 técnico de Conaf; 1 aeronave y 1 aljibe. Observaciones Incendio se encuentra cercano a sectores poblados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regi",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T19:01:28.2828-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "b37e2a053fef",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la región de Los Ríos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se ha cancelado el siguiente alertamiento meteorológico para la Región de Los Ríos, debido al debilitamiento de las condiciones meteorológicas que las originaron: Alertamiento Pronóstico Aviso A700-3 Precipitaciones normales a moderadas en precordillera. Aviso A705 Probables tormentas eléctricas en valle, precordillera y cordillera. Aviso A706 Probable desarrollo de nubes convectivas de características tornádicas en litoral, valle y precordillera. En consideración a estos antecedentes, la Dirección Regi",
+   "region": "Los Ríos",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-25T18:51:57.5757-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "b75b5533e200",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal  por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-1 Precipitaciones normales a moderadas en precordillera y cordillera. 25-12 27-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas preferentemente durante la tarde-noche, con precipitaciones aisladas en precordillera y cordillera. 24-12 29-12 Abrir aquí Asimismo, el Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por p",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T18:46:09.099-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ba68178b6efb",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Biobío, producto del evento meteorológico que se desarrolla en la región, se reportan 50 viviendas con daño menor en el sector Parque Central de la comuna de Hualpén, a raíz de inundaciones en sus antejardines, ingreso de agua a las viviendas y filtraciones en techumbre. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Biobío&nbsp; mantiene la Alerta Temprana Preventiva Regional por evento meteorológico , que se encuentra vigente desde el 21 de diciembre y hasta que las condiciones así l",
+   "region": "Biobío",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T18:38:04.044-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "0d09a601f4d5",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región de Magallanes y de la Antártica Chilena por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A717 Viento normal a moderado en cordillera austral norte, cordillera austral sur, insular central, pampa patagónica norte y pampa patagónica sur. 26-12 28-12 Abrir aquí Aviso A716 Precipitaciones normales a moderadas en cordillera austral norte y pampa patagónica norte. 27-12 27-12 Abrir aquí Asimismo, fue cancelado el siguiente alertamiento para la región, de",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T17:56:16.1616-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
+  {
+   "id": "f361bbfcc585",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Aysén, debido al debilitamiento de las condiciones meteorológicas que las originaron: Alertamiento Pronóstico Aviso A713 Probables Tormentas Eléctricas en zonas de la Región de Aysén. En consideración a este antecedente, la Dirección Regional del SENAPRED Aysén cancela la Alerta Temprana Preventiva por evento meteorológico para las provincias de Coyhaique y Aysén , que se mantuvo vigente desde el 20 de diciembre de 2026.",
+   "region": "Aysén del General Carlos Ibáñez del Campo",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-25T17:53:01.011-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "3695a6e1b5dc",
    "nivel": "ATP",
@@ -63,20 +149,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-25T14:55:02.022-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "ba68178b6efb",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Biobío: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí Aviso A700-3 Precipitaciones normales a moderadas en precordillera y cordillera. 23-12 25-12 Abrir aquí Aviso A714-1 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 A",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T14:45:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -138,20 +210,6 @@
    "sae": true
   },
   {
-   "id": "b75b5533e200",
-   "nivel": "ATP",
-   "tipo": "remoción en masa",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712 Precipitaciones normales a moderadas en precordillera y cordillera. 25-12 26-12 Abrir aquí Aviso A695-2 Probables Tormentas Eléctricas en precordillera y cordillera. 24-12 29-12 Abrir aquí Asimismo, el Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de a",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T00:59:32.3232-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "91dd2f1f01a5",
    "nivel": "ATP",
    "tipo": "viento",
@@ -178,22 +236,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "0cbdde36ae35",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A710 Probables tormentas eléctricas con probabilidad de precipitaciones fuertes en un corto periodo de tiempo. 23-12 24-12 Abrir aquí Aviso A717 Viento normal a moderado en las zonas de cordillera austral norte, cordillera austral sur, insular central, pampa patagónica norte y pampa patagónica sur. 24-12 26-12 Abrir aquí Aviso A716 Precipitaciones normales a moderadas",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-24T16:12:54.5454-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "868a1dbd68f6",
@@ -266,20 +308,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "9e653a69c2ba",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Ríos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Ríos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-2 Precipitaciones normales a moderadas en precordillera. 21-12 24-12 Abrir aquí Aviso A705 Probables tormentas eléctricas en valle, precordillera y cordillera. 22-12 22-12 Abrir aquí Aviso A706 Probable desarrollo de nubes convectivas de características tornádicas en litoral, valle y precordillera. 22-12 22-12 Abrir aquí El Servicio Nacional de Geología y Min",
-   "region": "Los Ríos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T18:05:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "983d2aecc984",
@@ -373,20 +401,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-20T17:57:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "9005f7807d21",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Coyhaique y Aysén por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Aysén: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700 Precipitaciones normales a moderadas en cordillera austral norte de la región. 21-12 22-12 Abrir aquí Aviso A702 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en insular norte de la región. 21-12 21-12 Abrir aquí Aviso A703 Probable desarrollo de nubes convectivas con características tornádicas en insular norte",
-   "region": "Aysén del General Carlos Ibáñez del Campo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T15:43:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15",
    "origen": "senapred_web",
    "regiones_extra": []
   },
