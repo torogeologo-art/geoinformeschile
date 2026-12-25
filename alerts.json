@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T10:58:52+00:00",
+ "generado": "2026-12-25T15:14:10+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -11,14 +11,42 @@
   {
    "id": "41c1bba8d304",
    "nivel": "AMARILLA",
-   "tipo": "precipitaciones - sistema frontal",
+   "tipo": "activación de quebradas",
    "titulo": "Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta, se mantiene el registro de precipitaciones en la comuna de Tocopilla. Al momento, el tránsito vehicular en el kilómetro 190 de la Ruta 1 se encuentra interrumpido producto de un desprendimiento de material sobre las vías. Asimismo, el municipio estableció como punto de resguardo el Polideportivo, hasta el término de este evento. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Antofagasta mantiene la Alerta Amarilla por precipitaciones para la comuna de Tocopilla , que se enc",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Antofagasta , se indica que producto de la activación de la quebrada El Limón, durante la madrugada de hoy, fueron evacuadas 250 familias (aproximadamente 750 personas) de los sectores Pacífico Norte y Tres Marías. Respecto a la interrupción de conectividad en el kilómetro 190 de la Ruta 1, se registra una afectación de aproximadamente 100 metros de longitud por 2 metros de altura, producto de la acumulación de barro y piedras. Vialidad se encuentra evaluando y ejecutando trabajos para su despeje. Por otra parte,",
    "region": "Antofagasta",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-25T06:51:00.000-03:00",
+   "ts": "2026-12-25T11:45:37.3737-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "1e723fceb918",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí A714-1 Probables tormentas eléctricas, con probabilidad de granizos y fuetes rachas de vientos locales, en sectores de litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las c",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T09:00:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "1fe0e195b2f3",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en sectores de litoral, cordillera de la costa, precordillera, cordillera, litoral interior y cordillera austral. 23-12 25-12 Abrir aquí Asimismo, fue cancelado el siguiente alertamiento para la región, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso 713 Proba",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T08:46:12.1212-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -110,20 +138,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "01585aa36d4b",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en litoral, cordillera costa, precordillera, cordillera, litoral interior y cordillera austral 23-12 25-12 Abrir aquí Aviso 713 Probables Tormentas Eléctricas en sectores de Litoral, Cordillera Costa, Valle, Chiloé, y Litoral Interior 24-12 24-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), media",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-24T15:47:45.4545-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "868a1dbd68f6",
@@ -250,20 +264,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-22T14:15:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "ef73555f1765",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-2 Viento normal a moderado en cordillera. 22-12 25-12 Abrir aquí A704 Probables tormentas eléctricas en cordillera, con probabilidad de granizos y fuertes rachas de vientos locales. 23-12 23-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy martes 22 y el jueves 24 de diciembre s",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T13:51:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
    "origen": "senapred_web",
    "regiones_extra": []
   },
