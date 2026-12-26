@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-26T15:37:06+00:00",
- "desde": "2026-12-24T15:37:05Z",
+ "generado": "2026-12-26T18:43:17+00:00",
+ "desde": "2026-12-24T18:43:15Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -8,6 +8,17 @@
    "region": "Coquimbo",
    "alerta": "ROJA",
    "videos": [
+    {
+     "id": "oi_h_qa5klc",
+     "url": "https://www.youtube.com/watch?v=oi_h_qa5klc",
+     "titulo": "🔴 EN VIVO | Sorteo Copa de Campeones 2027 | ANFA Región de Coquimbo",
+     "canal": "Ruta Deportes ",
+     "publicado": "2026-12-25T23:27:04Z",
+     "live": true,
+     "score": 6.39,
+     "verificado": false,
+     "embeddable": true
+    },
     {
      "id": "NrBYYNV-_Nc",
      "url": "https://www.youtube.com/watch?v=NrBYYNV-_Nc",

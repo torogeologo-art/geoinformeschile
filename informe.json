@@ -1,36 +1,36 @@
 {
- "generado": "2026-12-26T13:48:45+00:00",
+ "generado": "2026-12-26T18:43:17+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "16-12-2026",
   "hasta": "26-12-2026"
  },
  "totales": {
-  "alertas": 105,
+  "alertas": 106,
   "sae": 2,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 68,
-   "AMARILLA": 10,
-   "ROJA": 27
+   "AMARILLA": 9,
+   "ATP": 69,
+   "ROJA": 28
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    47
+    46
    ],
    [
     "evento meteorológico",
-    32
+    31
    ],
    [
     "incendio forestal",
-    7
+    8
    ],
    [
     "viento",
-    4
+    6
    ],
    [
     "remoción en masa",
@@ -53,24 +53,6 @@
  "tipos_detalle": {
   "tormentas eléctricas": [
    {
-    "lugar": "Región de Los Ríos",
-    "region": "Los Ríos",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "16-12",
-    "comuna_link": "",
-    "region_link": "los rios"
-   },
-   {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "16-12",
-    "comuna_link": "",
-    "region_link": "la araucania"
-   },
-   {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
     "region": "Magallanes y de la Antártica Chilena",
     "nivel": "ATP",
@@ -78,6 +60,24 @@
     "ts": "17-12",
     "comuna_link": "",
     "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "18-12",
+    "comuna_link": "",
+    "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Los Ríos",
+    "region": "Los Ríos",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "18-12",
+    "comuna_link": "",
+    "region_link": "los rios"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -212,7 +212,7 @@
     "region": "Tarapacá",
     "nivel": "AMARILLA",
     "sae": false,
-    "ts": "16-12",
+    "ts": "18-12",
     "comuna_link": "",
     "region_link": "tarapaca"
    },
@@ -253,9 +253,27 @@
     "ts": "16-12",
     "comuna_link": "",
     "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Ñuble",
+    "region": "Ñuble",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "26-12",
+    "comuna_link": "",
+    "region_link": "nuble"
    }
   ],
   "viento": [
+   {
+    "lugar": "Región de Libertador General Bernardo O'Higgins",
+    "region": "Libertador General Bernardo O'Higgins",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "26-12",
+    "comuna_link": "",
+    "region_link": "libertador general bernardo o'higgins"
+   },
    {
     "lugar": "Región de Atacama",
     "region": "Atacama",
@@ -275,13 +293,13 @@
     "region_link": "magallanes y de la antartica chilena"
    },
    {
-    "lugar": "Región de Libertador General Bernardo O'Higgins",
-    "region": "Libertador General Bernardo O'Higgins",
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
     "nivel": "ATP",
     "sae": false,
-    "ts": "25-12",
+    "ts": "26-12",
     "comuna_link": "",
-    "region_link": "libertador general bernardo o'higgins"
+    "region_link": "valparaiso"
    }
   ],
   "remoción en masa": [
@@ -366,19 +384,20 @@
   ]
  },
  "vigentes": {
-  "ROJA": 1,
+  "ROJA": 2,
   "AMARILLA": 2,
-  "ATP": 7,
+  "ATP": 10,
   "regiones_roja": [
-   "Coquimbo"
+   "Coquimbo",
+   "Libertador General Bernardo O'Higgins"
   ]
  },
  "serie": [
   {
    "fecha": "2026-12-16",
    "ROJA": 1,
-   "AMARILLA": 2,
-   "ATP": 4,
+   "AMARILLA": 1,
+   "ATP": 2,
    "sae": 0
   },
   {
@@ -446,9 +465,9 @@
   },
   {
    "fecha": "2026-12-26",
-   "ROJA": 0,
+   "ROJA": 1,
    "AMARILLA": 0,
-   "ATP": 4,
+   "ATP": 7,
    "sae": 0
   }
  ],
@@ -605,6 +624,29 @@
      "nivel": "AMARILLA",
      "ts": "19-12 15:47",
      "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "26-12 13:54",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
+   "lugar": "Región de Libertador General Bernardo O'Higgins",
+   "region": "Libertador General Bernardo O'Higgins",
+   "sae": false,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "19-12 15:44",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "26-12 11:18",
+     "estado": "VIGENTE"
     }
    ]
   },
@@ -634,8 +676,8 @@
    "pasos": [
     {
      "nivel": "AMARILLA",
-     "ts": "16-12 14:19",
-     "estado": "VIGENTE"
+     "ts": "18-12 15:40",
+     "estado": "CANCELADA"
     },
     {
      "nivel": "ATP",
@@ -656,6 +698,42 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "26-12 14:31",
+   "nivel": "ATP",
+   "lugar": "Región de Arica y Parinacota",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
+  },
+  {
+   "ts": "26-12 14:25",
+   "nivel": "ATP",
+   "lugar": "Región de Ñuble",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-26-14-26-19"
+  },
+  {
+   "ts": "26-12 13:54",
+   "nivel": "ATP",
+   "lugar": "Región de Valparaíso",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-exceptuando-la-provincia-de-isla-de-pascua-y-comuna-de-juan-fernandez-por-amenaza-de-incendios-forestales-2026-12-26-13-56-21"
+  },
+  {
+   "ts": "26-12 11:18",
+   "nivel": "ROJA",
+   "lugar": "Región de Libertador General Bernardo O'Higgins",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29"
+  },
   {
    "ts": "26-12 10:14",
    "nivel": "ATP",
@@ -745,42 +823,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15"
-  },
-  {
-   "ts": "25-12 17:33",
-   "nivel": "ATP",
-   "lugar": "Región de Metropolitana de Santiago",
-   "tipo": "incendio forestal",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52"
-  },
-  {
-   "ts": "25-12 14:55",
-   "nivel": "ROJA",
-   "lugar": "Región de Coquimbo",
-   "tipo": "desborde",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42"
-  },
-  {
-   "ts": "25-12 14:45",
-   "nivel": "ATP",
-   "lugar": "Región de Biobío",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18"
-  },
-  {
-   "ts": "25-12 12:36",
-   "nivel": "ATP",
-   "lugar": "Región de La Araucanía",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
