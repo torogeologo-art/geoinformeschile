@@ -1,32 +1,36 @@
 {
- "generado": "2026-12-26T06:44:35+00:00",
+ "generado": "2026-12-26T13:48:45+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "16-12-2026",
   "hasta": "26-12-2026"
  },
  "totales": {
-  "alertas": 101,
+  "alertas": 105,
   "sae": 2,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 64,
+   "ATP": 68,
    "AMARILLA": 10,
    "ROJA": 27
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    45
+    47
    ],
    [
     "evento meteorológico",
-    31
+    32
    ],
    [
     "incendio forestal",
     7
+   ],
+   [
+    "viento",
+    4
    ],
    [
     "remoción en masa",
@@ -34,10 +38,6 @@
    ],
    [
     "desborde",
-    3
-   ],
-   [
-    "viento",
     3
    ],
    [
@@ -255,6 +255,35 @@
     "region_link": "coquimbo"
    }
   ],
+  "viento": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "24-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de Libertador General Bernardo O'Higgins",
+    "region": "Libertador General Bernardo O'Higgins",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "libertador general bernardo o'higgins"
+   }
+  ],
   "remoción en masa": [
    {
     "lugar": "Región de Antofagasta",
@@ -293,35 +322,6 @@
     "ts": "16-12",
     "comuna_link": "",
     "region_link": "coquimbo"
-   }
-  ],
-  "viento": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "24-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   },
-   {
-    "lugar": "Región de Libertador General Bernardo O'Higgins",
-    "region": "Libertador General Bernardo O'Higgins",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "libertador general bernardo o'higgins"
    }
   ],
   "crecida de río": [
@@ -368,7 +368,7 @@
  "vigentes": {
   "ROJA": 1,
   "AMARILLA": 2,
-  "ATP": 9,
+  "ATP": 7,
   "regiones_roja": [
    "Coquimbo"
   ]
@@ -443,6 +443,13 @@
    "AMARILLA": 1,
    "ATP": 13,
    "sae": 1
+  },
+  {
+   "fecha": "2026-12-26",
+   "ROJA": 0,
+   "AMARILLA": 0,
+   "ATP": 4,
+   "sae": 0
   }
  ],
  "escalamientos": [
@@ -650,6 +657,42 @@
  ],
  "cronologia": [
   {
+   "ts": "26-12 10:14",
+   "nivel": "ATP",
+   "lugar": "Región de Los Lagos",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
+  },
+  {
+   "ts": "26-12 08:44",
+   "nivel": "ATP",
+   "lugar": "Región de Libertador General Bernardo O'Higgins",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
+  },
+  {
+   "ts": "26-12 08:40",
+   "nivel": "ATP",
+   "lugar": "Región de Maule",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56"
+  },
+  {
+   "ts": "26-12 08:08",
+   "nivel": "ATP",
+   "lugar": "Región de Biobío",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18"
+  },
+  {
    "ts": "25-12 23:59",
    "nivel": "ATP",
    "lugar": "Región de Ñuble",
@@ -738,42 +781,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05"
-  },
-  {
-   "ts": "25-12 09:00",
-   "nivel": "ATP",
-   "lugar": "Región de Maule",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56"
-  },
-  {
-   "ts": "25-12 08:46",
-   "nivel": "ATP",
-   "lugar": "Región de Los Lagos",
-   "tipo": "evento meteorológico",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
-  },
-  {
-   "ts": "25-12 06:51",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "precipitaciones - sistema frontal",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02"
-  },
-  {
-   "ts": "25-12 03:39",
-   "nivel": "ATP",
-   "lugar": "Región de Antofagasta",
-   "tipo": "activación de quebradas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

@@ -1,13 +1,69 @@
 {
- "generado": "2026-12-26T08:56:14+00:00",
+ "generado": "2026-12-26T13:48:39+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 12,
+ "total_vigentes": 10,
  "alertas": [
+  {
+   "id": "949858c8dc3a",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se ha cancelado el siguiente alertamiento meteorológico para la Región de Los Lagos, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A700-3 Precipitaciones normales a moderadas. En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Los Lagos cancela la Alerta Temprana Preventiva Regional por evento meteorológico , que se mantuvo vigente desde el 16 de diciembre de 2026.",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-26T10:14:21.2121-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "6639acbbdad7",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se Modifica cobertura Alerta Temprana Preventiva para las comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones  por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A721 Viento normal a moderado en litoral de la región. 26-12 26-12 Abrir aquí Por otra parte, se ha cancelado el siguiente alertamiento meteorológico para la región, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico A699-3 Viento normal a moderado en cordillera. Adicionalmente, conforme a lo indicado en los alertam",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T08:44:54.5454-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "19f1c6ba98a2",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace Aviso A721 Viento normal a moderado en litoral de la región. 26-12 26-12 Abrir aquí Por otra parte, se han cancelado los siguientes alertamientos meteorológicos para la región, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico A699-3 Viento normal a moderado en cordillera. A714-1 Probables tormentas eléctricas, con probabilid",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T08:40:30.3030-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "f577c29b2b10",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se han cancelado los siguientes alertamientos meteorológicos para la Región del Biobío, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico Aviso A699-3 Viento normal a moderado en cordillera. Aviso A700-3 Precipitaciones normales a moderadas en precordillera y cordillera. Aviso A714-1 Probables tormentas eléctricas con probabilidad de granizos y fuertes rachas de vientos locales en litoral, cordillera de la costa, valle, precordillera y cordillera. En",
+   "region": "Biobío",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-26T08:08:12.1212-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "488f31e2ec19",
    "nivel": "ATP",
@@ -46,20 +102,6 @@
     "Ñuble",
     "Biobío"
    ]
-  },
-  {
-   "id": "0753c9de5ae5",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy viernes 25 y el domingo 27 de diciembre son las siguientes: •&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T22:35:03.033-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "c6c51c8856c8",
@@ -132,20 +174,6 @@
    "regiones_extra": []
   },
   {
-   "id": "ba68178b6efb",
-   "nivel": "ATP",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Biobío por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Biobío, producto del evento meteorológico que se desarrolla en la región, se reportan 50 viviendas con daño menor en el sector Parque Central de la comuna de Hualpén, a raíz de inundaciones en sus antejardines, ingreso de agua a las viviendas y filtraciones en techumbre. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Biobío&nbsp; mantiene la Alerta Temprana Preventiva Regional por evento meteorológico , que se encuentra vigente desde el 21 de diciembre y hasta que las condiciones así l",
-   "region": "Biobío",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T18:38:04.044-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "0d09a601f4d5",
    "nivel": "ATP",
    "tipo": "viento",
@@ -190,20 +218,6 @@
    "regiones_extra": []
   },
   {
-   "id": "1e723fceb918",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la región del Maule por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí A714-1 Probables tormentas eléctricas, con probabilidad de granizos y fuetes rachas de vientos locales, en sectores de litoral, cordillera de la costa, valle, precordillera y cordillera. 25-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las c",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T16:35:37.3737-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "432d6f8a1254",
    "nivel": "ROJA",
    "tipo": "desborde",
@@ -228,20 +242,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-25T11:45:37.3737-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "1fe0e195b2f3",
-   "nivel": "ATP",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en sectores de litoral, cordillera de la costa, precordillera, cordillera, litoral interior y cordillera austral. 23-12 25-12 Abrir aquí Asimismo, fue cancelado el siguiente alertamiento para la región, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso 713 Proba",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T08:46:12.1212-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
