@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-26T00:38:24+00:00",
+ "generado": "2026-12-26T06:44:35+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "16-12-2026",
   "hasta": "26-12-2026"
  },
  "totales": {
-  "alertas": 99,
+  "alertas": 101,
   "sae": 2,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 62,
+   "ATP": 64,
    "AMARILLA": 10,
    "ROJA": 27
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    44
+    45
    ],
    [
     "evento meteorológico",
@@ -37,15 +37,15 @@
     3
    ],
    [
+    "viento",
+    3
+   ],
+   [
     "crecida de río",
     2
    ],
    [
     "marejadas",
-    2
-   ],
-   [
-    "viento",
     2
    ]
   ]
@@ -295,6 +295,35 @@
     "region_link": "coquimbo"
    }
   ],
+  "viento": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "24-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
+   },
+   {
+    "lugar": "Región de Libertador General Bernardo O'Higgins",
+    "region": "Libertador General Bernardo O'Higgins",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "libertador general bernardo o'higgins"
+   }
+  ],
   "crecida de río": [
    {
     "lugar": "Región de Atacama",
@@ -334,35 +363,14 @@
     "comuna_link": "",
     "region_link": "tarapaca"
    }
-  ],
-  "viento": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "24-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   }
   ]
  },
  "vigentes": {
-  "ROJA": 2,
+  "ROJA": 1,
   "AMARILLA": 2,
-  "ATP": 11,
+  "ATP": 9,
   "regiones_roja": [
-   "Coquimbo",
-   "Metropolitana de Santiago"
+   "Coquimbo"
   ]
  },
  "serie": [
@@ -433,7 +441,7 @@
    "fecha": "2026-12-25",
    "ROJA": 3,
    "AMARILLA": 1,
-   "ATP": 11,
+   "ATP": 13,
    "sae": 1
   }
  ],
@@ -642,6 +650,24 @@
  ],
  "cronologia": [
   {
+   "ts": "25-12 23:59",
+   "nivel": "ATP",
+   "lugar": "Región de Ñuble",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23"
+  },
+  {
+   "ts": "25-12 22:35",
+   "nivel": "ATP",
+   "lugar": "Región de Libertador General Bernardo O'Higgins",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
+  },
+  {
    "ts": "25-12 19:01",
    "nivel": "ROJA",
    "lugar": "Región de Metropolitana de Santiago",
@@ -748,24 +774,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02"
-  },
-  {
-   "ts": "25-12 01:09",
-   "nivel": "ROJA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "evento meteorológico",
-   "sae": true,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
-  },
-  {
-   "ts": "25-12 01:05",
-   "nivel": "ATP",
-   "lugar": "Región de Arica y Parinacota",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

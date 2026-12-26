@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-26T02:23:00+00:00",
+ "generado": "2026-12-26T06:44:29+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 13,
+ "total_vigentes": 12,
  "alertas": [
+  {
+   "id": "488f31e2ec19",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), han sido cancelados los siguiente alertamientos meteorológicos para la Región de Ñuble: Alertamiento Pronóstico Enlace Aviso A699-3 Viento normal a moderado en cordillera. Abrir aquí Aviso A700-3 Precipitaciones normales a moderadas en precordillera y cordillera. Abrir aquí Aviso A704 Probables tormentas eléctricas en precordillera y cordillera, con probabilidad de granizos y fuertes rachas de vientos locales. Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Ñuble&nbsp",
+   "region": "Ñuble",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-25T23:59:36.3636-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "e2afb05b36bc",
    "nivel": "ATP",
@@ -331,20 +345,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "983d2aecc984",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Ñuble: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-2 Viento normal a moderado en cordillera. 22-12 25-12 Abrir aquí Aviso A700-2 Precipitaciones normales a moderadas en precordillera y cordillera. 22-12 24-12 Abrir aquí Aviso A704 Probables tormentas eléctricas en precordillera y cordillera, con probabilidad de granizos y fuertes rachas de vientos locales. 23-12 23-12 Abrir aquí Adicionalmente, el Servicio Meteorológi",
-   "region": "Ñuble",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-22T16:15:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "7f527a534ef0",
