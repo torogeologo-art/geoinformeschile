@@ -1,13 +1,41 @@
 {
- "generado": "2026-12-26T13:48:39+00:00",
+ "generado": "2026-12-26T15:37:04+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 10,
+ "total_vigentes": 11,
  "alertas": [
+  {
+   "id": "bd5224516feb",
+   "nivel": "ROJA",
+   "tipo": "viento",
+   "titulo": "Se declara Alerta Roja para la comuna de Litueche por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Litueche se informa el siguiente detalle: Nombre del incendio Matancilla Superficie 0.01 (ha) Estado En combate Recursos Bomberos de Litueche; 1 brigada y 1 técnico de Conaf; 3 aeronaves de Conaf, 2 aljibes de Conaf y 1 skidder. Observaciones Incendio se encuentra cercano a sectores poblados. Se registran velocidades de viento superiores a 15 km/h, dirección suroeste (so), proyectando aumento gradual hasta alcanzar máximos en torno a 30 km/h entre las 14.00 y 18.00 horas; humedad d",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T11:18:16.1616-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "645ba03fa441",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se declara Alerta Temprana Preventiva para la región de O'Higgins por amenaza de incendios forestales",
+   "descripcion": "En relación con los avisos meteorológicos A721/2026 y A715-1/2026, emitidos por la Dirección Meteorológica de Chile , que advierten sobre condiciones de viento de intensidad normal a moderada en zona costera y temperaturas elevadas en la Región de O’Higgins, y considerando los antecedentes técnicos proporcionados por CONAF, se identifican condiciones favorables para la rápida propagación lineal de eventuales incendios forestales. En este contexto, las condiciones de la vegetación presentan una humedad del combustible fino muerto de entre un 2 % y un 4 %, junto con una probabilidad de ignición",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T11:03:46.4646-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-amenaza-de-incendios-forestales-2026-12-26-11-05-54",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "949858c8dc3a",
    "nivel": "ATP",
@@ -19,20 +47,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-26T10:14:21.2121-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "6639acbbdad7",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se Modifica cobertura Alerta Temprana Preventiva para las comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones  por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A721 Viento normal a moderado en litoral de la región. 26-12 26-12 Abrir aquí Por otra parte, se ha cancelado el siguiente alertamiento meteorológico para la región, debido al debilitamiento de las condiciones meteorológicas que los originaron: Alertamiento Pronóstico A699-3 Viento normal a moderado en cordillera. Adicionalmente, conforme a lo indicado en los alertam",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-26T08:44:54.5454-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
    "origen": "senapred_web",
    "regiones_extra": []
   },
