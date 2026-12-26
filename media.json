@@ -1,53 +1,13 @@
 {
- "generado": "2026-12-26T00:38:23+00:00",
- "desde": "2026-12-24T00:38:22Z",
+ "generado": "2026-12-26T02:23:02+00:00",
+ "desde": "2026-12-24T02:23:01Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "metropolitana de santiago": {
-   "comuna": "Metropolitana de Santiago",
-   "region": "Metropolitana de Santiago",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "xBVLtS6GDWY",
-     "url": "https://www.youtube.com/watch?v=xBVLtS6GDWY",
-     "titulo": "Servicio de Palabra en vivo | Tabernáculo La Voz de Dios | Viernes 25.12.2026",
-     "canal": "Tabernáculo La Voz De Dios",
-     "publicado": "2026-12-24T01:06:30Z",
-     "live": true,
-     "score": -2.0,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "nCEwR7D4GL0",
-     "url": "https://www.youtube.com/watch?v=nCEwR7D4GL0",
-     "titulo": "SantiagoCam — Cámara en vivo en Santiago | Temblores en Chile | Quake Cam · Monitor sísmico",
-     "canal": "SantiagoCam",
-     "publicado": "2026-12-25T09:24:31Z",
-     "live": true,
-     "score": -3.27,
-     "verificado": false,
-     "embeddable": false
-    }
-   ]
-  },
   "coquimbo": {
    "comuna": "Coquimbo",
    "region": "Coquimbo",
    "alerta": "ROJA",
    "videos": [
-    {
-     "id": "jphrl4XOKmk",
-     "url": "https://www.youtube.com/watch?v=jphrl4XOKmk",
-     "titulo": "DESPACHOS BOMBEROS DE CHILE en vivo ( Solo Audio )",
-     "canal": "🚒 Kako Mena 132 🚒",
-     "publicado": "2026-12-25T21:16:33Z",
-     "live": true,
-     "score": 4.72,
-     "verificado": false,
-     "embeddable": true
-    },
     {
      "id": "NrBYYNV-_Nc",
      "url": "https://www.youtube.com/watch?v=NrBYYNV-_Nc",
@@ -55,7 +15,7 @@
      "canal": "La Serena Drone",
      "publicado": "2026-12-25T00:44:13Z",
      "live": true,
-     "score": -3.99,
+     "score": -4.14,
      "verificado": false,
      "embeddable": true
     }

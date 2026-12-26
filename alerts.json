@@ -1,13 +1,66 @@
 {
- "generado": "2026-12-26T00:38:17+00:00",
+ "generado": "2026-12-26T02:23:00+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 15,
+ "total_vigentes": 13,
  "alertas": [
+  {
+   "id": "e2afb05b36bc",
+   "nivel": "ATP",
+   "tipo": "activación de quebradas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales",
+   "descripcion": "De acuerdo con la información proporcionada por el Centro Meteorológico Marítimo Regional de Valparaíso de la Armada de Chile, se mantiene vigente el siguiente alertamiento por marejadas anormales: Alertamiento Cobertura Vigencia Aviso N°52 Entre Arica y el Golfo de Arauco, incluido el Archipiélago Juan Fernández. Hasta el 27 de diciembre Al momento, las Direcciones Regionales de SENAPRED reportan las siguientes novedades asociadas a este evento: Región Sector Novedades Tarapacá Localidad de Pisagua ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Quebradura de ventanas en restaurante. ·&nbsp;&nbsp;&nbsp;&nbsp",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T23:03:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota",
+    "Tarapacá",
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Libertador General Bernardo O'Higgins",
+    "Maule",
+    "Ñuble",
+    "Biobío"
+   ]
+  },
+  {
+   "id": "0753c9de5ae5",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-3 Viento normal a moderado en cordillera. 23-12 25-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Informe de Amenaza Meteorológica de la DMC, las condiciones estimadas entre hoy viernes 25 y el domingo 27 de diciembre son las siguientes: •&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T22:35:03.033-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "c6c51c8856c8",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Roja para la comuna de Renca por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de Renca, se informa el siguiente detalle: Nombre del incendio Cerro Colorado Superficie 4.7 hectáreas Estado Controlado Recursos Cuerpo de Bomberos de Santiago, Quinta Normal y Ñuñoa 3 brigadas, 2 aeronaves, 1 aljibe y 1 skidder CONAF Carabineros Personal municipal Observaciones No se reportan afectaciones en personas En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Roja para la",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-25T21:38:40.4040-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "c3a0c6aafcfe",
    "nivel": "ATP",
@@ -33,20 +86,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-25T19:22:15.1515-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "8bdd6502f80a",
-   "nivel": "ROJA",
-   "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Roja para la comuna de Renca por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf ,respecto al incendio forestal en la comuna de Renca se informa el siguiente detalle: Nombre del incendio Cerro Colorado Superficie 3 (ha) Estado En combate Recursos Bomberos de Santiago, Quinta Normal y Ñuñoa; 3 brigadas y 1 técnico de Conaf; 1 aeronave y 1 aljibe. Observaciones Incendio se encuentra cercano a sectores poblados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regi",
-   "region": "Metropolitana de Santiago",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T19:01:28.2828-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -135,22 +174,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "52c9970c1de7",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera. 24-12 29-12 Abrir aquí Aviso A712-1 Precipitaciones normales a moderadas en sectores de precordillera y cordillera. 25-12 27-12 Abrir aquí Adicionalmente, conforme a lo indicado en el alertamiento vigente y en el Inf",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T16:39:18.1818-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "1e723fceb918",
@@ -362,45 +385,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-21T16:31:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "09925a3c2537",
-   "nivel": "ATP",
-   "tipo": "marejadas",
-   "titulo": "Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales",
-   "descripcion": "El Centro Meteorológico Marítimo Regional de Valparaíso, dependiente de la Gobernación Marítima de Valparaíso , mediante su Aviso N° 54 informa que debido al paso de un sistema frontal en el hemisferio norte se esperan marejadas con dirección noroeste entre Arica y el Golfo de Arauco, incluyendo el Archipiélago Juan Fernández, según el siguiente detalle: Archipiélago Juan Fernández&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : miércoles 23 de diciembre (AM). Arica hasta Golfo de Arauco &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-21T12:35:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Antofagasta",
-    "Atacama",
-    "Coquimbo",
-    "Valparaíso",
-    "Libertador General Bernardo O'Higgins",
-    "Maule",
-    "Biobío",
-    "Arica y Parinacota",
-    "Parinacota",
-    "Ñuble"
-   ]
-  },
-  {
-   "id": "3b192ae700b2",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A699-1 Viento normal a moderado en cordillera de la región. 20-12 21-12 Abrir aquí Cabe señalar que la DMC ha cancelado el Aviso Meteorológico A696/2026, que pronosticaba probables tormentas eléctricas, asociadas a chubascos aislados, debido al debilitamiento de las condiciones meteorológicas que lo originaron. En consideración a estos antecedentes, la Dirección",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-20T17:57:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
    "origen": "senapred_web",
    "regiones_extra": []
   },
