@@ -1,13 +1,41 @@
 {
- "generado": "2026-12-25T22:11:53+00:00",
+ "generado": "2026-12-26T00:38:17+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 17,
+ "total_vigentes": 15,
  "alertas": [
+  {
+   "id": "c3a0c6aafcfe",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fueron cancelados los siguientes alertamientos meteorológicos para la Región de La Araucanía, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A700-3 Precipitaciones normales a moderadas en precordillera de la región. Aviso A720 Probables tormentas eléctricas en valle de la región. En consideración a estos antecedentes, la Dirección Regional del SENAPRED La Araucanía cancela la Alerta Temprana Preventiva Regional por evento meteorológico , la cua",
+   "region": "La Araucanía",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-25T19:55:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "f7bfb1e45d8c",
+   "nivel": "ATP",
+   "tipo": "aluvión",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 28-12 Abrir aquí Por su parte, el Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (flujos de detritos) y de",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-25T19:22:15.1515-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "8bdd6502f80a",
    "nivel": "ROJA",
@@ -153,20 +181,6 @@
    "regiones_extra": []
   },
   {
-   "id": "8afc2b82ae91",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la región de La Araucanía por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de La Araucanía: Alertamiento Pronóstico Inicio Fin Enlace Aviso A700-3 Precipitaciones normales a moderadas en precordillera de la región. 23-12 25-12 Abrir aquí Aviso A720 Probables tormentas eléctricas en valle de la región. 25-12 25-12 Abrir aquí Asimismo, el Centro Zonal de Meteorología Marina de Talcahuano mediante el Aviso Especial N° 25/PTM, indica la probabilidad de ocurrencia de nubes convectivas asociadas a trom",
-   "region": "La Araucanía",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T12:36:12.1212-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-evento-meteorologico-2026-12-20-15-37-05",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "41c1bba8d304",
    "nivel": "AMARILLA",
    "tipo": "activación de quebradas",
@@ -234,20 +248,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-24T19:41:03.033-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "868a1dbd68f6",
-   "nivel": "ATP",
-   "tipo": "aluvión",
-   "titulo": "Monitoreo Alerta Temprana Preventiva por tormentas eléctricas para la provincia de El Loa y las comunas de Antofagasta y Taltal",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-1 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 27-12 Abrir aquí El Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (flujos de detritos) y derrumbes (desli",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-24T14:19:36.3636-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -456,7 +456,7 @@
    "descripcion": "#SENAPREDInforma\n¡ATENCIÓN! Por incendio forestal SENAPRED solicita evacuar Población 28 de Marzo, comuna de #LaCruz, Región de Valparaíso.\nPara reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. \nDurante la evacuación, no olvides considerar a tu mascota y sus necesidades. Más información en: https://www.senapred.cl/dimension-animal/",
    "region": "Valparaíso",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-19T00:08:29+00:00",
    "url": "https://t.me/SenapredChile/1715",
    "origen": "telegram",
@@ -1302,22 +1302,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "2ae38785590b",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , fue cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A638 Probables tormentas eléctricas en zona de cordillera, preferentemente durante la tarde-noche con precipitaciones aisladas. En consideración a este antecedente y en coordinación con la Delegación Presidencial Regional de Arica y Parinacota, la Dirección Regional del SENAPRED cancela la Alerta Temprana P",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-25T21:12:07.077-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-11-22-13-22-34",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "57b697f77469",

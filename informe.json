@@ -1,24 +1,24 @@
 {
- "generado": "2026-12-25T20:39:10+00:00",
+ "generado": "2026-12-26T00:38:24+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "15-12-2026",
-  "hasta": "25-12-2026"
+  "desde": "16-12-2026",
+  "hasta": "26-12-2026"
  },
  "totales": {
-  "alertas": 97,
+  "alertas": 99,
   "sae": 2,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
-   "ROJA": 27,
-   "ATP": 60,
-   "AMARILLA": 10
+   "ATP": 62,
+   "AMARILLA": 10,
+   "ROJA": 27
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    43
+    44
    ],
    [
     "evento meteorológico",
@@ -26,14 +26,14 @@
    ],
    [
     "incendio forestal",
-    6
-   ],
-   [
-    "desborde",
-    4
+    7
    ],
    [
     "remoción en masa",
+    3
+   ],
+   [
+    "desborde",
     3
    ],
    [
@@ -45,22 +45,13 @@
     2
    ],
    [
-    "nevadas",
-    1
+    "viento",
+    2
    ]
   ]
  },
  "tipos_detalle": {
   "tormentas eléctricas": [
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "15-12",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
-   },
    {
     "lugar": "Región de Los Ríos",
     "region": "Los Ríos",
@@ -78,6 +69,15 @@
     "ts": "16-12",
     "comuna_link": "",
     "region_link": "la araucania"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "17-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -237,31 +237,20 @@
     "region_link": "valparaiso"
    },
    {
+    "lugar": "Región de Metropolitana de Santiago",
+    "region": "Metropolitana de Santiago",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "metropolitana de santiago"
+   },
+   {
     "lugar": "Región de Coquimbo",
     "region": "Coquimbo",
     "nivel": "ATP",
     "sae": false,
     "ts": "16-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Metropolitana de Santiago",
-    "region": "Metropolitana de Santiago",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "metropolitana de santiago"
-   }
-  ],
-  "desborde": [
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "15-12",
     "comuna_link": "",
     "region_link": "coquimbo"
    }
@@ -293,6 +282,17 @@
     "ts": "25-12",
     "comuna_link": "",
     "region_link": "tarapaca"
+   }
+  ],
+  "desborde": [
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "16-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
    }
   ],
   "crecida de río": [
@@ -335,35 +335,37 @@
     "region_link": "tarapaca"
    }
   ],
-  "nevadas": [
+  "viento": [
    {
-    "lugar": "Región de Ñuble",
-    "region": "Ñuble",
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
     "nivel": "ATP",
     "sae": false,
-    "ts": "18-12",
+    "ts": "24-12",
     "comuna_link": "",
-    "region_link": "nuble"
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Magallanes y de la Antártica Chilena",
+    "region": "Magallanes y de la Antártica Chilena",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "magallanes y de la antartica chilena"
    }
   ]
  },
  "vigentes": {
   "ROJA": 2,
   "AMARILLA": 2,
-  "ATP": 14,
+  "ATP": 11,
   "regiones_roja": [
    "Coquimbo",
-   "Valparaíso"
+   "Metropolitana de Santiago"
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-15",
-   "ROJA": 1,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-16",
    "ROJA": 1,
@@ -429,46 +431,13 @@
   },
   {
    "fecha": "2026-12-25",
-   "ROJA": 2,
+   "ROJA": 3,
    "AMARILLA": 1,
-   "ATP": 8,
+   "ATP": 11,
    "sae": 1
   }
  ],
  "escalamientos": [
-  {
-   "lugar": "Región de Coquimbo",
-   "region": "Coquimbo",
-   "sae": false,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ROJA",
-     "ts": "16-12 19:45",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "18-12 13:00",
-     "estado": "CANCELADA"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "18-12 16:01",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ATP",
-     "ts": "23-12 19:45",
-     "estado": "CANCELADA"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "25-12 14:55",
-     "estado": "VIGENTE"
-    }
-   ]
-  },
   {
    "lugar": "Región de Antofagasta",
    "region": "Antofagasta",
@@ -498,6 +467,39 @@
     {
      "nivel": "AMARILLA",
      "ts": "25-12 06:51",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
+   "lugar": "Región de Coquimbo",
+   "region": "Coquimbo",
+   "sae": false,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ROJA",
+     "ts": "16-12 19:45",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "18-12 13:00",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "18-12 16:01",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "23-12 19:45",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "25-12 14:55",
      "estado": "VIGENTE"
     }
    ]
@@ -592,6 +594,24 @@
    ]
   },
   {
+   "lugar": "Región de Metropolitana de Santiago",
+   "region": "Metropolitana de Santiago",
+   "sae": false,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "25-12 17:33",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "25-12 19:01",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
    "lugar": "Región de Tarapacá",
    "region": "Tarapacá",
    "sae": false,
@@ -621,6 +641,42 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "25-12 19:01",
+   "nivel": "ROJA",
+   "lugar": "Región de Metropolitana de Santiago",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
+  },
+  {
+   "ts": "25-12 18:51",
+   "nivel": "ATP",
+   "lugar": "Región de Los Ríos",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58"
+  },
+  {
+   "ts": "25-12 17:56",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07"
+  },
+  {
+   "ts": "25-12 17:53",
+   "nivel": "ATP",
+   "lugar": "Región de Aysén del General Carlos Ibáñez del Campo",
+   "tipo": "tormentas eléctricas",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-coyhaique-y-aysen-por-evento-meteorologico-2026-12-20-17-34-15"
+  },
   {
    "ts": "25-12 17:33",
    "nivel": "ATP",
@@ -710,42 +766,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
-  },
-  {
-   "ts": "25-12 00:59",
-   "nivel": "ATP",
-   "lugar": "Región de Tarapacá",
-   "tipo": "remoción en masa",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
-  },
-  {
-   "ts": "24-12 19:57",
-   "nivel": "ATP",
-   "lugar": "Región de Atacama",
-   "tipo": "viento",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
-  },
-  {
-   "ts": "24-12 18:58",
-   "nivel": "ROJA",
-   "lugar": "Región de Antofagasta",
-   "tipo": "remoción en masa",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
-  },
-  {
-   "ts": "24-12 16:12",
-   "nivel": "ATP",
-   "lugar": "Región de Magallanes y de la Antártica Chilena",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
