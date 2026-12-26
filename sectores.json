@@ -1,5 +1,17 @@
 {
- "generado": "2026-12-26T18:43:15+00:00",
+ "generado": "2026-12-26T22:28:56+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
- "sectores": []
+ "sectores": [
+  {
+   "nombre": "rio Rural",
+   "lat": -41.43198,
+   "lon": -72.81531,
+   "nivel": "AMARILLA",
+   "tipo": "corte de suministro - agua",
+   "sae": false,
+   "lugar": "Los Lagos",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
+   "ts": "2026-12-26T16:11"
+  }
+ ]
 }

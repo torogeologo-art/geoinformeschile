@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T19:44:05+00:00",
+ "generado": "2026-12-26T22:28:52+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,48 @@
  },
  "total_vigentes": 17,
  "alertas": [
+  {
+   "id": "cb7d82e05f6d",
+   "nivel": "ROJA",
+   "tipo": "incendio forestal",
+   "titulo": "Se declara Alerta Roja para la comuna de Navidad por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Navidad se informa el siguiente detalle: Nombre del incendio Matanzas Superficie 0.01 (ha) Estado En combate Recursos 1 brigada de Conaf; 4 aeronaves. Observaciones Incendio se encuentra cercano a sectores poblados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Navidad por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ame",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T19:09:30.3030-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-navidad-por-incendio-forestal-2026-12-26-19-10-41",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "5b70ba891d62",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-2 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 1 a 20 mm). 26-12 28-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 24-12 29-12 Abrir aquí Asimismo, el Se",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T18:08:53.5353-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "dfb69c46c63f",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-2 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 2 a 15 mm). 27-12 27-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 24-12 28-12 Abrir aquí Por su parte",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-26T17:55:42.4242-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "2a9976f41ae9",
    "nivel": "ATP",
@@ -63,20 +105,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-26T14:56:20.2020-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-amenaza-de-incendios-forestales-2026-12-26-14-58-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "9d7c229f656a",
-   "nivel": "ROJA",
-   "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Roja para la comuna de Marchigüe por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Marchigüe se informa el siguiente detalle: Nombre del incendio Cancha Los Olivos Superficie 0.01 (ha) Estado En combate Recursos Bomberos de Marchigüe ; 2 brigadas y 1 técnico de Conaf; 1 helicóptero de Conaf, 1 aljibes y 1 skidder de Conaf. Observaciones Incendio se encuentra cercano a sectores poblados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la Comuna de Marchigüe",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-26T14:44:19.1919-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -234,20 +262,6 @@
    "regiones_extra": []
   },
   {
-   "id": "f7bfb1e45d8c",
-   "nivel": "ATP",
-   "tipo": "aluvión",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 21-12 28-12 Abrir aquí Por su parte, el Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por peligro de remoción en masa, indica que la posibilidad de ocurrencia de aluviones (flujos de detritos) y de",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T19:22:15.1515-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "b37e2a053fef",
    "nivel": "ATP",
    "tipo": "tormentas eléctricas",
@@ -258,20 +272,6 @@
    "estado": "CANCELADA",
    "ts": "2026-12-25T18:51:57.5757-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-meteorologico-2026-12-20-17-39-58",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "b75b5533e200",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal  por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-1 Precipitaciones normales a moderadas en precordillera y cordillera. 25-12 27-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas preferentemente durante la tarde-noche, con precipitaciones aisladas en precordillera y cordillera. 24-12 29-12 Abrir aquí Asimismo, el Servicio Nacional de Geología y Minería (SERNAGEOMIN), mediante su Minuta Técnica por p",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T18:46:09.099-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
