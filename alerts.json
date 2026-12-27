@@ -1,13 +1,55 @@
 {
- "generado": "2026-12-27T09:28:52+00:00",
+ "generado": "2026-12-27T15:41:43+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 15,
+ "total_vigentes": 14,
  "alertas": [
+  {
+   "id": "85a737ff42fa",
+   "nivel": "AMARILLA",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Amarilla para la Comuna de Litueche por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED,&nbsp; respecto al incendio forestal en la&nbsp; comuna de Litueche, se informa el siguiente detalle: Nombre del incendio Carrizalillo Estado Controlado Superficie 50 (ha) Recursos 1 compañía de bomberos de Litueche, 4 brigadas CONAF, 1 Técnico CONAF,2 helicópteros, 2 ALJIBES y 2 Maquinaria Skider. De acuerdo a información técnica proporcionada por CONAF, controlado se mantiene incendio forestal Carrizalillo el que afecta 50 hectáreas de pino, pastizal, matorral y eucalipto. En consideración a estos antecedentes y",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-27T11:24:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "5d7d9526014e",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las Comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Enlace Aviso A721 Viento normal a moderado en litoral de la región. Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED O´Higgins cancela la Alerta Temprana Preventiva por evento meteorológico para las Comunas de Navidad, Litueche, La Estrella, Pichilemu, Marchigue y Paredones, que se mantuvo vigente desde del 19 de diciembre de 2026.",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-27T09:45:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "371c52838556",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se cancela Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región del Maule: Alertamiento Pronóstico Enlace Aviso A721 Viento normal a moderado en litoral de la región. Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Maule cancela la Alerta Temprana Preventiva Regional por evento meteorológico , que se mantuvo vigente desde el 22 de diciembre de 2026.",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2026-12-27T08:27:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "dacaf76040e9",
    "nivel": "ATP",
@@ -118,20 +160,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "0e8a545f460a",
-   "nivel": "AMARILLA",
-   "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf , respecto al incendio forestal en la comuna de Litueche se informa el siguiente detalle: Nombre del incendio Carrizalillo (Antes Ranquilco) Superficie 0.01 (ha) Estado En combate Recursos Bomberos de Litueche ; 3 brigadas y 1 técnico de Conaf; 2 aeronaves de Conaf, 1 aljibe y 1 skidder. Observaciones Incendio se encuentra cercano a sectores poblados. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Amarilla para la comuna de Litue",
-   "region": "Libertador General Bernardo O'Higgins",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-26T15:48:51.5151-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "2f0b275b2b52",

@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-27T09:28:53+00:00",
- "desde": "2026-12-25T09:28:53Z",
+ "generado": "2026-12-27T15:41:48+00:00",
+ "desde": "2026-12-25T15:41:48Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -9,13 +9,35 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "685F_uwG7DI",
-     "url": "https://www.youtube.com/watch?v=685F_uwG7DI",
-     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 5.1 Chile (Chañaral) y M 5.5 Indonesia | Sismógrafos",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2026-12-27T01:01:57Z",
+     "id": "u5BwswPiFOM",
+     "url": "https://www.youtube.com/watch?v=u5BwswPiFOM",
+     "titulo": "🔴 En vivo | Reunión Especial de Gratitud | FCC | 27 dic 2026 (1)",
+     "canal": "Fraternidad Cristiana Carismática",
+     "publicado": "2026-12-27T14:36:36Z",
      "live": true,
-     "score": 4.3,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "_1xr6HTy5D0",
+     "url": "https://www.youtube.com/watch?v=_1xr6HTy5D0",
+     "titulo": "🔴 En vivo | Reunión Especial de Gratitud | FCC | 27 dic 2026 (1)",
+     "canal": "fratercctv",
+     "publicado": "2026-12-27T14:36:37Z",
+     "live": true,
+     "score": 7.91,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "j4cqww39JR0",
+     "url": "https://www.youtube.com/watch?v=j4cqww39JR0",
+     "titulo": "Transmisión en vivo de iglesia filadelfia coquimbo",
+     "canal": "iglesia filadelfia coquimbo",
+     "publicado": "2026-12-27T14:01:46Z",
+     "live": true,
+     "score": 7.86,
      "verificado": false,
      "embeddable": true
     }
