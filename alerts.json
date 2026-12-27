@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T20:08:25+00:00",
+ "generado": "2026-12-27T21:04:12+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 15,
  "alertas": [
+  {
+   "id": "a51870337154",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-3 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 2 a 15 mm). 27-12 27-12 Abrir aquí Aviso A695-3 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 27-12 28-12 Abrir aquí Por su parte,",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-27T16:15:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "f808e6f4c327",
    "nivel": "AMARILLA",
@@ -49,20 +63,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-27T14:03:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "a51870337154",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-3 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 2 a 15 mm). 27-12 27-12 Abrir aquí Aviso A695-3 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 27-12 28-12 Abrir aquí Por su parte,",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-27T13:26:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
    "origen": "senapred_web",
    "regiones_extra": []
   },
