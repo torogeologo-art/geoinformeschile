@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T21:04:12+00:00",
+ "generado": "2026-12-27T23:58:15+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,22 @@
  },
  "total_vigentes": 15,
  "alertas": [
+  {
+   "id": "729942b54bea",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA215 Viento normal a moderado en pampa patagónica sur (101 a 120 km/h). 27-12 27-12 Abrir aquí Aviso A716-1 Precipitaciones normales a moderadas en cordillera austral norte, cordillera austral sur y pampa patagónica norte (15 a 44 mm). 27-12 28-12 Abrir aquí Aviso A717 Viento normal a moderado en cordillera austral norte, cordillera austral sur, insular centra",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-27T18:41:00.000-03:00",
+   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "a51870337154",
    "nivel": "ATP",
@@ -35,22 +51,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "729942b54bea",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA215 Viento normal a moderado en pampa patagónica sur (101 a 120 km/h). 27-12 27-12 Abrir aquí Aviso A717 Viento normal a moderado en cordillera austral norte, cordillera austral sur, insular central, pampa patagónica norte y pampa patagónica sur (50 a 100 km/h). 26-12 28-12 Abrir aquí Aviso A716-1 Precipitaciones normales a moderadas en cordillera austral nor",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-27T14:10:00.000-03:00",
-   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "b345118fba9e",

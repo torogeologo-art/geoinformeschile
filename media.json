@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-27T21:04:14+00:00",
- "desde": "2026-12-25T21:04:13Z",
+ "generado": "2026-12-27T23:58:21+00:00",
+ "desde": "2026-12-25T23:58:20Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "tI5AysRoXcw",
+     "url": "https://www.youtube.com/watch?v=tI5AysRoXcw",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-12-27T22:04:16Z",
+     "live": true,
+     "score": 7.84,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "WA7Smcgi9KQ",
+     "url": "https://www.youtube.com/watch?v=WA7Smcgi9KQ",
+     "titulo": "BOMBEROS DE CHILE en vivo ( Solo Audio ) , Despachos 2026",
+     "canal": "🚒 Kako Mena 132 🚒",
+     "publicado": "2026-12-27T03:45:03Z",
+     "live": true,
+     "score": 3.31,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }
