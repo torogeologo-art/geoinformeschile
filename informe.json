@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-27T01:51:54+00:00",
+ "generado": "2026-12-27T08:34:11+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "17-12-2026",
   "hasta": "27-12-2026"
  },
  "totales": {
-  "alertas": 108,
+  "alertas": 110,
   "sae": 2,
   "comunas": 0,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 70,
+   "ATP": 71,
    "ROJA": 27,
-   "AMARILLA": 11
+   "AMARILLA": 12
   },
   "por_tipo": [
    [
@@ -22,7 +22,7 @@
    ],
    [
     "evento meteorológico",
-    31
+    32
    ],
    [
     "incendio forestal",
@@ -386,7 +386,7 @@
  "vigentes": {
   "ROJA": 1,
   "AMARILLA": 3,
-  "ATP": 10,
+  "ATP": 11,
   "regiones_roja": [
    "Coquimbo"
   ]
@@ -460,6 +460,13 @@
    "ROJA": 1,
    "AMARILLA": 3,
    "ATP": 10,
+   "sae": 0
+  },
+  {
+   "fecha": "2026-12-27",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 1,
    "sae": 0
   }
  ],
@@ -696,6 +703,24 @@
  ],
  "cronologia": [
   {
+   "ts": "27-12 02:57",
+   "nivel": "ATP",
+   "lugar": "Región de Tarapacá",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
+  },
+  {
+   "ts": "27-12 02:02",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Los Lagos",
+   "tipo": "corte de suministro - agua",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07"
+  },
+  {
    "ts": "26-12 21:46",
    "nivel": "AMARILLA",
    "lugar": "Región de Antofagasta",
@@ -802,24 +827,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
-  },
-  {
-   "ts": "26-12 08:40",
-   "nivel": "ATP",
-   "lugar": "Región de Maule",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-22-14-17-56"
-  },
-  {
-   "ts": "26-12 08:08",
-   "nivel": "ATP",
-   "lugar": "Región de Biobío",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-21-14-11-18"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

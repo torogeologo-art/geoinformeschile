@@ -1,13 +1,41 @@
 {
- "generado": "2026-12-27T02:36:51+00:00",
+ "generado": "2026-12-27T08:34:04+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 14,
+ "total_vigentes": 15,
  "alertas": [
+  {
+   "id": "dacaf76040e9",
+   "nivel": "ATP",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Tarapacá, en relación con evento meteorológico que se desarrolla entre la región, se reportan las siguientes novedades: Comuna Ruta Observación Pozo Almonte Ruta A-639 Localidad de Parca se encuentra aislada, por interrupción en el acceso en el kilómetro 20. Ruta A-653 Interrupción entre los kilómetro 53 al 56, acceso a Mamiña. Ruta A-629 Localidad de Macaya se encuentra aislada, por interrupción en el acceso en el kilómetro 6. Ruta A-855 Localidad de Huatacondo presenta un interrupción de conectividad en el acc",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-27T02:57:05.055-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "8ea53f61d68e",
+   "nivel": "AMARILLA",
+   "tipo": "corte de suministro - agua",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Los Lagos, indica que la Dirección de Obras Hidráulicas (DOH), mediante su informe de emergencia “Servicio Sanitario Rural de Senda Sur, Senda Central y Cruce La Vara”, informa que, 6.688 personas correspondientes a 1.672 arranques domiciliarios, se mantienen afectadas por una interrupción en el suministro de agua potable, ocurrido desde el 23 de diciembre del 2026, producto de una falla en el Servicio Sanitario Rural (SSR) La Vara en la comuna de Puerto Montt. Cabe mencionar que, el SSR presenta una emergencia",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-27T02:02:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "7a978510629e",
    "nivel": "ROJA",
@@ -37,18 +65,29 @@
    "regiones_extra": []
   },
   {
-   "id": "5b70ba891d62",
+   "id": "96e9fa43f40c",
    "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-2 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 1 a 20 mm). 26-12 28-12 Abrir aquí Aviso A695-2 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 24-12 29-12 Abrir aquí Asimismo, el Ser",
+   "tipo": "marejadas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas del borde costero entre las regiones de Arica y Parinacota y Biobío, incluida la comuna de Juan Fernández en la Región de Valparaíso, por marejadas anormales",
+   "descripcion": "De acuerdo con la información proporcionada por el Centro Meteorológico Marítimo Regional de Valparaíso de la Armada de Chile , se mantiene vigente el siguiente alertamiento por marejadas anormales: Alertamiento Cobertura Vigencia Aviso N°52 Entre Arica y el Golfo de Arauco, incluido el Archipiélago Juan Fernández. Hasta el 27 de diciembre Al momento, las Direcciones Regionales de SENAPRED reportan que se mantienen las siguientes novedades asociadas a este evento: Región Sector Novedades Tarapacá Localidad de Pisagua ·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Anegamiento sector costanera (Avenida Arturo",
    "region": "Tarapacá",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-26T21:05:55.5555-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "ts": "2026-12-26T19:32:20.2020-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39",
    "origen": "senapred_web",
-   "regiones_extra": []
+   "regiones_extra": [
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Libertador General Bernardo O'Higgins",
+    "Maule",
+    "Biobío",
+    "Arica y Parinacota",
+    "Parinacota",
+    "Ñuble"
+   ]
   },
   {
    "id": "dfb69c46c63f",
@@ -79,20 +118,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "008fc3ec752d",
-   "nivel": "AMARILLA",
-   "tipo": "corte de suministro - agua",
-   "titulo": "Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
-   "descripcion": "De acuerdo con la información proporcionada por La Dirección de Obras Hidráulicas (DGA) , mediante su informe de emergencia “Servicio Sanitario Rural de Senda Sur, Senda Central y Cruce La Vara”, emitido el 24 de diciembre. En donde se informa que, 8.680 personas se mantienen afectadas por una interrupción en el suministro de agua potable, ocurrido desde el 23 de diciembre del 2026, producto de una falla en el Servicio Sanitario Rural (SSR) La Vara en la comuna de Puerto Montt, debido a una falla mayor en la bomba de impulsión de la planta. Producto de lo anterior, la bomba debe ser remplazada",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-26T16:11:58.5858-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "0e8a545f460a",
