@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-28T01:10:38+00:00",
+ "generado": "2026-12-28T05:59:13+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 15,
+ "total_vigentes": 16,
  "alertas": [
+  {
+   "id": "461636bf36ea",
+   "nivel": "AMARILLA",
+   "tipo": "remoción en masa",
+   "titulo": "Se declara Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Antofagasta , debido a las precipitaciones que se registran en el sector de la cordillera de la costa de la comuna de Tocopilla, se ha generado la activación de la Quebrada El Limón, ubicada aproximadamente a 2 kilómetros de los sectores Tres Marías y Pacífico Norte, además de la activación de quebradas aledañas. Producto de lo anterior, se han registrado remociones en masa, interrumpiendo el tránsito vehicular en la Ruta 1, a la altura del kilómetro 190, encontrándose la vía inhabilitada para todo tipo de vehíc",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T01:56:25.2525-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-28-01-58-07",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "729942b54bea",
    "nivel": "ATP",
