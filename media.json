@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-28T16:20:25+00:00",
- "desde": "2026-12-26T16:20:24Z",
+ "generado": "2026-12-28T19:12:28+00:00",
+ "desde": "2026-12-26T19:12:27Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "po_FaOgDIWw",
+     "url": "https://www.youtube.com/watch?v=po_FaOgDIWw",
+     "titulo": "TRIUNFO PIRATA | REACT ESTRENO | COQUIMBO. U vs O&#39;HIGGINS | COPA DE LA LIGA",
+     "canal": "FRED REACT ",
+     "publicado": "2026-12-27T22:19:48Z",
+     "live": true,
+     "score": 6.26,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }

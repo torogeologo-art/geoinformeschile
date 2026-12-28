@@ -1,13 +1,85 @@
 {
- "generado": "2026-12-28T16:20:19+00:00",
+ "generado": "2026-12-28T19:12:27+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 15,
+ "total_vigentes": 16,
  "alertas": [
+  {
+   "id": "804ba3cd3526",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-4 Precipitaciones normales a moderadas en cordillera de la costa, pampa, precordillera Alto Loa y precordillera salar (entre 1 a 15 mm). 28-12 29-12 Abrir Aquí Aviso A695-4 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas en cordillera de la costa, pampa, precordillera occidental, precordillera Alto Loa,",
+   "region": "Antofagasta",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T16:00:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "0e7aa6e2508c",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Valparaíso: Alertamiento Pronóstico Inicio Fin Enlace Alertas AA217 Evento de altas temperaturas extremas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. 30-12 31-12 Abrir Aquí Aviso A715-6 Altas temperaturas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. 27-12 31-12 Abrir Aquí En consideración a estos antecedentes, la Direcc",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T14:44:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "f94546ae4895",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-4 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera de la región. 27-12 29-12 Abrir aquí Aviso A712-4 Precipitaciones normales a moderadas en sectores de precordillera y cordillera de la región. 27-12 28-12 Abrir aquí Por su parte, el Servicio Nacional de Geología y Mi",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T14:31:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "9cacaaa7dc37",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo, tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se reportan las siguientes novedades: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Vicuña Ruta 41-CH kilómetro 138,9: Tránsito suspendido debido a socavamiento y daños en la calzada. Ruta 41-CH kilómetro 136,5: Tránsito interrumpido en ambas calzadas por aumento de caudal, 4 funcionarios de Carabineros de la Tenencia Junta del Toro permanecen aislados, cuentan con las condicion",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T14:21:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "d5d4e1104a48",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Amarilla para la Región de O’Higgins por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de O’Higgins: Alertamiento Pronóstico Inicio Fin Enlace Aviso A715-5 Evento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región. 30-12 31-12 Abrir Aquí Aviso A715-6 Altas temperaturas en zonas de litoral, cordillera de la costa, valle y precordillera de la región. 28-12 01-01 Abrir Aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED O’Higgins declara Alerta",
+   "region": "Libertador General Bernardo O'Higgins",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-28T14:01:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-ohiggins-por-calor-intenso-2026-12-28-14-04-13",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "a02e37ad1ffd",
    "nivel": "ATP",
@@ -31,22 +103,6 @@
     "Arica y Parinacota",
     "Parinacota",
     "Ñuble"
-   ]
-  },
-  {
-   "id": "f94546ae4895",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A695-3 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera de la región. 27-12 29-12 Abrir aquí Aviso A712-3 Precipitaciones normales a moderadas en sectores de precordillera y cordillera de la región. 27-12 28-12 Abrir aquí Asimismo, se ha cancelado la Alerta meteorológica A",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-28T07:28:33.3333-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
    ]
   },
   {
@@ -78,34 +134,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "a51870337154",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Provincia de El Loa y las comunas de Antofagasta, Taltal, Sierra Gorda y María Elena por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Antofagasta: Alertamiento Pronóstico Inicio Fin Enlace Aviso A712-3 Precipitaciones normales a moderadas en precordillera occidental, precordillera alto loa, precordillera salar y cordillera de la región (entre 2 a 15 mm). 27-12 27-12 Abrir aquí Aviso A695-3 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en cordillera de la región. 27-12 28-12 Abrir aquí Por su parte,",
-   "region": "Antofagasta",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-27T16:15:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-18-17-17-53",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "f808e6f4c327",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Valparaíso: Alertamiento Pronóstico Inicio Fin Enlace Aviso A715-5 Evento de altas temperaturas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. 27-12 31-12 Abrir Aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Valparaíso declara Alerta Amarilla por calor intenso para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo, vigen",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-27T15:22:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "b345118fba9e",
@@ -386,20 +414,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-25T17:33:10.1010-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "432d6f8a1254",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para las comunas de Paihuano, Vicuña, Ovalle, Illapel, Salamanca, Monte Patria y Río Hurtado por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Coquimbo , tras los trabajos realizados por los equipos municipales y de emergencia en diversos sectores de la región, se informa que se mantienen las siguientes situaciones reportadas: COMUNA AFECTACIÓN A PERSONAS - DAÑO A VIVIENDAS Y/O ESTRUCTURAS Salamanca Debido al aumento del Rio Choapa, se registran daños en el Puente Fiscal generándose un desnivel, permaneciendo habilitado únicamente para tránsito peatonal con precaución y medidas de seguridad. Continúan los trabajos en los sectores de Cuncumén, Puente Co",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-25T14:55:02.022-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
    "origen": "senapred_web",
    "regiones_extra": []
   },
