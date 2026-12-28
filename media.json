@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28T05:59:19+00:00",
- "desde": "2026-12-26T05:59:18Z",
+ "generado": "2026-12-28T08:13:00+00:00",
+ "desde": "2026-12-26T08:12:59Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "coquimbo": {
@@ -9,13 +9,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "gJ7rZCktzyY",
+     "url": "https://www.youtube.com/watch?v=gJ7rZCktzyY",
+     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 5.2 Chile (Coquimbo) y M 5.3 Grecia | Sismógrafos",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-28T00:46:48Z",
+     "live": true,
+     "score": 7.38,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "tI5AysRoXcw",
      "url": "https://www.youtube.com/watch?v=tI5AysRoXcw",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-27T22:04:16Z",
      "live": true,
-     "score": 7.34,
+     "score": 7.15,
      "verificado": false,
      "embeddable": true
     }
