@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-29T15:59:59+00:00",
+ "generado": "2026-12-29T17:51:53+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 18,
+ "total_vigentes": 19,
  "alertas": [
+  {
+   "id": "fc5cd16344dc",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se declara Alerta Amarilla para la Región del Maule por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA217-1 Evento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región. 30-12 01-01 Abrir Aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Maule declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. A partir de la declaración de",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-29T13:39:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "884841e019fe",
    "nivel": "ROJA",
