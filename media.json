@@ -1,25 +1,6 @@
 {
- "generado": "2026-12-29T02:29:39+00:00",
- "desde": "2026-12-27T02:29:38Z",
+ "generado": "2026-12-29T07:44:59+00:00",
+ "desde": "2026-12-27T07:44:58Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "3_cG6Wj0pE4",
-     "url": "https://www.youtube.com/watch?v=3_cG6Wj0pE4",
-     "titulo": "Especial azul. Con los Adictos a la Chilean analizamos el año de la #UdeChile #futbolchileno #Chile",
-     "canal": "De Cancha en Cancha CL",
-     "publicado": "2026-12-29T01:02:27Z",
-     "live": true,
-     "score": 4.88,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  }
- }
+ "zonas": {}
 }
