@@ -1,13 +1,27 @@
 {
- "generado": "2026-12-29T22:09:15+00:00",
+ "generado": "2026-12-29T23:17:51+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 19,
+ "total_vigentes": 20,
  "alertas": [
+  {
+   "id": "23cc96abae69",
+   "nivel": "ATP",
+   "tipo": "incendio forestal",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+   "descripcion": "De acuerdo con el análisis técnico proporcionada por la Corporación Nacional Forestal (CONAF), se prevé un aumento de las condiciones de generación y propagación de incendios forestales en la región. En consideración a estos antecedentes, la Dirección Regional de SENAPRED Coquimbo declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. A partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-29T19:02:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "fc5cd16344dc",
    "nivel": "AMARILLA",
