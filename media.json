@@ -1,25 +1,6 @@
 {
- "generado": "2026-12-29T23:17:53+00:00",
- "desde": "2026-12-27T23:17:51Z",
+ "generado": "2026-12-30T02:44:24+00:00",
+ "desde": "2026-12-28T02:44:23Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {
-  "coquimbo": {
-   "comuna": "Coquimbo",
-   "region": "Coquimbo",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "Iwstvdw3DMA",
-     "url": "https://www.youtube.com/watch?v=Iwstvdw3DMA",
-     "titulo": "BOMBEROS DE CHILE transmision en vivo ( Solo Audio ) , Despachos 2026",
-     "canal": "🚒 Kako Mena 132 🚒",
-     "publicado": "2026-12-28T03:08:58Z",
-     "live": true,
-     "score": 2.0,
-     "verificado": false,
-     "embeddable": true
-    }
-   ]
-  }
- }
+ "zonas": {}
 }

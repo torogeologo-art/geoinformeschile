@@ -1,13 +1,73 @@
 {
- "generado": "2026-12-29T23:17:51+00:00",
+ "generado": "2026-12-30T02:44:20+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 20,
+ "total_vigentes": 22,
  "alertas": [
+  {
+   "id": "3cc351c805da",
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "titulo": "🔴 #SENAPREDInforma",
+   "descripcion": "🔴 #SENAPREDInforma\n\n¡ATENCIÓN! \nPor alerta de crecida del Río Chollay, EVITA ribera de río en la Localidad de Chollay, en la comuna de Alto del Carmen, Región de Atacama.\n\n#SENAPRED activó mensajería #SAE Preventiva.\n \nMantente informado a través de los canales oficiales.  Sigue las indicaciones de la autoridad y de los equipos de respuesta.",
+   "region": "Atacama",
+   "comunas": [
+    "Alto del Carmen"
+   ],
+   "estado": "VIGENTE",
+   "ts": "2026-12-30T02:43:01+00:00",
+   "url": "https://t.me/SenapredChile/1721",
+   "origen": "telegram",
+   "sae": true
+  },
+  {
+   "id": "884841e019fe",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreos mantienen los siguientes registros en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 69,2 Río Transito en Angostura Azul 30,1 Río Huasco en Santa Juana Azul 71,3 Asimismo, se prevé que durante los próximos días puedan registrarse nuevos máximos de caudal, dependiendo de la evolución de las temperaturas y de la disponibilidad de nieve en los sectores cordilleranos. En este contexto, se recomienda reforzar el monitoreo de los sectores previament",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-29T21:01:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "821d65d51f36",
+   "nivel": "ATP",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para las comunas de Copiapó y Caldera por crecida",
+   "descripcion": "Conforme al análisis de los antecedentes técnicos proporcionados por la Dirección General de Agua (DGA), sumados a los antecedentes proporcionados por la Dirección Regional del SENAPRED Atacama, producto del evento de Altas Temperaturas extremas registradas en la región de Atacama durante los últimos días se ha favorecido la intensificación del proceso de deshielos en las cabeceras de las cuencas regionales, generando un incremento sostenido de los caudales. Respecto de la cuenca del río Copiapó, según los antecedentes disponibles en la plataforma de monitoreo hidrológico de la DGA, la estació",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-29T20:41:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "e022cdc7745e",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A724 Viento normal a moderado en pampa patagónica sur. 30-12 31-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Pronóstico Especial para el Paso John Gardner del Parque Nacional Torres del Paine, las condiciones estimadas entre el miércoles 30 y el jueves 31 de diciembre son las siguientes: •&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-29T20:03:00.000-03:00",
+   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "23cc96abae69",
    "nivel": "ATP",
@@ -33,20 +93,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-29T13:39:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "884841e019fe",
-   "nivel": "ROJA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) s e reporta que la estación de monitoreo mantiene el siguiente registro en su caudal: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Azul 67,5 Por otra parte, de acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama, tras nuevas evaluaciones se registran las siguientes situaciones de emergencia producto de desbordes, activaciones de quebradas y crecidas de cauces en la región: SITUACIONES DE EMERGENCIA Sector y/o Localidad Número de personas aisladas Daño a viviendas y/o",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-29T03:19:14.1414-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -91,22 +137,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchihue-por-incendio-forestal-2026-12-28-17-05-33",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "2e130f0c786c",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Monitoreo Alerta Temprana Preventiva para la Región de Magallanes por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A723 Probables tormentas eléctricas con probabilidad de precipitaciones fuertes en un corto periodo de tiempo en la región. 28-12 28-12 Abrir aquí Aviso A724 Viento normal a moderado en pampa patagónica sur. 30-12 31-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Pronóstico Especial para el Paso John Gardner del Parque Nacional Torres del Paine, las",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-28T18:25:00.000-03:00",
-   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "2635151504e2",
@@ -1426,50 +1456,6 @@
    "regiones_extra": [
     "Parinacota"
    ]
-  },
-  {
-   "id": "ff1cb4402f2a",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron. Alertamiento Pronóstico Enlace Aviso A649 Probables Tormentas Eléctricas asociada con chubascos aislados en cordillera. Abrir aquí En consideración a estos antecedentes la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Parinacota y la comuna de",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-29T18:58:48.4848-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-11-27-16-58-46",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
-  },
-  {
-   "id": "68fac724c6e1",
-   "nivel": "ATP",
-   "tipo": "incendio forestal",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
-   "descripcion": "De acuerdo con el análisis realizado por CONAF, las variables de riesgo que dieron origen a su declaración han disminuido. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en&nbsp;coordinación con la delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED cancela la Alerta Temprana Preventiva para la Región de Metropolitana de Santiago por amenaza de incendios forestales, que se mantuvo vigente desde el 24 de noviembre de 2026.",
-   "region": "Metropolitana de Santiago",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-29T18:41:34.3434-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-11-24-13-17-30",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "4cb72a539f3b",
-   "nivel": "AMARILLA",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Atacama, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A650-3 Probables tormentas eléctricas en cordillera, asociadas a chubascos aislados. En consideración a este antecedente, la Dirección Regional del SENAPRED Atacama cancela Alerta Temprana Preventiva por tormentas eléctricas para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen , la",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-29T10:23:38.3838-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-tormentas-electricas-2026-11-28-13-06-22",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "57b697f77469",
