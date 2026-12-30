@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-30T09:58:12+00:00",
- "desde": "2026-12-28T09:58:11Z",
+ "generado": "2026-12-30T11:18:20+00:00",
+ "desde": "2026-12-28T11:18:18Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
- "zonas": {}
+ "zonas": {
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "AKsckoBDZvc",
+     "url": "https://www.youtube.com/watch?v=AKsckoBDZvc",
+     "titulo": "DESDE CALAMA – INFORMATIVO PUNTO DE PRENSA – 30 DICIEMBRE 2026",
+     "canal": "diarioenlalinea",
+     "publicado": "2026-12-30T11:09:47Z",
+     "live": true,
+     "score": 7.99,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  }
+ }
 }
