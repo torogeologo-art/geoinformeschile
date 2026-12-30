@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T11:18:20+00:00",
- "desde": "2026-12-28T11:18:18Z",
+ "generado": "2026-12-30T17:35:52+00:00",
+ "desde": "2026-12-28T17:35:49Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -9,13 +9,31 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "AKsckoBDZvc",
-     "url": "https://www.youtube.com/watch?v=AKsckoBDZvc",
-     "titulo": "DESDE CALAMA – INFORMATIVO PUNTO DE PRENSA – 30 DICIEMBRE 2026",
-     "canal": "diarioenlalinea",
-     "publicado": "2026-12-30T11:09:47Z",
+     "id": "QGZsNizWlcA",
+     "url": "https://www.youtube.com/watch?v=QGZsNizWlcA",
+     "titulo": "Transmisión en vivo Sesión Ordinaria N° 75 (30.12.2026) Concejo Municipal de Caldera - Atacama",
+     "canal": "Concejo Municipal Caldera - Atacama",
+     "publicado": "2026-12-30T02:51:42Z",
      "live": true,
-     "score": 7.99,
+     "score": 6.77,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "coquimbo": {
+   "comuna": "Coquimbo",
+   "region": "Coquimbo",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "HBhwbEi0tR8",
+     "url": "https://www.youtube.com/watch?v=HBhwbEi0tR8",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2026-12-30T14:52:43Z",
+     "live": true,
+     "score": 7.77,
      "verificado": false,
      "embeddable": true
     }
