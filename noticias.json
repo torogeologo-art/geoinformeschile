@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T02:44:22+00:00",
+ "generado": "2026-12-30T09:58:10+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1075,6 +1075,13 @@
    "comuna": "Alto del Carmen",
    "noticias": [
     {
+     "titulo": "Senapred activa mensajería SAE por crecida del Río Chollay en Alto del Carmen - VLN Radio",
+     "medio": "VLN Radio",
+     "fecha": "2026-12-30T02:46:41+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWVXdTdndEJSbkdTdXNVTnJ1UmVEMmo4aEgzbzlIcjgwZm9waGM2OXBjMUhqblNSYW1xWmZLV2hfRVN5Ym9yOF9TeGhRWG92ZXI0X3BNLWNXMENkNEpiMnROOGVvOTJnQ0NJbUtqMmRpQnFrQmtaRWY5RHFicDFGWm5QenJkcnJibllWMTZTdFRSY0VsVkNpQXpna2RzR3lla2NRQ2pHMC1TRWRfdU0tNzRqYjI4NE0xSFRVNTNZSUZyM29mTldydEs5ODJoNmt4a1RfSk9pNnhRX3o4UXdXUUNwQQ?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Alto del Carmen mantiene Alerta Roja por desbordes: 279 personas aisladas y 10 viviendas dañadas - NOSTÁLGICA cl",
      "medio": "NOSTÁLGICA cl",
      "fecha": "2026-12-29T10:44:56+00:00",
@@ -1135,13 +1142,6 @@
      "medio": "Madero CL",
      "fecha": "2026-12-11T08:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObWUwTXZMVjQzMXdBUWRfOS1kcHBHeTJqeGVhSTdZdWphVEpMajJ5VWlIYjE5NnZBTWhlVFJwc0QtTXZwN3Q0OGUxZjlYRFBtUGw4dFBjNG8yWERRbGRpb0Z1bW94TnQ1M0ZXbmdLNFNqWGpKMERKNEJMbG5NX3lneXc3TzcyQ1dkb1FFdDJYOUp3LXNQb1Zmdm8xaXpGcmNuTmJ6Vm8wSWJOYk1haEE?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Deshielos afectan al norte del país: Crecidas de ríos provocan gran socavón en Vallenar y arrastran techo de casa en Salamanca - Meganoticias",
-     "medio": "Meganoticias",
-     "fecha": "2026-12-08T08:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQVhfT0JNa1JsQkZSOGRsMndWOVFUZlRwWmFCVmhfY0dWLVRNLXI2ZmlCSzJGdGNhSnBiNTdFeVItNEx5cXdWVnpEeEtUc0J6Um90MHpoU1A4RkVqdncwWTJmV3VWRjU4OUtkR09zRElxVl9qNW8zbmZLc2RvSDN3U0s2VGU5ZFA2UHVwRU85NW5aQ3pJR0FoUWlubS01NkxJbkdEYkVKcThuVHpyZW1aeFBQb2hqOHk1dlJQb2xncWhsM0VVZVJyT01qZm9zWTNWd21lZGZSeXRjZFVlOXpDTUY0U3Y0ZGR1LWdVVmttYVhFcHZvY1pnei1rVW9UVnBqcFI2SXl30gGLAkFVX3lxTE5VRVduSjBHVnVITkhsN2VrMnZkR3NFNFotM1RjeEFqa3pkTjNUSEltaWxQNjdfa3ZOUU9jakhnbjFCdzJrVnVfdGtRTUR1X3F5UncxOWJ2UlYxQmpjU0hvMmxhcXBMa1FWMUtEcTI3elZVLXJqYmpKMVJLSDdPdDI1SU1tVG5NdEVQSXM2TmRSeDJWS1pqUDJZUG9lbTdRLUNfNXBsVFpmSl9tUkdnSUVabWg3YW5BdElQbkpmUVRyQWg2YU9RamFtQjh3QXZ1bGRSRzdBS2g1dFlOMWhXbXV0V2x1TFJmaGpwa0tQLUJyNnY2UXhKMHJXd0ZzcERrelBJV3YweDAwal9Wdw?oc=5",
      "sector": null
     }
    ]
@@ -4226,73 +4226,73 @@
    "comuna": "Camarones",
    "noticias": [
     {
-     "titulo": "La provincia de Ca Mau está trabajando para restaurar 6.860 hectáreas de cultivos de arroz de verano-otoño que resultaron inundadas debido a las prolongadas e intensas lluvias. - Vietnam.vn",
-     "medio": "Vietnam.vn",
-     "fecha": "2026-09-26T08:58:01+00:00",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlNRTzFpbFpnMkx6QmhFT0JSZDhhWU1sNXNxWjM1NXd5UDhLaXppTVRqanJHWFk3eXFueF9kQzczQXhkZzhTbXBLeFVSZ2tWaTlXREVYMExzZFFBdEdDLW1sblBmYjJTNXVYUVgwQ3M0blc2dUM3M1pZWnlXWXN4TE1Yc2tsVnFGQkdHaVhYaDkxZw?oc=5",
+     "titulo": "Masivo corte de luz en Arica y Camarones: autoridades piden explicaciones por falla en subestación - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-29T23:50:50+00:00",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWJ6MzYwb3VMRW90eHM2QVdURXQ3a3loeHNBQWtVMFdCVTJHX1UwU0ZQWk5xd2RLbTJiNFFkZkowcmhWZGJqSHV1LXZLeWZwX1JRMm9NZUtaZ3V3bkM4YzY0bDdSRkg1Rm9KaUtJRnFvQjZydDN0WFZpU25GZHpwbmNCY2lmMEFZS0hLMG1xbTZnZWoyZDlTcTV6ZVM4Tkk?oc=5",
      "sector": null
     },
     {
-     "titulo": "Ca Mau aborda de forma proactiva el impacto de las fuertes lluvias y las inundaciones. - Vietnam.vn",
-     "medio": "Vietnam.vn",
-     "fecha": "2026-09-26T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3Z1eGhObkdpWk40VmVqSlQ2dW1RNDNiWjlWNUUwOFZIbmVTaE1pTTRvOXMtd195MFN2UUt0OTBGSHcxeW5wMEh0R05UR0pHSEtPaDlFaWM3T3JSaWlwallFM0dJMUEwcXdIeXJ2RVdRTmRYcnRJYVJZMmJvTjdZSmI4b2tDOEh0?oc=5",
+     "titulo": "Lluvias en Arica: maquinaria despeja cinco puntos de la ruta A-215 en Lluta y aumenta el caudal del río San José - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-29T02:15:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOUZ3SC1KdThmY3k2a2dGQmJCUTNZRktvcHN6V3NmRWQtemJzTDdYS1FRVnh3UFBZQ01DYUUtUTd3Z0hxX3lybmtvYjBWamtsY2NDU0hoTUYzNTd4b0EwYjR0bWNEZXhYcjdWQ2dwSGlQOXBfdjA4czNqUEpkUzd2S0ptd2I1SXBlQXc?oc=5",
      "sector": null
     },
     {
-     "titulo": "Clima en Camarones, Esmeraldas por horas - SpaceRef",
-     "medio": "SpaceRef",
-     "fecha": "2026-09-22T18:46:19+00:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeDBJNUhzQkhpYUJlWUs2WGJTYkY3bUxIMUUxeGdGUU4zd2ZDMVM4NnIwWG55UUhaM1BrZUU5MlQxOXZsUzJpamp1WEIxZzBPd0x1LU50ZGVBSUdueThEbS1VUklOTlJaRTdv?oc=5",
+     "titulo": "Rioverde: qué alternativas de transporte tienen los habitantes tras el naufragio - Diario Extra",
+     "medio": "Diario Extra",
+     "fecha": "2026-12-28T14:31:13+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZk5POUtCWFZ1Ylc5WHl6aXRnWnpQSUxvcVJzc25yVHdOeWtVODVLcWRnNzN4NDJBdjZqUjBLc0EydDAxWWh3ZkExbXRtdXJEMU4weTNWNF94cDlJQ2NLZmE4VGVIY2I3aXd3aUZFTHNqLS1WMnRYbmxNbFdZRTFCXzRDUnFyYmNJdG9HWGVRRVNFb3BxWVpQV0RwUU0xVlZ6aGltS9IBqgFBVV95cUxNRURKVWRLN1I3UHpCZjI0X1FfSjd5aHU0VThlUW5aZW94T2cwZlVQa2VObTRqNHVsaEdETVB4R3l1T0hoZU1lNUhGWWg3ZHNrekcydDFReUs1VnBpU0JCM1Y1NVdxWEl4Ulc3THBEVENmRmliTjg2NkMtc1l0ZXQ0OTBFOGZIX1BtVXo2ZVZ4akp1WHJIYWx0ejZJSm56Z2JqUkxtYW02OHQ2QQ?oc=5",
      "sector": null
     },
     {
-     "titulo": "Dorado, albacora y camarones, entre los premios de un tradicional palo ensebado en Olón | Comunidad | Guayaquil - eluniverso.com",
-     "medio": "eluniverso.com",
-     "fecha": "2026-09-13T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmcwOThBM21rejg0aDlNV2IwNHEtbGE1MWpua3BkMHk5aUd2bkhkV2N1Z21oQXpRT2lfeFlRRkFPQkowTm5fbGJReWtUOFMyRWczanlMMm45TGtYVng0NWlWMElFWXMxUjBKTEtmcDBPbE5sXzBUZGF2eG1vN0JEMUN1V0ZfbFJxOFNXa1dNVDN3amtSYWw4OTBPUVh4RnE0QzRQOHRVUVZwX084RWU0Z3E0Wmd5R0NOTGpJUmhWdkEtczRFR2tBd0VlS2EzaFoyZnp3Sg?oc=5",
+     "titulo": "Alerta temprana en Parinacota y Camarones por tormentas - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-28T12:24:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakw0VUVUMzlHeVlCMnhOYS0tUVZnSHp2UE9zODdjZ0Ewb0tla0pld18xZEloZThPamJsMXZNcWtuLWV4UXhlTDhYLXUwYjk5TmVNdWVwWjFONklYS1lVVHBNY3IyN1pwSUZHTTVqTU1CSGtjTTlFU1BocnloY2hSNlJjN3NvUkhFTXNRZTd2MExobGl0QVZmLQ?oc=5",
      "sector": null
     },
     {
-     "titulo": "Alerta en el norte de Chile por las lluvias: autoridades toman medidas en dos regiones tras anegamientos y tormentas - ADN Radio",
-     "medio": "ADN Radio",
-     "fecha": "2026-08-17T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUXJoNlpjTGdIa3pPMlJ0ci1CSG45bzY2VjFmLWNEY2F4UzdlaEpSTjlnUmVyYWxabW1FZG1CbVlPX3B0MktzenV0ZFRrSnZMOFE3NXJHckZVMmdsalBDTC1Cd3pwak04c0RKaVl1SVV1NDI3WjRhUU9vbnFMSFJ1cDl6eTVkVS1uY3lfRE9XNlJ2RmZtRWh1N3BxVmpLS3lEOEJQanVtX1dpR3htYW9La3ZUblFRQmNsQTJmY2hlWmY2ZmQ4RXRNb3JiUFkxUndPWmNsckFZWEVJRV93Mzl2WFhWSWhRd9IB-gFBVV95cUxPSnUxN00tdmI2NFNsQU5PWDYwYU45OG1yRXBPY0tNRnBxMTRQOFZXbU5IYkE2YWFXOFFQdlZOdGxVdnlBSllONk9Zb0NtUERrTDFaNWpuNzVmMnU1bnl6M1kzQWVFbURwdFQwVkI1T1owZlMtU1hFYjVraV9nZGpiUFJRWGF1VXdMYjBJVnNkdEI3RmtCdTNseWFjczctY0hrNVN6anRVSjltZUdFLUlMRTBFeHR4LWlQbzViWkxrTTJvN0xfd2djWUZfcnU3OTRrNXRHaUdjaGxNTDFUQm1yeUFKYzJ0SnJyUzV1QjN1WVNJMkRueWpnMDJ3?oc=5",
+     "titulo": "Arica y Parinacota: sigue la alerta preventiva por lluvias y piden no viajar de noche por la precordillera - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-28T09:30:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0FYanpFOEdDM0czVU1jRTJvaVN1eUdZTG5hSF9oRVYtdjFDdFFrVUt6M2w2SXBzM2d0clliMlNaWGRQU1hadENzbXdGMVU1RGRla0dDN3JHOHNfYm5wSzJldk5hTkpudUZKbkdabXY0SXp4aF9TT0t4ZmtKVks5NFJzZ1JtNTM2NnNNbGlEdWhTMUU?oc=5",
      "sector": null
     },
     {
-     "titulo": "Mal tiempo en Arica y Parinacota: Suspenden clases solo en escuelas rurales, ¿por qué no en la ciudad? - elmorrocotudo.cl",
-     "medio": "elmorrocotudo.cl",
-     "fecha": "2026-08-11T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3FUVm9aMFI3LU9qZUxWT05pUkFfZmJWLXJFN0hST0kzWlNTOXhhQkpfWmFNMVNRQ2dBSmtoU1NRTGNDeHlCOFBOOUFqMEs3cGxrMXh2R091RDZQTE1pZEpxeFlPWEtoTTN6QnhlY1dEZVRHeHkxeGR4QlVZdmo5dUhmYWxVNTlHUmVDdGJqX1ZPclNwVWVlNnZvcmJsNzNlRWljRnBZWFpFdFBhUU15WXZwRGFXa2RjMWluclJIdF9QMW40Nlh6Qw?oc=5",
+     "titulo": "Anuncian probables tormentas eléctricas y precipitaciones - Arica al día",
+     "medio": "Arica al día",
+     "fecha": "2026-12-26T07:34:26+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamQxcHhMQ2tkOU44Y0NsamlrZ3hQMEVReGFST1Z0MzM3MVp0dDZCc2ktVEZkWWdXbFZ6WnlsLThUYXlpelpEeE9iZ3dMekJjZnpXeEZkQ0c0LWdxbWNnMzdTNm5mNDVBVGkyTHpob0hKWThUajJfREx1SnBCUkE4NWVuYy1FNWxBTnQ4?oc=5",
      "sector": null
     },
     {
-     "titulo": "Meteochile advierte nuevas lluvias potencialmente peligrosas desde Arica hasta Coquimbo: revisa cómo será el evento aquí - La Tercera",
-     "medio": "La Tercera",
-     "fecha": "2026-08-10T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN2FQRExVb1ZWTFVFVXpsQzktZjhud2hXREtXcUM5d3BtSzFTMy1zY0FPMVk3b2JuMTV0bkNtNllfOGlEZXV1SHk1NTNKSXZicDdDZ19MSXpSVXpWdjJXeUxhdlFQUHg4dVRwbHQ3Zko4TVdtY0VzZGR3em1aRldRM3RvWW81RDlxWUNpVEVpekFYRENQRHZhTkdOeFZXWHpCbzFLWUNKNlcwV29CcHhSdkVJdHNvS245cUZZc0tYWXBweEwxS29hMVNoX2VYM0VzTmJlajlZNm5EMjc4LW5wYkxRT2gtdHlNNk5BQXZkRHVnenZXMFBLeNIBmgJBVV95cUxPQ3VDUGVvaE9WWXdhUG10cjkzXzVlWnhNZnRreUNpOEhrVUFiOWFiTy1PN1hvRmVDMUNHc0pRclhxX2JvVW9kRjBUaUlVMjJYa3ZlUUpHeE9lVnQtWnhZVXVXTzhpVWd3OWtpVDBGU1QyODVhaHh6clNscHo0ODd0N294NW5vZXFyM3oxUnR3UXNpZnBGdUZQWnVfV2FjLS1yZkY3ZmJvXzZobmRiZjh4Sy1kR0UtR1JMOFBUd0VaMTBXMjNRMU53N0xxRFhIMHJXWGpIa3FLQ2U3SmRPa0J1WlFzWWFna2Z4VlA5cmlOTTBLcGQtMkJxdkgycjNGcGR6eUhyejJLQ21EN3pYa3lGVU1MdjhZYUpyVkE?oc=5",
+     "titulo": "ARICA | Seis localidades de General Lagos tienen por primera vez luz las 24 horas - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-24T19:39:36+00:00",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG5yTWVxM2R3TEhtTHhkU2hrdjgyRmo0djV5cUhRcFBtY0IyZlJXQ29QRmlnQndtcTZ1Y3NpOGtNalh1VmZ2NWJyRWdZdHlhcDNrR2ZYSW95TkhRM1FVRnVVVzdEUXVrYmRlVzNNU3NjV1BsWVFfeW51OEk5OGxvN1hXRk5pc3hPanZUSkR4M3cxelJJZkJ3aWl2cDZJR3JXbFRBWWpEREgxY0VkaVFnM3VfSGlmdw?oc=5",
      "sector": null
     },
     {
-     "titulo": "Decretan alerta temprana preventiva para la provincia de Parinacota y comuna de Camarones por tormentas eléctricas - CNN Chile",
-     "medio": "CNN Chile",
-     "fecha": "2026-05-03T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaU05R3ZfQXpuYTZrX3VfbUdhTlNPMmI4eVFxYTJNclFNakFLWTFzczBiU0pPSXZ1c1B6ZjJIYW1VLVMzbTVXMXJGOVBaTHZWSnBaU1Q3Z25CVGNrUE4ta1l5U3NmWXZrcU1ad0EtQnJkVlp3X2JPTzF5RjRqRWcyazFKbFNpT1FybS1YdEM5SDZua3Z2RlJCYkoxQkhFSmdfbnpUUHF3X2Z4TTlMalNkOGVEMU1yMFkzTklKUjlONGFSeG9pdGo1dC1NeDNRUTVEYng0MmtSS0FyYk9veFE?oc=5",
+     "titulo": "SENAPRED - Senapred",
+     "medio": "Senapred",
+     "fecha": "2026-12-23T21:48:32+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY0ItVGNDVHBCdjlTcmpCWXpHeTBBekxaMGlxRzNjWkQzMzJvN3ctcEU0SzlwbHhJM2FGb1dwRWhwSmdoNGo0OWVfTWlvVS02emdIT21fRW5LMGNtcEk2T0FLdnRCSFlWMlhiQWs5anRwbzcteHI4R3p5RXpLcDl6UXYwemRXQkRUSzZVZUt6aDJPWERkYmFiekN6VVBrWUY2eW9saEtGcnphYVZSc3dWUlJyWUs0cmsyTHRRQlRnVlpPbUx0LXdZWHpoelRtQUlhNXp5MTFPWExVczFmVHA0UnJjOFV5OVFZaHo2RnEwZV95T1k4M1BwQ0t3?oc=5",
      "sector": null
     },
     {
-     "titulo": "Tormentas eléctricas amenazan el norte: Senapred declara alerta preventiva - Radio Agricultura",
-     "medio": "Radio Agricultura",
-     "fecha": "2026-04-21T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RhbW5CYXk0UEJSOGlRSU1iUWRGQi0tZzczZFNWcnJEcERTNWxSRk8yanNEbENJelVybENtN0FfcXBDVUZIck5Gb0UwSkY4VHliY0FNcUtkc0EyWEFzREFDOFA3VTBKTG9MUmRRWXhpamxqekJkeW15ODFvdjhNLUZ3Slp0QTFyYS1NSjBReWN3bTF2eGVWdmZaWEJSX2ptVUxXbWRSNE5aNXdJSk1wOWxCaGxYMTV6X3AzSTFSa1lZSTg4ejMzNk9OQzNLQQ?oc=5",
+     "titulo": "Se robaron $15 millones en queso crema y camarones: Resturante sufre doble atraco hasta con un camión 3/4 - Meganoticias",
+     "medio": "Meganoticias",
+     "fecha": "2026-12-16T08:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV1puU0h2OXNoVl9TQkY0ZU1BQjFTUGozZU1YOEFMY2tNeXpTTzFvNFAwNE1qS3VOcWpKZXlCVnRoZzNYc1FOWTkxZWpPMVdPZ09CTmh2cVRMYkVDWUxFaktZNnpKQUFpSkQ4NlpyMktaX0h5M1RpUUpwci1UeDhLWU00U2hzZm9EWXNEVDJ3cjAwWi1oRFVCZExFRWNFaExZREI0bktSZTJvVnNLRS1wc3Y0ZnQ3LXFzcHFlUG5NUGw0MUtQcUoxMjRVNGthZjg5M2xFVGp0SjhPamN0SDZZdXh1d0PSAeoBQVVfeXFMTm9MVWpMR01TVVo3LXl1OE5Pcnl4cmxkWGRRQWpfZ2hlczY0dTRnQUJTX0RublZUNDl1bFZqNzhoSi1tQ2hXVEhqaUpFdGtaOVYwb1NzM1ZjbUhGdFNCNTZPQy1KdDFXOXhNQkFsN3I0aFdwWUdtZ0VkNXdENHhHVm9NZ1B2dUhCeDdvNGx0cy1lQWg2Zng1R2I5TWlqQ1R0aUlQdHVUMTNKbmpMSkU5Mk01T0F0bzRKX3c2VnlGcUF1TDR0eU5uQUQtUDdKRy1fUXZrbGEzdVNWR0g2TUdWbXdiM0t2cjZwd2JB?oc=5",
      "sector": null
     },
     {
-     "titulo": "Camión que transportaba camarones se volcó en la vía a la costa: algunos ciudadanos tomaron producto esparcido en la zona - El Universo",
-     "medio": "El Universo",
-     "fecha": "2026-04-14T07:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT193MXI5S29vRms0ZTFkMzJKdWVkamlpeDBnTHNTN2RZVjE5SzVKMi1SLUR2c3BlMk1SYnRwdlNhUFR6NHkyeVg5NTNOUG5Td0xJM3Aya3lKRW5CeXFRekZ0Q1RlcHdZYlNqazBaNDIxY1F5c2RUMWZoUnVxTFQwOEs0MkRwWVVwTEVVX1VQNkdueGg1QkVFb18wTVFtYWE2RXByMk9TY1VOOEpWRVlROG5zZG9aWlnSAcsBQVVfeXFMT3FESUd6djZIQWFLa1FCLUUzVjNwOTBodzNFemU4VWxmb0FPR1VoMVdTMnhpeVNCRjhGS3JnWC1Bdk14QUUwYXF3TWxTeVFMbzZIWlJkcmVERDBWbDVkQWlLOGtWOEdpSnBJelJKUlIzWmNzcC05eGZMMng5QzdrTFJVTml0MkZLQk1BZGRuWGhRdFVtckFOQ1M1dXNuRlNzeFE0ekNPeFhtN0g4SFE3bE9jV1JUY2JnVGExVUk5RGVOUWRRS2FGTWM4UjQ?oc=5",
+     "titulo": "Putre, Camarones y General Lagos tendrán juzgados de policía local al 2029, anuncia el ministro de Justicia - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2026-12-12T08:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOelVDSHRWTzdjRnVfbW5KMnlUb0swVEwwMkhWbzhic2Vxb0R2SUtETWlJWmJsR2JWbEpTdmFUZWdJUTVvRHZqM1pHczdvMEQ4ZFNQQjdiTXBTVXY2UURwTTZ0TVJyVW51WEhFSHZyM201YWt3TzNYclFWVHFEWG9udnVsaE5FdUUyMHR6WmhkY2xLdjdBcFRRZ1pla1A3RmxIamNhV2djQ2NZd2hSMTl3cnNlZDlQX2NyVmoySGdVQlFzdjRqTGpWZ01Xc05Sb1VwVTFMWHRkVXM?oc=5",
      "sector": null
     }
    ]
