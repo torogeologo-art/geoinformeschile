@@ -1,21 +1,39 @@
 {
- "generado": "2026-12-30T17:35:52+00:00",
- "desde": "2026-12-28T17:35:49Z",
+ "generado": "2026-12-30T21:56:26+00:00",
+ "desde": "2026-12-28T21:56:23Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "atacama": {
-   "comuna": "Atacama",
+  "metropolitana de santiago": {
+   "comuna": "Metropolitana de Santiago",
+   "region": "Metropolitana de Santiago",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "gSvjIN_Mx58",
+     "url": "https://www.youtube.com/watch?v=gSvjIN_Mx58",
+     "titulo": "SantiagoCam — Cámara en vivo en Santiago | Temblores en Chile | Quake Cam · Monitor sísmico",
+     "canal": "SantiagoCam",
+     "publicado": "2026-12-30T08:15:51Z",
+     "live": true,
+     "score": -3.14,
+     "verificado": false,
+     "embeddable": false
+    }
+   ]
+  },
+  "alto del carmen": {
+   "comuna": "Alto del Carmen",
    "region": "Atacama",
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "QGZsNizWlcA",
-     "url": "https://www.youtube.com/watch?v=QGZsNizWlcA",
-     "titulo": "Transmisión en vivo Sesión Ordinaria N° 75 (30.12.2026) Concejo Municipal de Caldera - Atacama",
-     "canal": "Concejo Municipal Caldera - Atacama",
-     "publicado": "2026-12-30T02:51:42Z",
-     "live": true,
-     "score": 6.77,
+     "id": "Ks8DMHXc9Uw",
+     "url": "https://www.youtube.com/watch?v=Ks8DMHXc9Uw",
+     "titulo": "CHILE | Crecida del río Chollay: evita la ribera, alerta en Alto del Carmen",
+     "canal": "Srithongkwao Weather",
+     "publicado": "2026-12-30T19:07:55Z",
+     "live": false,
+     "score": 5.77,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +51,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-30T14:52:43Z",
      "live": true,
-     "score": 7.77,
+     "score": 7.41,
      "verificado": false,
      "embeddable": true
     }
