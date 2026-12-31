@@ -1,26 +1,8 @@
 {
- "generado": "2026-12-31T06:28:42+00:00",
- "desde": "2026-12-29T06:28:39Z",
+ "generado": "2026-12-31T11:38:56+00:00",
+ "desde": "2026-12-29T11:38:54Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
-  "metropolitana de santiago": {
-   "comuna": "Metropolitana de Santiago",
-   "region": "Metropolitana de Santiago",
-   "alerta": "ROJA",
-   "videos": [
-    {
-     "id": "gSvjIN_Mx58",
-     "url": "https://www.youtube.com/watch?v=gSvjIN_Mx58",
-     "titulo": "SantiagoCam — Cámara en vivo en Santiago | Temblores en Chile | Quake Cam · Monitor sísmico",
-     "canal": "SantiagoCam",
-     "publicado": "2026-12-30T08:15:51Z",
-     "live": true,
-     "score": -3.85,
-     "verificado": false,
-     "embeddable": false
-    }
-   ]
-  },
   "alto del carmen": {
    "comuna": "Alto del Carmen",
    "region": "Atacama",
@@ -33,7 +15,7 @@
      "canal": "Srithongkwao Weather",
      "publicado": "2026-12-30T19:07:55Z",
      "live": false,
-     "score": 5.05,
+     "score": 4.62,
      "verificado": false,
      "embeddable": true
     }
@@ -51,7 +33,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-30T14:52:43Z",
      "live": true,
-     "score": 6.7,
+     "score": 6.27,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "r0goomwo9qw",
+     "url": "https://www.youtube.com/watch?v=r0goomwo9qw",
+     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
+     "canal": "La Serena Drone",
+     "publicado": "2026-12-31T11:31:43Z",
+     "live": true,
+     "score": -2.01,
      "verificado": false,
      "embeddable": true
     }
