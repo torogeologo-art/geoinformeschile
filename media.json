@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T03:37:33+00:00",
- "desde": "2026-12-29T03:37:31Z",
+ "generado": "2026-12-31T06:28:42+00:00",
+ "desde": "2026-12-29T06:28:39Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "metropolitana de santiago": {
@@ -15,7 +15,7 @@
      "canal": "SantiagoCam",
      "publicado": "2026-12-30T08:15:51Z",
      "live": true,
-     "score": -3.61,
+     "score": -3.85,
      "verificado": false,
      "embeddable": false
     }
@@ -33,7 +33,7 @@
      "canal": "Srithongkwao Weather",
      "publicado": "2026-12-30T19:07:55Z",
      "live": false,
-     "score": 5.29,
+     "score": 5.05,
      "verificado": false,
      "embeddable": true
     }
@@ -51,18 +51,7 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-30T14:52:43Z",
      "live": true,
-     "score": 6.94,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "K699qhoV8Wo",
-     "url": "https://www.youtube.com/watch?v=K699qhoV8Wo",
-     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
-     "canal": "La Serena Drone",
-     "publicado": "2026-12-30T23:58:25Z",
-     "live": true,
-     "score": -2.3,
+     "score": 6.7,
      "verificado": false,
      "embeddable": true
     }
