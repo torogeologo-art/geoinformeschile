@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:51:03+00:00",
+ "generado": "2026-12-31T19:03:43+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -9,15 +9,15 @@
  "total_vigentes": 24,
  "alertas": [
   {
-   "id": "165fcd2090dd",
+   "id": "4e02487e05b3",
    "nivel": "ROJA",
    "tipo": "incendio forestal",
-   "titulo": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED,&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 220 (ha) Recursos bomberos de Colina-Lampa y Tiltil, 6 brigadas, 7 técnicos, 4 Helicóptero, 1 Avión cisterna, 1 Camión, 1 Maquinaria pesada, 1 Puesto de mando y 1 UAD.13B-27. En consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la",
+   "titulo": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 295 hectáreas Observaciones CONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica. Recursos Cuerpo de Bomberos de Colina-Lampa y Tiltil 4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 2 camiones cisterna y 1 unidad de prevención CONAF En consideración a estos antecedentes y en base a la información",
    "region": "Metropolitana de Santiago",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-30T20:28:00.000-03:00",
+   "ts": "2026-12-31T14:16:35.3535-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
    "origen": "senapred_web",
    "regiones_extra": []
