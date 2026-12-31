@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T22:59:00+00:00",
+ "generado": "2026-12-31T00:06:38+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -12,12 +12,12 @@
    "id": "165fcd2090dd",
    "nivel": "ROJA",
    "tipo": "incendio forestal",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Lampa por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaíso Superficie 150 hectáreas Estado En combate Recursos Cuerpo de Bomberos de Colina-Lampa 6 brigadas, 7 técnicos,, 5 aeronaves, 1 camión, 1 maquinaria pesada y 1 puesto de mando CONAF En consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Lampa por incendio forestal , que se encuentra vigente de",
+   "titulo": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED,&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 220 (ha) Recursos bomberos de Colina-Lampa y Tiltil, 6 brigadas, 7 técnicos, 4 Helicóptero, 1 Avión cisterna, 1 Camión, 1 Maquinaria pesada, 1 Puesto de mando y 1 UAD.13B-27. En consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la",
    "region": "Metropolitana de Santiago",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-30T18:43:13.1313-03:00",
+   "ts": "2026-12-30T20:28:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
    "origen": "senapred_web",
    "regiones_extra": []
@@ -52,16 +52,16 @@
    "regiones_extra": []
   },
   {
-   "id": "8a3472d6451f",
+   "id": "79be09b3551c",
    "nivel": "ATP",
    "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales",
    "descripcion": "De acuerdo a la información proporcionada por CONAF, se ha determinado que la Región de La Araucanía,&nbsp;presentará condiciones favorables para la generación y/o propagación de incendios forestales, aumentando el nivel de riesgo asociado a esta amenaza. Cabe señalar que se mantienen vigentes los siguientes alertamientos meteorológicos por parte de la Dirección Meteorológica de Chile: Alerta Meteorológica AA218/2026 por altas temperaturas extremas en valle y precordillera, entre la madrugada y noche del 01 de enero de 2027; y Aviso Meteorológico A726 por altas temperaturas en valle, entre la",
    "region": "La Araucanía",
    "comunas": [],
    "estado": "VIGENTE",
-   "ts": "2026-12-30T16:39:01.011-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-16-42-24",
+   "ts": "2026-12-30T16:40:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-amenaza-de-incendios-forestales-2026-12-30-20-02-25",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1529,22 +1529,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "0cf8d5564d7a",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), ha sido cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron. Alertamiento Pronóstico Enlace Aviso A653 Probables tormentas eléctricas en cordillera. Abrir aquí En consideración a este antecedente la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la Provincia de Parinacota y comuna de Camarones , que se mantenía vigente",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-11-30T21:15:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-11-30-14-15-24",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
   },
   {
    "id": "57b697f77469",
