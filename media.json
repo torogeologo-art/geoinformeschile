@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T19:03:52+00:00",
- "desde": "2026-12-29T19:03:49Z",
+ "generado": "2026-12-31T21:15:40+00:00",
+ "desde": "2026-12-29T21:15:38Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "alto del carmen": {
@@ -15,7 +15,7 @@
      "canal": "Srithongkwao Weather",
      "publicado": "2026-12-30T19:07:55Z",
      "live": false,
-     "score": 4.01,
+     "score": 3.82,
      "verificado": false,
      "embeddable": true
     }
@@ -27,13 +27,24 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "PuXC7I_R9aw",
+     "url": "https://www.youtube.com/watch?v=PuXC7I_R9aw",
+     "titulo": "Herradura N-E · Webcam en vivo Coquimbo – Bahía y clima 24/7",
+     "canal": "Casa Herradura",
+     "publicado": "2026-12-31T19:34:20Z",
+     "live": true,
+     "score": 7.86,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "mLD4iCkw7CM",
      "url": "https://www.youtube.com/watch?v=mLD4iCkw7CM",
      "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo 2027",
      "canal": "QUINTA COQUIMBO",
      "publicado": "2026-12-31T16:59:02Z",
      "live": true,
-     "score": 7.83,
+     "score": 7.64,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +55,7 @@
      "canal": "La Serena Drone",
      "publicado": "2026-12-31T18:43:45Z",
      "live": true,
-     "score": -2.03,
+     "score": -2.21,
      "verificado": false,
      "embeddable": true
     }
