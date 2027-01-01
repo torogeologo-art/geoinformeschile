@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:43:17+00:00",
+ "generado": "2027-01-01T07:42:31+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "22-12-2026",
@@ -11,14 +11,14 @@
   "comunas": 2,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 63,
-   "ROJA": 17,
+   "ATP": 62,
+   "ROJA": 18,
    "AMARILLA": 21
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    37
+    36
    ],
    [
     "evento meteorológico",
@@ -33,6 +33,10 @@
     12
    ],
    [
+    "desborde",
+    4
+   ],
+   [
     "corte de suministro - agua",
     4
    ],
@@ -42,10 +46,6 @@
    ],
    [
     "remoción en masa",
-    3
-   ],
-   [
-    "desborde",
     3
    ]
   ]
@@ -60,15 +60,6 @@
     "ts": "27-12",
     "comuna_link": "",
     "region_link": "tarapaca"
-   },
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "21-12",
-    "comuna_link": "",
-    "region_link": "atacama"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -374,6 +365,26 @@
     "region_link": "nuble"
    }
   ],
+  "desborde": [
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "30-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   }
+  ],
   "corte de suministro - agua": [
    {
     "lugar": "Región de Los Lagos",
@@ -433,26 +444,6 @@
     "comuna_link": "",
     "region_link": "tarapaca"
    }
-  ],
-  "desborde": [
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   },
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "30-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   }
   ]
  },
  "vigentes": {
@@ -465,13 +456,6 @@
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-21",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-22",
    "ROJA": 2,
@@ -537,7 +521,7 @@
   },
   {
    "fecha": "2026-12-31",
-   "ROJA": 1,
+   "ROJA": 2,
    "AMARILLA": 1,
    "ATP": 3,
    "sae": 0
@@ -817,6 +801,15 @@
  ],
  "cronologia": [
   {
+   "ts": "31-12 21:39",
+   "nivel": "ROJA",
+   "lugar": "Región de Atacama",
+   "tipo": "desborde",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26"
+  },
+  {
    "ts": "31-12 19:17",
    "nivel": "AMARILLA",
    "lugar": "Región de Metropolitana de Santiago",
@@ -932,15 +925,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08"
-  },
-  {
-   "ts": "30-12 11:37",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Tarapacá",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

@@ -1,8 +1,26 @@
 {
- "generado": "2027-01-01T02:01:10+00:00",
- "desde": "2026-12-30T02:01:07Z",
+ "generado": "2027-01-01T07:42:30+00:00",
+ "desde": "2026-12-30T07:42:28Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
+  "atacama": {
+   "comuna": "Atacama",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "gW63MJIZ9SQ",
+     "url": "https://www.youtube.com/watch?v=gW63MJIZ9SQ",
+     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 5.2 en Chile (Coquimbo) | Sismógrafos 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-31T23:46:45Z",
+     "live": true,
+     "score": 4.34,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
   "alto del carmen": {
    "comuna": "Alto del Carmen",
    "region": "Atacama",
@@ -15,7 +33,7 @@
      "canal": "Srithongkwao Weather",
      "publicado": "2026-12-30T19:07:55Z",
      "live": false,
-     "score": 3.43,
+     "score": 3.0,
      "verificado": false,
      "embeddable": true
     }
@@ -27,35 +45,35 @@
    "alerta": "ROJA",
    "videos": [
     {
+     "id": "Bvz5xpFC7Es",
+     "url": "https://www.youtube.com/watch?v=Bvz5xpFC7Es",
+     "titulo": "Cámara en #Coquimbo Chile | Quinta Compañía de Bomberos de Coquimbo 2027",
+     "canal": "QUINTA COQUIMBO",
+     "publicado": "2027-01-01T03:12:29Z",
+     "live": true,
+     "score": 7.62,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "gW63MJIZ9SQ",
+     "url": "https://www.youtube.com/watch?v=gW63MJIZ9SQ",
+     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 5.2 en Chile (Coquimbo) | Sismógrafos 24/7",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2026-12-31T23:46:45Z",
+     "live": true,
+     "score": 7.34,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
      "id": "PuXC7I_R9aw",
      "url": "https://www.youtube.com/watch?v=PuXC7I_R9aw",
      "titulo": "Herradura N-E · Webcam en vivo Coquimbo – Bahía y clima 24/7",
      "canal": "Casa Herradura",
      "publicado": "2026-12-31T19:34:20Z",
      "live": true,
-     "score": 7.46,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "p-Cwkgfx-Fg",
-     "url": "https://www.youtube.com/watch?v=p-Cwkgfx-Fg",
-     "titulo": "🔴EN VIVO : Scaner Bomberos de Chile , Despachos y Emergencias en tiempo real",
-     "canal": "🚒 Kako Mena 132 🚒",
-     "publicado": "2026-12-31T03:06:56Z",
-     "live": true,
-     "score": 3.09,
-     "verificado": false,
-     "embeddable": true
-    },
-    {
-     "id": "CpxCQil9JdQ",
-     "url": "https://www.youtube.com/watch?v=CpxCQil9JdQ",
-     "titulo": "Cámara en Vivo y Directo desde Faro La Serena Chile - Gentileza Municipalidad La Serena",
-     "canal": "La Serena Drone",
-     "publicado": "2026-12-31T18:43:45Z",
-     "live": true,
-     "score": -2.61,
+     "score": 6.99,
      "verificado": false,
      "embeddable": true
     }
