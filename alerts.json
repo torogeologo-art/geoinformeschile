@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T22:17:41+00:00",
+ "generado": "2027-01-01T23:29:00+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 23,
  "alertas": [
+  {
+   "id": "6558b0ac0a66",
+   "nivel": "AMARILLA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Coquimbo se reportan las siguientes novedades asociadas a este evento: Comuna Sector Afectación La Serena Alfalfares Habilitada se encuentra la a Ruta D-305, sonde se logró ejecutar los trabajos de desviación de aguas, normalizando el curso y la recuperación del camino. Trabajaron en el lugar personal de las empresas Aprisa y Atelcura Racing Quebrada de Talca Se requiere reforzar el pretil existente (socavado), para resguardar las viviendas de la parte baja del sector Hinojal. Fue realizada una visita técnica por",
+   "region": "Coquimbo",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2027-01-01T19:34:16.1616-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "d98718a07318",
    "nivel": "ATP",
@@ -194,20 +208,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-30T15:49:18.1818-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-las-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-30-15-50-30",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "eb1ecb511a49",
-   "nivel": "AMARILLA",
-   "tipo": "crecida de río",
-   "titulo": "Monitoreo Alerta Amarilla para las comunas de La Higuera, La Serena, Coquimbo, Combarbalá, Andacollo, Punitaqui, Canela y Los Vilos por crecida",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional de SENAPRED Coquimbo se reportan las siguientes novedades asociadas a este evento: Comuna Sector Afectación La Serena Alfalfares Un desborde mantiene inaccesible la Ruta D-305, donde la maquinaria municipal levantó un pretil para contener el flujo. Desde la Unidad de Gestión del Riesgo de Desastres se gestiona la intervención de maquinaria sobre un brazo del río, con el propósito de normalizar el curso de agua. Quebrada de Talca Se requiere reforzar el pretil existente (socavado), para resguardar las viviendas de la parte ba",
-   "region": "Coquimbo",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-30T15:41:36.3636-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
    "origen": "senapred_web",
    "regiones_extra": []
   },
