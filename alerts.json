@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T00:43:14+00:00",
+ "generado": "2027-01-01T02:01:07+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,20 @@
  },
  "total_vigentes": 25,
  "alertas": [
+  {
+   "id": "a6fc25135db7",
+   "nivel": "ROJA",
+   "tipo": "desborde",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreos mantienen los siguientes registros en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Rojo 74.8 Río Transito en Angostura Rojo 32.2 Río Huasco en Santa Juana Rojo 72,4 Asimismo, se prevé que durante los próximos días puedan registrarse nuevos máximos de caudal, dependiendo de la evolución de las temperaturas y de la disponibilidad de nieve en los sectores cordilleranos. En este contexto, se recomienda reforzar el monitoreo de los sectores previament",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-31T21:39:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "baae62baf8ba",
    "nivel": "AMARILLA",
@@ -136,20 +150,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-30T15:41:36.3636-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "fc11d48fdd6c",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-   "descripcion": "1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RESUMEN DE LA SITUACIÓN: De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreos mantienen los siguientes registros en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Rojo 72,9 Río Transito en Angostura Rojo 31,9 Río Huasco en Santa Juana Rojo 72,4 Asimismo, se prevé que durante los próximos días puedan registrarse nuevos máximos de caudal, dependiendo de la evolución de las temperaturas y de la disponibilidad de nieve en los sectores cordilleranos. En este con",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-30T15:15:35.3535-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
    "origen": "senapred_web",
    "regiones_extra": []
   },
