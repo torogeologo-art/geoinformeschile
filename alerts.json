@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T21:15:38+00:00",
+ "generado": "2027-01-01T00:43:14+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
@@ -8,6 +8,50 @@
  },
  "total_vigentes": 25,
  "alertas": [
+  {
+   "id": "baae62baf8ba",
+   "nivel": "AMARILLA",
+   "tipo": "incendio forestal",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 360 hectáreas Observaciones CONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica. Recursos Cuerpo de Bomberos de Colina-Lampa y Tiltil 6 brigadas, 3 técnicos, 4 helicópteros, 2 aviones cisterna, 1 avión de coordinación, 2 camiones cisterna y 1 unidad de prevención CONAF En consideración a este antecedente y",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-31T19:17:26.2626-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "c88f8ff92699",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se modifica Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A728 Probables tormentas eléctricas en precordillera y cordillera. 31-12 03-01 Abrir aquí Aviso A729 Precipitaciones normales a moderadas en sectores de precordillera y cordillera. 01-01 03-01 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota modifica el evento de la Alerta Temprana Preventiva a evento m",
+   "region": "Arica y Parinacota",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-31T19:06:44.4444-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "Parinacota"
+   ]
+  },
+  {
+   "id": "818ab5121834",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Monitoreo Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) se encuentra vigentes los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Enlace Aviso A728 Probables tormentas eléctricas en sectores de precordillera y cordillera de la región. Abrir aquí Aviso A729 Precipitaciones normales a moderadas en sectores de precordillera y cordillera de la región. Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Tarapacá mantiene la Alerta Temprana Preventiva por evento meteorológico para la provin",
+   "region": "Tarapacá",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2026-12-31T19:01:40.4040-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "05a5134da084",
    "nivel": "ATP",
@@ -23,20 +67,6 @@
    "regiones_extra": [
     "de la Antártica Chilena"
    ]
-  },
-  {
-   "id": "4e02487e05b3",
-   "nivel": "ROJA",
-   "tipo": "incendio forestal",
-   "titulo": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 295 hectáreas Observaciones CONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica. Recursos Cuerpo de Bomberos de Colina-Lampa y Tiltil 4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 2 camiones cisterna y 1 unidad de prevención CONAF En consideración a estos antecedentes y en base a la información",
-   "region": "Metropolitana de Santiago",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-31T14:16:35.3535-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "e95298b5f708",
@@ -96,22 +126,6 @@
    "regiones_extra": []
   },
   {
-   "id": "926645c7dbef",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Arica y Parinacota: Alertamiento Pronóstico Inicio Fin Enlace Aviso A728 Probables tormentas eléctricas en precordillera y cordillera. 31-12 03-01 Abrir aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota declara Alerta Temprana Preventiva por tormentas eléctricas para la provincia de Parinacota y la comuna de Camarones , vigente desde hoy y hasta que las condiciones así lo amer",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-30T15:45:27.2727-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
-   ]
-  },
-  {
    "id": "eb1ecb511a49",
    "nivel": "AMARILLA",
    "tipo": "crecida de río",
@@ -150,20 +164,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-30T12:28:13.1313-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "0c9f8e58eec4",
-   "nivel": "AMARILLA",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) han sido cancelados los siguientes alertamientos meteorológicos para la Región de Tarapacá: Alertamiento Pronóstico Enlace Alerta AA216 Precipitaciones moderadas a fuertes en precordillera de la región. Abrir aquí Aviso A712-3 Precipitaciones normales a moderadas en pampa, precordillera y cordillera de la región. Abrir aquí Aviso A695-3 Probables tormentas eléctricas, preferentemente durante la tarde-noche con precipitaciones aisladas, en precordillera y cordillera de la región. Abrir aquí No obstante, co",
-   "region": "Tarapacá",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-30T11:37:48.4848-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1531,20 +1531,6 @@
    "url": "https://t.me/SenapredChile/1708",
    "origen": "telegram",
    "sae": true
-  },
-  {
-   "id": "876e08e470cf",
-   "nivel": "ROJA",
-   "tipo": "incendio forestal",
-   "titulo": "Se cancela Alerta Roja para la comuna de Queilén por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por Conaf &nbsp;respecto al incendio forestal en la comuna de Queilén, se informa el siguiente detalle: Nombre del incendio Chomio Superficie 0.4 hectáreas Estado En combate Observaciones Incendio forestal con actividad subterránea y ya no presenta amenaza a personas ni viviendas. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED Los Lagos cancela la Alerta Roja para la comuna de Queilén por incendio forestal, que se mantuvo vigente desde el 01 de diciembre",
-   "region": "Los Lagos",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-12-01T22:59:45.4545-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-queilen-por-incendio-forestal-2026-12-01-19-01-37",
-   "origen": "senapred_web",
-   "regiones_extra": []
   },
   {
    "id": "57b697f77469",
