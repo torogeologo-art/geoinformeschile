@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T07:42:27+00:00",
+ "generado": "2027-01-01T16:07:25+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1075,6 +1075,13 @@
    "comuna": "Alto del Carmen",
    "noticias": [
     {
+     "titulo": "SENAPRED declara alerta roja en Alto del Carmen por desborde de los ríos Huasco y El Tránsito - Atacama Noticias",
+     "medio": "Atacama Noticias",
+     "fecha": "2027-01-01T15:30:17+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcXlxSE5RdjdKaEVHMDJHLVBqajdWWGQzRHFkZXhqUWRmS0lQX0M1RkZYRGcyMGlZQ0ZmajdaeHpqVThvSTdiSmlFYWlMUXpqSmJGZUJwQ0V2cUNwWU1Zc2g3N3dFcXRDYkJvLV9EeDVMOWN5RDl0V1IzWWUtTGdacF93SnZGU3dPa0RYNjV5LVg5UkxKWDVCVndmWUZFenhscTZ2bDZ5eS1PZ0d0Z05pVnQxNWRWb1dBSExzNGc0YUdqVjluS3A1bC1ld2ZqXzhNdmc?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde - Medio digital El Zorro Nortino",
      "medio": "Medio digital El Zorro Nortino",
      "fecha": "2027-01-01T02:05:29+00:00",
@@ -1135,13 +1142,6 @@
      "medio": "Medio digital El Zorro Nortino",
      "fecha": "2026-12-26T02:46:16+00:00",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmxXZ0gwanZ4SXp0NFBzQnhWd2Vjc25nNGtVY0ZVUTJXVUdFY29PVE5xa09HaFJsOWtReTNQS19MekN6WG1pa3REeE10NnctVUQ1YWdjd2NJRExPUWdpN3d1SEJUb2V6ZVpSeFg0bWhNc1RGNXFxWUszaFIzdWxYa1pOWnhzUlpOZWRfWjJPSW5BSFVzTEhNdU9pNG1FUE8wWENMMHgwZGlIUEF5eENzN3ZIOGsyUXktbEhrdkFiMA?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Columna de El Zorro Nortino: “Del derrame a las disculpas en Pascua Lama y los Bronces: el manual de la misma consultora” | Medio digital El Zorro Nortino - Medio digital El Zorro Nortino",
-     "medio": "Medio digital El Zorro Nortino",
-     "fecha": "2026-12-23T02:35:58+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdXREMXprcU96a3RycHRPVTdqQnlxSWh2UVY4bjk0VDE2SlE2UC14RWlQMjRnSUxxcVZXYW1OZU1md1VwOUFFTnVEWjNuRllnVU45N1I5ZVlqcEFNNVYwZTkzS0RudXozUDYtbzFTQ0kwSmZpYTE5RENsS2FTem0xYTdJOWNvZkpUT01JQzc5RUJ6dFdlNzZmYTV3d2tiR3I5S2o0SHBSbmJQeWFkc1RIazZ2bjlOd2JEb0Q3eGN5RkNFQ2M1dmw3ZzZBODllRWNkNXQ2bzc3LTZYQ1VPSkdjQXY5VjVLRHdmMlJyNUF3?oc=5",
      "sector": null
     }
    ]
@@ -4226,6 +4226,13 @@
    "comuna": "Camarones",
    "noticias": [
     {
+     "titulo": "Hasta 15 milímetros de lluvia podrían caer este viernes en la cordillera de Arica y Tarapacá - Radio Paulina",
+     "medio": "Radio Paulina",
+     "fecha": "2027-01-01T09:35:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGp2Q0Nrb0t6VVpkdkxFRC1zbTdtak9RVEtuSXNCR3pKNEhCUU9MYkRGYWw4OXdramFoZ0kyRXd6UmJSRjRfb25VRjVEamZCamNzZGtTSXZmR3VhM0xWamdGejJLbFVYRkl0TXQ5bGFwXy1JUDdUaUp2M0ltZldnazYwNTJqRndq?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Masivo corte de luz en Arica y Camarones: autoridades piden explicaciones por falla en subestación - Radio Paulina",
      "medio": "Radio Paulina",
      "fecha": "2026-12-29T23:50:50+00:00",
@@ -4286,13 +4293,6 @@
      "medio": "Meganoticias",
      "fecha": "2026-12-16T08:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV1puU0h2OXNoVl9TQkY0ZU1BQjFTUGozZU1YOEFMY2tNeXpTTzFvNFAwNE1qS3VOcWpKZXlCVnRoZzNYc1FOWTkxZWpPMVdPZ09CTmh2cVRMYkVDWUxFaktZNnpKQUFpSkQ4NlpyMktaX0h5M1RpUUpwci1UeDhLWU00U2hzZm9EWXNEVDJ3cjAwWi1oRFVCZExFRWNFaExZREI0bktSZTJvVnNLRS1wc3Y0ZnQ3LXFzcHFlUG5NUGw0MUtQcUoxMjRVNGthZjg5M2xFVGp0SjhPamN0SDZZdXh1d0PSAeoBQVVfeXFMTm9MVWpMR01TVVo3LXl1OE5Pcnl4cmxkWGRRQWpfZ2hlczY0dTRnQUJTX0RublZUNDl1bFZqNzhoSi1tQ2hXVEhqaUpFdGtaOVYwb1NzM1ZjbUhGdFNCNTZPQy1KdDFXOXhNQkFsN3I0aFdwWUdtZ0VkNXdENHhHVm9NZ1B2dUhCeDdvNGx0cy1lQWg2Zng1R2I5TWlqQ1R0aUlQdHVUMTNKbmpMSkU5Mk01T0F0bzRKX3c2VnlGcUF1TDR0eU5uQUQtUDdKRy1fUXZrbGEzdVNWR0g2TUdWbXdiM0t2cjZwd2JB?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Putre, Camarones y General Lagos tendrán juzgados de policía local al 2029, anuncia el ministro de Justicia - Radio Paulina",
-     "medio": "Radio Paulina",
-     "fecha": "2026-12-12T08:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOelVDSHRWTzdjRnVfbW5KMnlUb0swVEwwMkhWbzhic2Vxb0R2SUtETWlJWmJsR2JWbEpTdmFUZWdJUTVvRHZqM1pHczdvMEQ4ZFNQQjdiTXBTVXY2UURwTTZ0TVJyVW51WEhFSHZyM201YWt3TzNYclFWVHFEWG9udnVsaE5FdUUyMHR6WmhkY2xLdjdBcFRRZ1pla1A3RmxIamNhV2djQ2NZd2hSMTl3cnNlZDlQX2NyVmoySGdVQlFzdjRqTGpWZ01Xc05Sb1VwVTFMWHRkVXM?oc=5",
      "sector": null
     }
    ]
