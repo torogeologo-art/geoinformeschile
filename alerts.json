@@ -1,13 +1,43 @@
 {
- "generado": "2027-01-01T18:00:07+00:00",
+ "generado": "2027-01-01T22:17:41+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 25,
+ "total_vigentes": 23,
  "alertas": [
+  {
+   "id": "d98718a07318",
+   "nivel": "ATP",
+   "tipo": "tormentas eléctricas",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Los Lagos por tormentas eléctricas",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Los Lagos: Alertamiento Pronóstico Inicio Fin Enlace Aviso A1 Probables tormentas eléctricas en precordillera y cordillera de la región. 02-01 02-01 Abrir aquí En consideración a este antecedente, la Dirección Regional del SENAPRED Los Lagos declara Alerta Temprana Preventiva regional por tormentas eléctricas , vigente desde hoy y hasta que las condiciones así lo ameriten. A partir de la Alerta Temprana Preventiva, se llama a",
+   "region": "Los Lagos",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2027-01-01T18:03:19.1919-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-tormentas-electricas-2027-01-01-18-05-38",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "ede93d006516",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se cancela Alerta Temprana Preventiva para las provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se ha cancelado el siguiente alertamiento meteorológico para la Región de Magallanes, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Enlace Aviso A724 Viento normal a moderado en pampa patagónica sur. Abrir aquí En consideración a lo anterior, la Dirección Regional del SENAPRED Magallanes Cancela la Alerta Temprana Preventiva por evento meteorológico para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine , que se mantuvo",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2027-01-01T16:48:53.5353-03:00",
+   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
   {
    "id": "859792d79d64",
    "nivel": "ATP",
@@ -242,22 +272,6 @@
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03",
    "origen": "senapred_web",
    "regiones_extra": []
-  },
-  {
-   "id": "e022cdc7745e",
-   "nivel": "ATP",
-   "tipo": "viento",
-   "titulo": "Se modifica cobertura de Alerta Temprana Preventiva para las Provincias de Magallanes y Tierra del Fuego y la comuna de Torres del Paine por evento meteorológico",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A724 Viento normal a moderado en pampa patagónica sur. 30-12 31-12 Abrir aquí Adicionalmente, conforme a lo indicado en el Pronóstico Especial para el Paso John Gardner del Parque Nacional Torres del Paine, las condiciones estimadas entre el miércoles 30 y el jueves 31 de diciembre son las siguientes: •&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp",
-   "region": "Magallanes y de la Antártica Chilena",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-29T20:03:00.000-03:00",
-   "url": "https://senapred.cl/alerta/monitoreo-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-evento-meteorologico-2026-12-26-16-32-01",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "de la Antártica Chilena"
-   ]
   },
   {
    "id": "23cc96abae69",
@@ -628,7 +642,7 @@
    "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentran vigentes los siguientes alertamientos meteorológicos para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A717 Viento normal a moderado en cordillera austral norte, cordillera austral sur, insular central, pampa patagónica norte y pampa patagónica sur. 26-12 28-12 Abrir aquí Aviso A716 Precipitaciones normales a moderadas en cordillera austral norte y pampa patagónica norte. 27-12 27-12 Abrir aquí Asimismo, fue cancelado el siguiente alertamiento para la región, de",
    "region": "Magallanes y de la Antártica Chilena",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-25T17:56:16.1616-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07",
    "origen": "senapred_web",
@@ -658,7 +672,7 @@
    "descripcion": "Según el análisis técnico de CONAF las condiciones atmosféricas previstas determinan zonas con alta probabilidad de generación y propagación de incendios forestales. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. La declaración de dicha alerta se constituye como un estado de re",
    "region": "Metropolitana de Santiago",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-25T17:33:10.1010-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52",
    "origen": "senapred_web",
