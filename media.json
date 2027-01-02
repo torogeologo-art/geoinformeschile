@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T16:56:10+00:00",
- "desde": "2026-12-31T16:56:08Z",
+ "generado": "2027-01-02T17:17:59+00:00",
+ "desde": "2026-12-31T17:17:57Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -15,7 +15,7 @@
      "canal": "Limitless Planet Español",
      "publicado": "2027-01-02T02:35:52Z",
      "live": true,
-     "score": 3.81,
+     "score": 3.77,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +33,18 @@
      "canal": "Te Afecta News",
      "publicado": "2027-01-02T14:58:22Z",
      "live": false,
-     "score": 5.84,
+     "score": 5.81,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "AeLFiO5yXYc",
+     "url": "https://www.youtube.com/watch?v=AeLFiO5yXYc",
+     "titulo": "Alerta por graves inundaciones por deshielos en Alto del Carmen: Cerca de 280 personas aisladas",
+     "canal": "Meganoticias",
+     "publicado": "2027-01-02T14:24:43Z",
+     "live": false,
+     "score": 5.76,
      "verificado": false,
      "embeddable": true
     }
@@ -62,7 +73,7 @@
      "canal": "🚒 Kako Mena 132 🚒",
      "publicado": "2027-01-01T22:33:53Z",
      "live": true,
-     "score": 3.47,
+     "score": 3.44,
      "verificado": false,
      "embeddable": true
     },
@@ -73,7 +84,7 @@
      "canal": "La Serena Drone",
      "publicado": "2027-01-01T21:36:43Z",
      "live": true,
-     "score": -3.61,
+     "score": -3.64,
      "verificado": false,
      "embeddable": true
     }
