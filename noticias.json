@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T10:06:31+00:00",
+ "generado": "2027-01-02T16:56:07+00:00",
  "nota": "Titulares de prensa con enlace al medio original. Recopilación automática, no verificada en terreno.",
  "zonas": {
   "arauco": {
@@ -1075,6 +1075,13 @@
    "comuna": "Alto del Carmen",
    "noticias": [
     {
+     "titulo": "Alcalde de Alto del Carmen solicita apoyo de maquinaria ir en ayuda de vecinos afectados por crecida y desborde de río - Atacama Noticias",
+     "medio": "Atacama Noticias",
+     "fecha": "2027-01-02T14:31:38+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMGpuYzktcm0walo5TGd0VXlrTlhPN3I2cG1icG1kTmtORUZMR0pQeXFnOGREekFSOUg4SGxEenBXcUJqcVlSbEg0VVBzM3dISEdzcjRHeFpJd25kaWU5SkpUTFNrZS1tdTJlRFBrd1NUaWhkOUV1Z2JOb2NZdzJVOFhvLWRjQkUzcUoxemoxclJEOEd4NEJuR1FLTVlpb2VoT2pQX3hpbTdlc3NmdzVwRktnRHkwcjJPbHhfWTZfaU1keUVTdjYxU09UZlJkUllOdGdCV2NVdi1PNTRtM1NJNGRkdl91QXBlTTJBUHZmT2g3c2c?oc=5",
+     "sector": null
+    },
+    {
      "titulo": "Alto del Carmen: Carabineros rescató a mujer que fue arrastrada por río El Tránsito - G5noticias",
      "medio": "G5noticias",
      "fecha": "2027-01-02T03:13:54+00:00",
@@ -1135,13 +1142,6 @@
      "medio": "NOSTÁLGICA cl",
      "fecha": "2026-12-31T15:00:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHBRWnNhMlRHQjFOUWVwTF9hZm9qNm5xbDhWRUg2czQxOWFNdFd2RlM5TlFxR2dsbFZqc3ZRY19TcUdKcTZpcXU5T21mM2J3aVRTUmp3a1pjZ1A2ZU5NUHZ2am50Sm5lS1AyUmNvd2FyLXpjX0dTQTZZTnF3LXRvZXFCUndyb0gzWE92aXlfT2Z3Y3UtR3kycEZJQ2RWY3BWRFJQZ1ZR?oc=5",
-     "sector": null
-    },
-    {
-     "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde - Medio digital El Zorro Nortino",
-     "medio": "Medio digital El Zorro Nortino",
-     "fecha": "2026-12-30T19:38:51+00:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2FVV29rYlNZRWVtMFdvMVRnc1lVQ1QtS3RyeXhVWWJpckctdWtXbWh2TmFNdGE5NHhXZ3JsSXlvcTFsdDUwdmx2RHoxY2ZRN2xCTjM5SWx4Nl9qNy05ODZxX2ZfMFdoM21jWGpyYXVqLVdLMUZaRDhEOWlXYnFEZnNocGlCbWk1a2xweDhkeTdiMUREQ0x5Nm1YZkJQX1pKU25TMUhZQ1dGblVDTkE1UVVn?oc=5",
      "sector": null
     }
    ]
@@ -4533,105 +4533,85 @@
    "comuna": "Atacama",
    "noticias": [
     {
-     "titulo": "Río Huasco: Aumento del caudal se acerca a su peak - 24horas",
-     "medio": "24horas",
-     "fecha": "2026-12-10T17:51:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkJrNzAyUEczWHJpVkNqb0RxbG1EMFZWeXk0dU5QSzRNZ05fdFhjS1R0a1VWajRLeVBoRFdiaFpKbHZwbmRLLXBxY0JrbEt0SklKcjRGTTYtOW9mc2Nic3QxOUxrTzdwekRnVUVaM1d2YjFVQWludy1tZUo3dU1peFRMWXlKNW9GZVpCVkVjMTNTc0FRQi1CVVN0TTJGeUx1SlHSAacBQVVfeXFMTWdLdkNoV2RqaFFpVk5PNGdDc3ZGQnVmMmhZMF9OTkFndFNmZVQ4VVYybHZsTzZLbEtVYnRRWUJCRjdaU2phWlVWT2ZRWG9CT1daVHpIandHOU1ydXlfRER0ekNpeEstMG82Y0ZLNlhMYmRjbHJNd3d4ekJQWmpPM0NGQzlnVG9NOEFweTBVUHlKMm1TclNHUjBZQmxGeVFWZXdZM21HTnM?oc=5",
+     "titulo": "Desborde del río El Tránsito obliga a evacuar a 15 familias en Alto del Carmen: Senapred actualiza balance nacional - CNN Chile",
+     "medio": "CNN Chile",
+     "fecha": "2027-01-02T16:38:40+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTg2bThWVjNCa3ZqeVJsTEZsU200RzFCVE11eUlfV0dRNU5pYmd4QmhxemxmT0xCVS1Md1hGU0M5eEM4V1R2emlidWduZUhCQ2MtakJabkctemU3M3UzU0UwSnJzNXBuallxZ09uTUhmcmdtX3ZZNlc1YlhLcXlSeGNzdC1sVjdQVTdoWUZJYkxuMnZXamVVOA?oc=5",
      "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
+      "nombre": "río El Tránsito",
+      "lat": -28.94022,
+      "lon": -70.26069
      }
     },
     {
-     "titulo": "Región de Coquimbo: deshielos causan estragos y crecida del río Choapa arrastra techo de casa - El Observatodo",
-     "medio": "El Observatodo",
-     "fecha": "2026-12-08T20:17:04+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFVGTmlEYUxUMW5uaTAzTC1KMTVuTjVZbVhlOGtfOTUtSzk0SmVHZm9OQVZjQjlWQ1FxYVRtSXV3U3N3czlYXzhRNE5mbGhTRGVGeHB0MS1Ic2ttcXhMOUF2QjNCRWwwem1Kd3hfTEVRSlo2d0VDMmdpc3JEWGc1WndSbC1TT3VrWUk3WWVia05QWUpScTNQX3FkYnJHaVkxSW0yQ29KMEhiSVlqaVdBQWtLN3Y3enV3TWktZkdKWkZhUTE0dk0zNA?oc=5",
+     "titulo": "Emergencia en Alto del Carmen: 279 personas aisladas por desbordes de ríos en Atacama - Madero CL",
+     "medio": "Madero CL",
+     "fecha": "2027-01-02T14:47:55+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmI5d0pEV3pfT1RxdmlqMXJVV19jNzJ3dkxrU1hqamlvTUUyUDVzUEhpZng2ZnFMN1ZkeV95dTdjajd0ek81UDdwOU5LT1FEcGVpUGpieWtsRHFlTFhERUgtdnNtWTFRaTlVd3NjM1AxSTZuemFoYVc2NmdLTkFlWW5fMDU0U2pZcWV2SUludGJMakdPU1BxYkQyS05ROFhxVUUxX01B?oc=5",
      "sector": null
     },
     {
-     "titulo": "Mantienen Alerta Amarilla en Huasco, Freirina y Vallenar por crecida del río Huasco - NOSTÁLGICA cl",
-     "medio": "NOSTÁLGICA cl",
-     "fecha": "2026-12-07T21:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlJCN3ZFOXViVDZ4ejNhLW9qSFlzalBTeDRtd1pWM0ZmUzNaR0dsYWpBcEE1UDhvNGtjaHdkNWJ4Z18wUHhQYnFad2hLNW5EdWtLQnFKUndROW5YQVZwRlZKSXJXM2R0VDlsWmRiaUw0SnVESFQzNldWNXFnTk9CUW5FaG5NRm1uM3I2MjJaRmRDMS1YUHRKS1BocjEtT0E1SjZ4Zmg0bTVvQWFLTGc?oc=5",
-     "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
-     }
-    },
-    {
-     "titulo": "Colaboración público - privada permite reforzar trabajos de encauzamiento del Río Huasco - Radio Atacama",
+     "titulo": "EDITORIAL | RADIO ATACAMA ¿Hasta cuándo? Atacama comienza el 2027 pagando peajes cada vez más caros: ¿quién defiende a los automovilistas? - Radio Atacama",
      "medio": "Radio Atacama",
-     "fecha": "2026-12-04T15:25:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFI1SU5XcXBEdzZEc0d5V01HZ1BONXJVaVh6T2dXcmhpSGszLXZVT0QtVGdhd3BlVkozZk1pYndCaUVnM2JHbEo1WnNWUU9VM0NReG51Sm14NENnMDc3REJwV25DWlYweElsRzBXMTdkd1JEeU5EZ0EwUm1ETy1qcjk2ZmowYzBFdDR1TVFVQUs1NC1ST1JKaXFUQlRDTjI0MnVVeWp5Tzc1R1hleTUzUVk0a2Nra1U?oc=5",
+     "fecha": "2027-01-02T02:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUk9xWDg4cmJ2QlZONWNhN2JMNU1rTm1oRndwZ0p2UG5fM2ZIVUFfSnl3dUVIQVlTNE1Xa3ZPYnRtc1Y4QnJEV3IxUFFCSW5CeElTbjZYb0Y3dU42QjN3NmZ1RmlYVWFYclhkRjdrc1R1Tl9XYWtBUzF2cWptS0JPZUVuWlBuclljTXB3RXhnb3VCMEpsYjhrV3RQZk11bXhaYmZldlVTRG4zVFNkaGRoSTlkTFRLazlTbERpdEhBQzFqTml1SzQ3NFZISQ?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Rescatan a cuatro personas atrapadas en el río El Tránsito - Radio Atacama",
+     "medio": "Radio Atacama",
+     "fecha": "2027-01-01T22:22:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFFlUnZBM2dJR2RJSDJXNllKMVVZZ0g1MTl6VmJNRWxUeWFsdDU2c0NEZnJuckp2SHNPc0ttc3ZrT3F5TWhmSHdTVGpyVWEtOTl3Wkw1OWNYd3ZHNlVDZWZKZDh6ZEpyeEkzUUtpVGg1SmNGQXlhUERvRHBQbkRQRU15LTkxUFZnWTFXdDJtMGJmUmN5WmdabndtM2FnYW8?oc=5",
      "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
+      "nombre": "río El Tránsito",
+      "lat": -28.94022,
+      "lon": -70.26069
      }
     },
     {
-     "titulo": "COLABORACIÓN PÚBLICO-PRIVADA PERMITE REFORZAR TRABAJOS DE ENCAUZAMIENTO DEL RÍO HUASCO - Tierramarillano",
-     "medio": "Tierramarillano",
-     "fecha": "2026-12-04T08:00:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFU2X25Sal93ZzVDWEhodHVzQklqcEFlRTF2N2xGNXpnSDYxeUw0QlVndVZpcjBuRUUwMnVNTkNGZ1VfelVtZ1F4RVBLVEc0VHZvXzNHRU9DVDRueWtGdXJvLWJBUlc1ZTd0WkpLYVczeHFfRXE3NFZJLTNWVUtwSTV1eE4yWEg1bXViMXZhWlNESXYwRnpmTi11c1Axc2J6NTBLNHRaaWJ2bDFFX2VSTHRscWUtZzczQWp3NWF5MkgtT2s?oc=5",
-     "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
-     }
-    },
-    {
-     "titulo": "Colaboración público-privada permite reforzar trabajos de encauzamiento del río Huasco - RadioGennesis",
-     "medio": "RadioGennesis",
-     "fecha": "2026-12-03T21:06:32+00:00",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUW80ZFlDZC1FakJNMmZtaWtQWmhLak9VMkJEeFZMdWozRzNQUmhRT09vVlJ0eVVzMEtGQ0tVejZZQ1A3WDlXRzdaSDZWSG55Yzk5WXdNNEZSTHpQTHo2QlBrWlpvTzhLODBWSmlFaDBGNGpFbmpRLVBubllHZ3pna241dHVpNF84VFZiVGZicG9QdTcyYUJiZTF3Sk0xSFRzd3ViT3BTWnlBY05LVG1mMWtRRGd1YU5UeTlfZ3hqZWY4dFR3X0E?oc=5",
-     "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
-     }
-    },
-    {
-     "titulo": "Aumento del caudal del río Copiapó obliga a tomar medidas preventivas en accesos a Puerto Viejo - Atacama Noticias",
-     "medio": "Atacama Noticias",
-     "fecha": "2026-11-24T23:01:50+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYXdCQWJWS3IwOWI2UGFwTXpxOFphNWtQREtlazFjcm5DQmJTQTBhWW9rYVQ2MGtvSXhlUWM3YVF5RnJEbnJkWTB6TTVXRFZQNmRBVFhqZUoteldEMU5sY3hfajBZTTlTby1YYmt6UHBVZnVEc3l6eEFLQVRZRTlqNzRMMUljZ2dvVHltcGYtMFFxOTBua3M1YnltcEg5R0tDWWRvYjFER0gwTGNESEZDRmhPOURRM19vUmJCcnpTcF9wSG9ONHY2a3g5QmRVYnhRWFlweA?oc=5",
-     "sector": {
-      "nombre": "río Copiapó",
-      "lat": -27.53921,
-      "lon": -70.27293
-     }
-    },
-    {
-     "titulo": "Río Huasco podría alcanzar 60 metros cúbicos por segundo en diciembre: ¿está preparada Atacama para nuevos deshielos? - Madero CL",
-     "medio": "Madero CL",
-     "fecha": "2026-11-20T13:00:33+00:00",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1JsSHZFQk1sbEl2cUNrdndWSG5GTWVUSDIzdHhKb2pDTHV6Z3FuMm4tRllxckNhV3dhbUtQNzBRY3hjYzlETHdBZU9FMVo1NzREc2Q0TTRFeHprZXNWQzh2Ynd4UUQxcUJoVjhrSEhGVFNDbExFUXlTamtIM2JvdFpXY0tmY2xsalIzanlpVFZuYU5kRVNiMXZka0w4aDl4RnV4elpKN3NpdDRmUTA2cDhCRHVwandKcXd5eWNLZHM0N3RzMDVxM1JCb2tVUQ?oc=5",
-     "sector": {
-      "nombre": "río Huasco",
-      "lat": -28.55575,
-      "lon": -70.83226
-     }
-    },
-    {
-     "titulo": "Refuerzan trabajos en el río Copiapó para evitar desbordes y proteger caminos y sectores agrícolas - Radio Maray",
-     "medio": "Radio Maray",
-     "fecha": "2026-11-19T15:43:20+00:00",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdldlMUJscy1fRjB2VzQwV0p5NncxZ3NyY1QxMkllVXBTVkhINFl5UHQxZktKb0VMTzhXdTZqSjJvbS1mcmo5QkFjRkZTV1dRSTZMcm50ZWZpNTRnMm1vR0JWSnZtaUxWSUNkbTM5alpNMS02eU96eU94bDZSekpQMXNOYWxMM3pINnRoQkJhWUNOaFdEMnJxYWtpb3RDa3BQcU5ndmNrN21Ia21JSl9FaWhMSFA4WUtFX2J5NDNVV1lZNDUtcWh4dFJfODZIUDVhblloX19B?oc=5",
-     "sector": {
-      "nombre": "río Copiapó",
-      "lat": -27.53921,
-      "lon": -70.27293
-     }
-    },
-    {
-     "titulo": "Freirina: 63 evacuados y daños por crecida del Huasco - NOSTÁLGICA cl",
+     "titulo": "Rescate en río El Tránsito moviliza a equipos de emergencia - NOSTÁLGICA cl",
      "medio": "NOSTÁLGICA cl",
-     "fecha": "2026-11-19T15:37:12+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNFVoODlncG9ONU5pdFFMLU9MZjloZk1ydS16by1hRkdRWGROb21Ha3YxYUQ4RmVLUVY3dWJDc1l1eHJuc1dpd0JoTVA3Nm51bHZOQWtGVUdwUDZ3dDhtSG5peFhRRl83dnFlTFNpY2tQZnhOTUR1NExhbHhfb3A5OXpiNlZzU245d0FFdkVJYm1xbnJXZmd5MGdPdTJhRzdrNWZQeUR1UmU2S2pJSG1nbE9NM0NPZ0ZEOThua3I2QVFfQQ?oc=5",
+     "fecha": "2027-01-01T21:30:35+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEl1SEozUV9sTmxNRUE3WU00eGRPVE9vOEUzeTYxTHJ1cG51LWc2SW1lcEl0bTBJQno3TUpWOFQ4X0VyZHRGNHJYbnlzRVo1UkFBZk9SckJHeTRpbWFZQUN0bm5YRlg0VklMemQwMjNoTVVjWjBBd1g2alpIVGpIM1R6R1BrZnptOTdtRnNrb1Y5Z3U4MC1GaDhhN1VtS1MwUHpqZ0VDdFplZVRQcWxLa1k4eTRoYm4tY01ubmgxQ094YXJ4czF1MlA3UlRNSmVDcFE?oc=5",
+     "sector": {
+      "nombre": "río El Tránsito",
+      "lat": -28.94022,
+      "lon": -70.26069
+     }
+    },
+    {
+     "titulo": "Fiscalía y Dicrep coordinan remates de bienes incautados - Radio Atacama",
+     "medio": "Radio Atacama",
+     "fecha": "2027-01-01T15:24:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzg5VnNzdWp1U3IxbFhqbzZkbk13NldTTWNxYW4wNjVPejh3U3Y4VjRTZVJGMFc5akFaNXNJS3N0Y2RUQWNvalpodEVSNkc4NmlZR0JQYjdrT3BjN2E3a0J3RlNNOGRmeUpNXzdiOHEySk5MVEd1YUhIZUZGTC1LNzNzUldkZXNMZHBqOXhDSEdrV2h5cVlIalFGc0RsN0J5cE4zdTdlXzhpbmF4NXh5c3g3eDV0TU1r?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Embalse Lautaro llega al 85% y podría verter agua pronto - Radio Atacama",
+     "medio": "Radio Atacama",
+     "fecha": "2027-01-01T13:49:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXRiZU41bGhOOElTNVpnQmR0Vm5JT2xRWjRmZnVoNTQwVWdVUDl5amgtRHBfQVFqU3hWU1pLMkVjYW0zSXhDeWdYY0dpR25QZFh6b2JQS1d5YXZGU0R2Uy1sQVhacW9FSmtxcUk0NmpWUWhrUl9sRlZCMmkyUmJRM1BYNjZob3NYWG44QjQwRWd3QVNjTlFTUnZRLVkxUnNMY2c?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Huasco: persona fallece tras una emergencia en el mar - Radio Atacama",
+     "medio": "Radio Atacama",
+     "fecha": "2026-12-30T23:10:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjZGbnZCSEp4TWdEbG1CckFQRlJkQnViU3poUTlZa01aYnZ5UWFRWGdHQWVSWW9KanlOVlJVdHZxM243djgwT0ZXeFZxTXJCMi1tZGFLY01wakE4S1R6bnByS0tIS2ZQMmVWVWY0MXpHS1VBRVhaS0JRaHo2YzJiRmxOLVlVc2xHUE81eExsbFpVVHhUdEJzWE9HNFpZWE5fR1ZDWEtR?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Crecida del río Copiapó mantiene cortes de tránsito y alerta preventiva en Copiapó y Caldera - NOSTÁLGICA cl",
+     "medio": "NOSTÁLGICA cl",
+     "fecha": "2026-12-30T10:32:42+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1RlQ3VIY3J1YlZoV0lUWFB1VTFTcVRFdGQzV0dCSndJeWd0emt0cnVPRVRtZVNOb1AycFdHMDVSQXhsYng3WEg4a0pVSzBucFdhVHNPSEdmbTRnMkg4TEVBSXhYRFVScURTRGNXWVA3MDdNRlFuZlFobTFHamhKMW5kTDJvcU40MzI4ZWR5bFlobUZ6clNmRlJlOTJoa3pjc3VIeUEyc0VhN2JtcEZseFFjOTAxREV5b2Qw?oc=5",
+     "sector": null
+    },
+    {
+     "titulo": "Alto del Carmen sigue bajo Alerta Roja: 279 personas aisladas, 10 viviendas dañadas y riesgo de nuevas crecidas - Madero CL",
+     "medio": "Madero CL",
+     "fecha": "2026-12-29T16:00:21+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2FiTy12Smx3eF90bjQ1TTBNVlExVlBqMk5xUkxoeUYwOWxlaWh6Sll5ZHFoUm4tQ0tlWUxVQVF3Rm5VdGlqaFVCeXE3V280OVpRZVZ6aG1oLXljWERUeWpGTEZxelE5cmhGQmVEQUlQM1dOOTdzbURCNkhsNnJtYmJia190UEVrSU1ESjBOOUZaYkoxWXMwZmctWmFsdm5pdjBhWTlrT2p4NklKbjl6eWVpamxYU2lpdEUxN01EWDVKZ1JKTlVR?oc=5",
      "sector": null
     }
    ]

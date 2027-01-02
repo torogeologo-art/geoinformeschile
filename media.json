@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T10:52:53+00:00",
- "desde": "2026-12-31T10:52:51Z",
+ "generado": "2027-01-02T16:56:10+00:00",
+ "desde": "2026-12-31T16:56:08Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -15,7 +15,25 @@
      "canal": "Limitless Planet Español",
      "publicado": "2027-01-02T02:35:52Z",
      "live": true,
-     "score": 4.31,
+     "score": 3.81,
+     "verificado": false,
+     "embeddable": true
+    }
+   ]
+  },
+  "alto del carmen": {
+   "comuna": "Alto del Carmen",
+   "region": "Atacama",
+   "alerta": "ROJA",
+   "videos": [
+    {
+     "id": "1XhnsgETdl8",
+     "url": "https://www.youtube.com/watch?v=1XhnsgETdl8",
+     "titulo": "Alerta roja en Alto del Carmen: 279 personas aisladas y 45 sin agua potable",
+     "canal": "Te Afecta News",
+     "publicado": "2027-01-02T14:58:22Z",
+     "live": false,
+     "score": 5.84,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +51,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2027-01-01T03:12:29Z",
      "live": true,
-     "score": 5.36,
+     "score": 5.0,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "1nylVoCllko",
+     "url": "https://www.youtube.com/watch?v=1nylVoCllko",
+     "titulo": "🔴 EN VIVO : Bomberos de Chile , Despachos y Emergencias en tiempo real",
+     "canal": "🚒 Kako Mena 132 🚒",
+     "publicado": "2027-01-01T22:33:53Z",
+     "live": true,
+     "score": 3.47,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +73,7 @@
      "canal": "La Serena Drone",
      "publicado": "2027-01-01T21:36:43Z",
      "live": true,
-     "score": -3.11,
+     "score": -3.61,
      "verificado": false,
      "embeddable": true
     }

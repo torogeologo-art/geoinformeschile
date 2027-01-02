@@ -1,5 +1,17 @@
 {
- "generado": "2027-01-02T10:06:26+00:00",
+ "generado": "2027-01-02T16:56:02+00:00",
  "nota": "Puntos geocodificados automáticamente desde los boletines (referenciales).",
- "sectores": []
+ "sectores": [
+  {
+   "nombre": "río El Tránsito",
+   "lat": -28.94022,
+   "lon": -70.26069,
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "sae": false,
+   "lugar": "Atacama",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+   "ts": "2027-01-02T12:45"
+  }
+ ]
 }

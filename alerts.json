@@ -1,13 +1,85 @@
 {
- "generado": "2027-01-02T10:52:51+00:00",
+ "generado": "2027-01-02T16:55:59+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 21,
+ "total_vigentes": 19,
  "alertas": [
+  {
+   "id": "7a7d23b6da4f",
+   "nivel": "ATP",
+   "tipo": "viento",
+   "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Magallanes, Última Esperanza y Tierra del Fuego por evento meteorológico",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , se encuentra vigente el siguiente alertamiento meteorológico para la Región de Magallanes: Alertamiento Pronóstico Inicio Fin Enlace Aviso A2 Altas temperaturas en sectores de pampa patagónica norte y pampa patagónica sur (máximas entre 21 y 24 °C). 04-01 04-01 Abrir aquí Adicionalmente, considerando el pronóstico especial del sector Paso John Gardner del Parque Nacional Torres del Paine, el cual indica la ocurrencia de viento normal a moderado entre el domingo 3 y martes 5 de enero (entre 50 y 100 km/h",
+   "region": "Magallanes y de la Antártica Chilena",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2027-01-02T13:00:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-ultima-esperanza-y-tierra-del-fuego-por-evento-meteorologico-2027-01-02-13-38-34",
+   "origen": "senapred_web",
+   "regiones_extra": [
+    "de la Antártica Chilena"
+   ]
+  },
+  {
+   "id": "dbec9fe275db",
+   "nivel": "ROJA",
+   "tipo": "crecida de río",
+   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen  por desborde",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Regional del SENAPRED Atacama , se informa la crecida del río El Tránsito en el sector Ramadilla de la localidad de El Tránsito, por lo que se está realizando una evacuación preventiva de 15 familias del sector, los cuales están siendo apoyados por el Ejército y personal municipal. Adicionalmente, de acuerdo con la información proporcionada por la Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreos mantienen los siguientes registros: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Rojo 72,9 Río Tránsi",
+   "region": "Atacama",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2027-01-02T12:45:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "e69a5a442909",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Amarilla para la región del Maule por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC) , fue cancelado el siguiente alertamiento meteorológico para la Región del Maule, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Alerta AA217-1 Evento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región. En consideración a este antecedente, la Dirección Regional del SENAPRED Maule cancela la Alerta Amarilla Regional por calor intenso , la cual se mantuvo vigente a contar desde el 29 de diciembre de 2026. Cabe d",
+   "region": "Maule",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2027-01-02T11:18:24.2424-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "a1009588fdab",
+   "nivel": "ATP",
+   "tipo": "crecida de río",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Los Andes, San Esteban, Quillota, Limache, Concón y Quintero por crecida",
+   "descripcion": "De acuerdo con los antecedentes proporcionados por la Dirección General de Aguas (DGA), desde el 01 de enero de 2027 se han registrado&nbsp; incrementos de caudal en distintas estaciones de la cuenca del río Aconcagua y sus tributarios, destacando las estaciones Río Aconcagua en Chacabuquito, Río Blanco antes Junta Río de los Leones y Rio Blanco en rio Blanco, las que alcanzaron el umbral rojo. Asimismo, durante la madrugada del 02 de enero, en el tramo inferior del Río Aconcagua, las estaciones del Río Aconcagua en San Felipe 2, en el Romeral y en Puente Colmo, como a su vez la estación del R",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "VIGENTE",
+   "ts": "2027-01-02T09:30:06.066-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2027-01-02-09-31-47",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
+  {
+   "id": "8231fafbd32b",
+   "nivel": "AMARILLA",
+   "tipo": "evento meteorológico",
+   "titulo": "Se cancela Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso",
+   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Valparaíso: Alertamiento Pronóstico Alertas AA217 Evento de altas temperaturas extremas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. En consideración a estos antecedentes, la Dirección Regional del SENAPRED Valparaíso cancela la Alerta Amarilla por calor intenso para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo , la cual se mantuvo vigente a contar d",
+   "region": "Valparaíso",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2027-01-02T08:50:02.022-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "5bc93480b51c",
    "nivel": "AMARILLA",
@@ -135,20 +207,6 @@
    "estado": "CANCELADA",
    "ts": "2027-01-01T13:46:01.011-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-ohiggins-por-calor-intenso-2026-12-28-14-04-13",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "a6fc25135db7",
-   "nivel": "ROJA",
-   "tipo": "desborde",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Alto del Carmen por desborde",
-   "descripcion": "De acuerdo con la información proporcionada por Dirección General de Aguas (DGA) se reporta que las estaciones de monitoreos mantienen los siguientes registros en sus caudales: Estación Umbral Caudal (m 3 /s) Río Huasco en El Maitén Rojo 74.8 Río Transito en Angostura Rojo 32.2 Río Huasco en Santa Juana Rojo 72,4 Asimismo, se prevé que durante los próximos días puedan registrarse nuevos máximos de caudal, dependiendo de la evolución de las temperaturas y de la disponibilidad de nieve en los sectores cordilleranos. En este contexto, se recomienda reforzar el monitoreo de los sectores previament",
-   "region": "Atacama",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-31T21:39:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -302,20 +360,6 @@
    "regiones_extra": []
   },
   {
-   "id": "fc5cd16344dc",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Se declara Alerta Amarilla para la Región del Maule por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región del Maule: Alertamiento Pronóstico Inicio Fin Enlace Alerta AA217-1 Evento de altas temperaturas extremas en cordillera de la costa, valle y precordillera de la región. 30-12 01-01 Abrir Aquí En consideración a estos antecedentes, la Dirección Regional del SENAPRED Maule declara Alerta Amarilla Regional por calor intenso, vigente a contar de hoy y hasta que las condiciones del evento así lo ameriten. A partir de la declaración de",
-   "region": "Maule",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-29T13:39:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
    "id": "9066fe94bd43",
    "nivel": "AMARILLA",
    "tipo": "corte de suministro - agua",
@@ -368,20 +412,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-28T18:19:10.1010-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso-2026-12-28-18-23-09",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "0e7aa6e2508c",
-   "nivel": "AMARILLA",
-   "tipo": "evento meteorológico",
-   "titulo": "Monitoreo Alerta Amarilla para las provincias de San Felipe y Los Andes y las comunas de Petorca y Cabildo por calor intenso",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), se encuentra vigente el siguiente alertamiento meteorológico para la Región de Valparaíso: Alertamiento Pronóstico Inicio Fin Enlace Alertas AA217 Evento de altas temperaturas extremas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. 30-12 31-12 Abrir Aquí Aviso A715-6 Altas temperaturas en zonas de litoral, cordillera de la costa, precordillera y valles precordilleranos de la región. 27-12 31-12 Abrir Aquí En consideración a estos antecedentes, la Direcc",
-   "region": "Valparaíso",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-28T14:44:00.000-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -530,7 +560,7 @@
    "descripcion": "La Corporación Nacional Forestal (CONAF), mediante su Declaración de Alerta Técnica N.º 5/2027, señala que las condiciones presentes en la Región de Valparaíso determinan la existencia de zonas con alta probabilidad de generación y propagación de incendios forestales. Asimismo, para la presente jornada se proyectan condiciones de Botón Rojo de entre 1 y 3 horas en sectores de la Cordillera de la Costa, abarcando una superficie de 18.146 hectáreas, con temperaturas de hasta 35 °C, humedad relativa de entre 10 y 20 % y vientos de entre 15 y 30 km/h. Complementariamente, la Dirección Meteorológic",
    "region": "Valparaíso",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-26T13:54:19.1919-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-exceptuando-la-provincia-de-isla-de-pascua-y-comuna-de-juan-fernandez-por-amenaza-de-incendios-forestales-2026-12-26-13-56-21",
    "origen": "senapred_web",
@@ -544,7 +574,7 @@
    "descripcion": "En relación con los avisos meteorológicos A721/2026 y A715-1/2026, emitidos por la Dirección Meteorológica de Chile , que advierten sobre condiciones de viento de intensidad normal a moderada en zona costera y temperaturas elevadas en la Región de O’Higgins, y considerando los antecedentes técnicos proporcionados por CONAF, se identifican condiciones favorables para la rápida propagación lineal de eventuales incendios forestales. En este contexto, las condiciones de la vegetación presentan una humedad del combustible fino muerto de entre un 2 % y un 4 %, junto con una probabilidad de ignición",
    "region": "Libertador General Bernardo O'Higgins",
    "comunas": [],
-   "estado": "VIGENTE",
+   "estado": "EXPIRADA",
    "ts": "2026-12-26T11:03:46.4646-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-amenaza-de-incendios-forestales-2026-12-26-11-05-54",
    "origen": "senapred_web",

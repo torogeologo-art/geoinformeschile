@@ -1,24 +1,24 @@
 {
- "generado": "2027-01-02T10:06:34+00:00",
+ "generado": "2027-01-02T16:56:10+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "23-12-2026",
   "hasta": "02-01-2027"
  },
  "totales": {
-  "alertas": 101,
+  "alertas": 102,
   "sae": 3,
   "comunas": 2,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 61,
-   "ROJA": 16,
-   "AMARILLA": 24
+   "ATP": 60,
+   "AMARILLA": 26,
+   "ROJA": 16
   },
   "por_tipo": [
    [
     "tormentas eléctricas",
-    33
+    32
    ],
    [
     "evento meteorológico",
@@ -26,18 +26,18 @@
    ],
    [
     "viento",
-    14
+    15
    ],
    [
     "incendio forestal",
     13
    ],
    [
-    "remoción en masa",
-    5
+    "crecida de río",
+    7
    ],
    [
-    "crecida de río",
+    "remoción en masa",
     5
    ],
    [
@@ -62,13 +62,13 @@
     "region_link": "tarapaca"
    },
    {
-    "lugar": "Región de Los Lagos",
-    "region": "Los Lagos",
+    "lugar": "Región de La Araucanía",
+    "region": "La Araucanía",
     "nivel": "ATP",
     "sae": false,
     "ts": "23-12",
     "comuna_link": "",
-    "region_link": "los lagos"
+    "region_link": "la araucania"
    },
    {
     "lugar": "Región de Arica y Parinacota",
@@ -80,13 +80,13 @@
     "region_link": "arica y parinacota"
    },
    {
-    "lugar": "Región de La Araucanía",
-    "region": "La Araucanía",
+    "lugar": "Región de Los Lagos",
+    "region": "Los Lagos",
     "nivel": "ATP",
     "sae": false,
-    "ts": "23-12",
+    "ts": "24-12",
     "comuna_link": "",
-    "region_link": "la araucania"
+    "region_link": "los lagos"
    },
    {
     "lugar": "Región de Magallanes y de la Antártica Chilena",
@@ -163,15 +163,6 @@
   ],
   "evento meteorológico": [
    {
-    "lugar": "Región de Antofagasta",
-    "region": "Antofagasta",
-    "nivel": "ROJA",
-    "sae": true,
-    "ts": "23-12",
-    "comuna_link": "",
-    "region_link": "antofagasta"
-   },
-   {
     "lugar": "Región de Atacama",
     "region": "Atacama",
     "nivel": "ROJA",
@@ -179,6 +170,15 @@
     "ts": "24-12",
     "comuna_link": "",
     "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Antofagasta",
+    "region": "Antofagasta",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "antofagasta"
    },
    {
     "lugar": "Región de Tarapacá",
@@ -233,15 +233,6 @@
     "ts": "29-12",
     "comuna_link": "",
     "region_link": "maule"
-   },
-   {
-    "lugar": "Región de Magallanes y de la Antártica Chilena",
-    "region": "Magallanes y de la Antártica Chilena",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "23-12",
-    "comuna_link": "",
-    "region_link": "magallanes y de la antartica chilena"
    },
    {
     "lugar": "Región de Los Lagos",
@@ -365,35 +356,6 @@
     "region_link": "nuble"
    }
   ],
-  "remoción en masa": [
-   {
-    "lugar": "Región de Antofagasta",
-    "region": "Antofagasta",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "24-12",
-    "comuna_link": "",
-    "region_link": "antofagasta"
-   },
-   {
-    "lugar": "Región de Tarapacá",
-    "region": "Tarapacá",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "25-12",
-    "comuna_link": "",
-    "region_link": "tarapaca"
-   },
-   {
-    "lugar": "Región de Arica y Parinacota",
-    "region": "Arica y Parinacota",
-    "nivel": "ATP",
-    "sae": false,
-    "ts": "01-01",
-    "comuna_link": "",
-    "region_link": "arica y parinacota"
-   }
-  ],
   "crecida de río": [
    {
     "lugar": "Región de Atacama",
@@ -421,6 +383,44 @@
     "ts": "30-12",
     "comuna_link": "",
     "region_link": "coquimbo"
+   },
+   {
+    "lugar": "Región de Valparaíso",
+    "region": "Valparaíso",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "02-01",
+    "comuna_link": "",
+    "region_link": "valparaiso"
+   }
+  ],
+  "remoción en masa": [
+   {
+    "lugar": "Región de Antofagasta",
+    "region": "Antofagasta",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "24-12",
+    "comuna_link": "",
+    "region_link": "antofagasta"
+   },
+   {
+    "lugar": "Región de Tarapacá",
+    "region": "Tarapacá",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "25-12",
+    "comuna_link": "",
+    "region_link": "tarapaca"
+   },
+   {
+    "lugar": "Región de Arica y Parinacota",
+    "region": "Arica y Parinacota",
+    "nivel": "ATP",
+    "sae": false,
+    "ts": "01-01",
+    "comuna_link": "",
+    "region_link": "arica y parinacota"
    }
   ],
   "desborde": [
@@ -457,7 +457,7 @@
  },
  "vigentes": {
   "ROJA": 3,
-  "AMARILLA": 4,
+  "AMARILLA": 2,
   "ATP": 14,
   "regiones_roja": [
    "Atacama",
@@ -467,9 +467,9 @@
  "serie": [
   {
    "fecha": "2026-12-23",
-   "ROJA": 1,
+   "ROJA": 0,
    "AMARILLA": 1,
-   "ATP": 6,
+   "ATP": 3,
    "sae": 0
   },
   {
@@ -537,9 +537,9 @@
   },
   {
    "fecha": "2027-01-02",
-   "ROJA": 0,
-   "AMARILLA": 1,
-   "ATP": 0,
+   "ROJA": 1,
+   "AMARILLA": 3,
+   "ATP": 2,
    "sae": 0
   }
  ],
@@ -677,6 +677,39 @@
    ]
   },
   {
+   "lugar": "Región de Valparaíso",
+   "region": "Valparaíso",
+   "sae": true,
+   "max": "ROJA",
+   "pasos": [
+    {
+     "nivel": "ATP",
+     "ts": "26-12 13:54",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "27-12 15:22",
+     "estado": "VIGENTE"
+    },
+    {
+     "nivel": "ROJA",
+     "ts": "30-12 16:57",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "AMARILLA",
+     "ts": "02-01 08:50",
+     "estado": "CANCELADA"
+    },
+    {
+     "nivel": "ATP",
+     "ts": "02-01 09:30",
+     "estado": "VIGENTE"
+    }
+   ]
+  },
+  {
    "lugar": "Región de Coquimbo",
    "region": "Coquimbo",
    "sae": false,
@@ -701,29 +734,6 @@
      "nivel": "AMARILLA",
      "ts": "30-12 15:41",
      "estado": "VIGENTE"
-    }
-   ]
-  },
-  {
-   "lugar": "Región de Valparaíso",
-   "region": "Valparaíso",
-   "sae": true,
-   "max": "ROJA",
-   "pasos": [
-    {
-     "nivel": "ATP",
-     "ts": "26-12 13:54",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "AMARILLA",
-     "ts": "27-12 15:22",
-     "estado": "VIGENTE"
-    },
-    {
-     "nivel": "ROJA",
-     "ts": "30-12 16:57",
-     "estado": "CANCELADA"
     }
    ]
   },
@@ -768,7 +778,7 @@
    "pasos": [
     {
      "nivel": "ATP",
-     "ts": "23-12 13:15",
+     "ts": "24-12 08:54",
      "estado": "VIGENTE"
     },
     {
@@ -821,6 +831,51 @@
   }
  ],
  "cronologia": [
+  {
+   "ts": "02-01 13:00",
+   "nivel": "ATP",
+   "lugar": "Región de Magallanes y de la Antártica Chilena",
+   "tipo": "viento",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-ultima-esperanza-y-tierra-del-fuego-por-evento-meteorologico-2027-01-02-13-38-34"
+  },
+  {
+   "ts": "02-01 12:45",
+   "nivel": "ROJA",
+   "lugar": "Región de Atacama",
+   "tipo": "crecida de río",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26"
+  },
+  {
+   "ts": "02-01 11:18",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Maule",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30"
+  },
+  {
+   "ts": "02-01 09:30",
+   "nivel": "ATP",
+   "lugar": "Región de Valparaíso",
+   "tipo": "crecida de río",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2027-01-02-09-31-47"
+  },
+  {
+   "ts": "02-01 08:50",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Valparaíso",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54"
+  },
   {
    "ts": "02-01 00:29",
    "nivel": "AMARILLA",
@@ -901,51 +956,6 @@
    "sae": false,
    "estado": "CANCELADA",
    "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-ohiggins-por-calor-intenso-2026-12-28-14-04-13"
-  },
-  {
-   "ts": "31-12 21:39",
-   "nivel": "ROJA",
-   "lugar": "Región de Atacama",
-   "tipo": "desborde",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26"
-  },
-  {
-   "ts": "31-12 19:17",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Metropolitana de Santiago",
-   "tipo": "incendio forestal",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20"
-  },
-  {
-   "ts": "31-12 19:06",
-   "nivel": "ATP",
-   "lugar": "Región de Arica y Parinacota",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34"
-  },
-  {
-   "ts": "31-12 19:01",
-   "nivel": "ATP",
-   "lugar": "Región de Tarapacá",
-   "tipo": "tormentas eléctricas",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
-  },
-  {
-   "ts": "31-12 16:17",
-   "nivel": "ATP",
-   "lugar": "Región de Magallanes y de la Antártica Chilena",
-   "tipo": "viento",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
