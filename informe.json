@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T02:51:43+00:00",
+ "generado": "2027-01-02T10:06:34+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
   "desde": "23-12-2026",
@@ -11,9 +11,9 @@
   "comunas": 2,
   "regiones": 16,
   "por_nivel": {
-   "ATP": 62,
+   "ATP": 61,
    "ROJA": 16,
-   "AMARILLA": 23
+   "AMARILLA": 24
   },
   "por_tipo": [
    [
@@ -22,7 +22,7 @@
    ],
    [
     "evento meteorológico",
-    19
+    18
    ],
    [
     "viento",
@@ -239,7 +239,7 @@
     "region": "Magallanes y de la Antártica Chilena",
     "nivel": "ATP",
     "sae": false,
-    "ts": "22-12",
+    "ts": "23-12",
     "comuna_link": "",
     "region_link": "magallanes y de la antartica chilena"
    },
@@ -457,7 +457,7 @@
  },
  "vigentes": {
   "ROJA": 3,
-  "AMARILLA": 5,
+  "AMARILLA": 4,
   "ATP": 14,
   "regiones_roja": [
    "Atacama",
@@ -465,13 +465,6 @@
   ]
  },
  "serie": [
-  {
-   "fecha": "2026-12-22",
-   "ROJA": 0,
-   "AMARILLA": 0,
-   "ATP": 1,
-   "sae": 0
-  },
   {
    "fecha": "2026-12-23",
    "ROJA": 1,
@@ -540,6 +533,13 @@
    "ROJA": 0,
    "AMARILLA": 3,
    "ATP": 5,
+   "sae": 0
+  },
+  {
+   "fecha": "2027-01-02",
+   "ROJA": 0,
+   "AMARILLA": 1,
+   "ATP": 0,
    "sae": 0
   }
  ],
@@ -822,6 +822,15 @@
  ],
  "cronologia": [
   {
+   "ts": "02-01 00:29",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Ñuble",
+   "tipo": "evento meteorológico",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06"
+  },
+  {
    "ts": "01-01 20:37",
    "nivel": "AMARILLA",
    "lugar": "Región de Metropolitana de Santiago",
@@ -937,15 +946,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22"
-  },
-  {
-   "ts": "31-12 14:16",
-   "nivel": "ROJA",
-   "lugar": "Región de Metropolitana de Santiago",
-   "tipo": "incendio forestal",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."
