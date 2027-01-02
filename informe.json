@@ -1,19 +1,19 @@
 {
- "generado": "2027-01-01T22:17:48+00:00",
+ "generado": "2027-01-02T02:51:43+00:00",
  "evento": {
   "nombre": "Situación actual — ventana de los últimos 10 días",
-  "desde": "22-12-2026",
-  "hasta": "01-01-2027"
+  "desde": "23-12-2026",
+  "hasta": "02-01-2027"
  },
  "totales": {
-  "alertas": 99,
+  "alertas": 101,
   "sae": 3,
   "comunas": 2,
   "regiones": 16,
   "por_nivel": {
    "ATP": 62,
    "ROJA": 16,
-   "AMARILLA": 21
+   "AMARILLA": 23
   },
   "por_tipo": [
    [
@@ -30,10 +30,14 @@
    ],
    [
     "incendio forestal",
-    12
+    13
    ],
    [
     "remoción en masa",
+    5
+   ],
+   [
+    "crecida de río",
     5
    ],
    [
@@ -42,10 +46,6 @@
    ],
    [
     "corte de suministro - agua",
-    4
-   ],
-   [
-    "crecida de río",
     4
    ]
   ]
@@ -394,6 +394,35 @@
     "region_link": "arica y parinacota"
    }
   ],
+  "crecida de río": [
+   {
+    "lugar": "Región de Atacama",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": false,
+    "ts": "29-12",
+    "comuna_link": "",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Alto del Carmen",
+    "region": "Atacama",
+    "nivel": "ROJA",
+    "sae": true,
+    "ts": "30-12",
+    "comuna_link": "alto del carmen",
+    "region_link": "atacama"
+   },
+   {
+    "lugar": "Región de Coquimbo",
+    "region": "Coquimbo",
+    "nivel": "AMARILLA",
+    "sae": false,
+    "ts": "30-12",
+    "comuna_link": "",
+    "region_link": "coquimbo"
+   }
+  ],
   "desborde": [
    {
     "lugar": "Región de Coquimbo",
@@ -424,40 +453,11 @@
     "comuna_link": "",
     "region_link": "los lagos"
    }
-  ],
-  "crecida de río": [
-   {
-    "lugar": "Región de Atacama",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": false,
-    "ts": "29-12",
-    "comuna_link": "",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Alto del Carmen",
-    "region": "Atacama",
-    "nivel": "ROJA",
-    "sae": true,
-    "ts": "30-12",
-    "comuna_link": "alto del carmen",
-    "region_link": "atacama"
-   },
-   {
-    "lugar": "Región de Coquimbo",
-    "region": "Coquimbo",
-    "nivel": "AMARILLA",
-    "sae": false,
-    "ts": "30-12",
-    "comuna_link": "",
-    "region_link": "coquimbo"
-   }
   ]
  },
  "vigentes": {
   "ROJA": 3,
-  "AMARILLA": 6,
+  "AMARILLA": 5,
   "ATP": 14,
   "regiones_roja": [
    "Atacama",
@@ -538,7 +538,7 @@
   {
    "fecha": "2027-01-01",
    "ROJA": 0,
-   "AMARILLA": 1,
+   "AMARILLA": 3,
    "ATP": 5,
    "sae": 0
   }
@@ -822,6 +822,24 @@
  ],
  "cronologia": [
   {
+   "ts": "01-01 20:37",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Metropolitana de Santiago",
+   "tipo": "incendio forestal",
+   "sae": false,
+   "estado": "CANCELADA",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20"
+  },
+  {
+   "ts": "01-01 19:34",
+   "nivel": "AMARILLA",
+   "lugar": "Región de Coquimbo",
+   "tipo": "crecida de río",
+   "sae": false,
+   "estado": "VIGENTE",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13"
+  },
+  {
    "ts": "01-01 18:03",
    "nivel": "ATP",
    "lugar": "Región de Los Lagos",
@@ -928,24 +946,6 @@
    "sae": false,
    "estado": "VIGENTE",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20"
-  },
-  {
-   "ts": "30-12 18:43",
-   "nivel": "ROJA",
-   "lugar": "Región de Metropolitana de Santiago",
-   "tipo": "incendio forestal",
-   "sae": false,
-   "estado": "VIGENTE",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20"
-  },
-  {
-   "ts": "30-12 17:04",
-   "nivel": "AMARILLA",
-   "lugar": "Región de Los Lagos",
-   "tipo": "corte de suministro - agua",
-   "sae": false,
-   "estado": "CANCELADA",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07"
   }
  ],
  "nota": "Informe generado automáticamente por GeoInformesChile a partir de los registros públicos de SENAPRED. Documento referencial, no oficial."

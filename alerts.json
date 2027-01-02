@@ -1,13 +1,27 @@
 {
- "generado": "2027-01-01T23:29:00+00:00",
+ "generado": "2027-01-02T02:51:37+00:00",
  "fuente_oficial": "SENAPRED (senapred.cl) — sitio independiente, no oficial",
  "fuentes": {
   "web": "ok",
   "arcgis": "sin_configurar",
   "telegram": "ok"
  },
- "total_vigentes": 23,
+ "total_vigentes": 22,
  "alertas": [
+  {
+   "id": "a4e6b7992000",
+   "nivel": "AMARILLA",
+   "tipo": "incendio forestal",
+   "titulo": "Se cancela Alerta Amarilla para la comuna de Lampa por incendio forestal",
+   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 600 hectáreas Observaciones Según lo informado por CONAF, el incendio forestal ya no presenta ningún riesgo inminente a estructuras o centros poblados, tras evaluación en terreno. En consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Amarilla para la Comuna de Lamp",
+   "region": "Metropolitana de Santiago",
+   "comunas": [],
+   "estado": "CANCELADA",
+   "ts": "2027-01-01T20:37:00.000-03:00",
+   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
+   "origen": "senapred_web",
+   "regiones_extra": []
+  },
   {
    "id": "6558b0ac0a66",
    "nivel": "AMARILLA",
@@ -121,20 +135,6 @@
    "estado": "VIGENTE",
    "ts": "2026-12-31T21:39:00.000-03:00",
    "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "baae62baf8ba",
-   "nivel": "AMARILLA",
-   "tipo": "incendio forestal",
-   "titulo": "Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
-   "descripcion": "De acuerdo con la información&nbsp;técnica proporcionada por CONAF y el SINAPRED&nbsp; respecto al incendio forestal en la&nbsp; comuna de Lampa, se informa el siguiente detalle: Nombre del incendio Lamparaiso Estado En combate Superficie 360 hectáreas Observaciones CONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica. Recursos Cuerpo de Bomberos de Colina-Lampa y Tiltil 6 brigadas, 3 técnicos, 4 helicópteros, 2 aviones cisterna, 1 avión de coordinación, 2 camiones cisterna y 1 unidad de prevención CONAF En consideración a este antecedente y",
-   "region": "Metropolitana de Santiago",
-   "comunas": [],
-   "estado": "VIGENTE",
-   "ts": "2026-12-31T19:17:26.2626-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
    "origen": "senapred_web",
    "regiones_extra": []
   },
@@ -1512,36 +1512,6 @@
    "origen": "senapred_web",
    "regiones_extra": [
     "de la Antártica Chilena"
-   ]
-  },
-  {
-   "id": "eb4ec038b54b",
-   "nivel": "ATP",
-   "tipo": "incendio forestal",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Región de Ñuble por amenaza de incendios forestales",
-   "descripcion": "La Dirección Regional de SENAPRED cancela Alerta Temprana Preventiva regional por amenaza de incendios forestales, con base a la información técnica proporcionada por CONAF, que señala lo siguiente: Término de las variables de riesgo que dieron origen a su declaración.",
-   "region": "Ñuble",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-12-02T21:57:13.1313-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-02-00-18-20",
-   "origen": "senapred_web",
-   "regiones_extra": []
-  },
-  {
-   "id": "2c57df4c1097",
-   "nivel": "ATP",
-   "tipo": "tormentas eléctricas",
-   "titulo": "Se cancela Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por tormentas eléctricas",
-   "descripcion": "De acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), fue cancelado el siguiente alertamiento meteorológico para la Región de Arica y Parinacota, debido al debilitamiento de las condiciones meteorológicas que lo originaron: Alertamiento Pronóstico Aviso A654 Probables tormentas eléctricas en cordillera de la región, preferentemente durante la tarde-noche, con precipitaciones aisladas. En consideración a estos antecedentes, la Dirección Regional del SENAPRED de Arica y Parinacota cancela la Alerta Temprana Preventiva por tormentas eléctricas para la Provinci",
-   "region": "Arica y Parinacota",
-   "comunas": [],
-   "estado": "CANCELADA",
-   "ts": "2026-12-02T19:56:54.5454-03:00",
-   "url": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-01-13-34-49",
-   "origen": "senapred_web",
-   "regiones_extra": [
-    "Parinacota"
    ]
   },
   {

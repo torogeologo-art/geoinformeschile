@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T23:29:02+00:00",
- "desde": "2026-12-30T23:29:00Z",
+ "generado": "2027-01-02T02:51:43+00:00",
+ "desde": "2026-12-31T02:51:41Z",
  "nota": "Videos no verificados, hallados por búsqueda pública. No es material oficial.",
  "zonas": {
   "atacama": {
@@ -9,13 +9,13 @@
    "alerta": "ROJA",
    "videos": [
     {
-     "id": "Tt28RHZuuWY",
-     "url": "https://www.youtube.com/watch?v=Tt28RHZuuWY",
-     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 4.7 Costa Rica • México, Colombia y Chile | Sismógrafo",
-     "canal": "Sismosfera 3D • Terremotos en Vivo",
-     "publicado": "2027-01-01T11:39:08Z",
+     "id": "ZcecICOR8VA",
+     "url": "https://www.youtube.com/watch?v=ZcecICOR8VA",
+     "titulo": "¿Por qué CHILE es el país más imposible del mundo? | Documental Completo en Vivo",
+     "canal": "Limitless Planet Español",
+     "publicado": "2027-01-02T02:35:52Z",
      "live": true,
-     "score": 4.01,
+     "score": 4.98,
      "verificado": false,
      "embeddable": true
     }
@@ -33,7 +33,18 @@
      "canal": "QUINTA COQUIMBO",
      "publicado": "2027-01-01T03:12:29Z",
      "live": true,
-     "score": 6.31,
+     "score": 6.03,
+     "verificado": false,
+     "embeddable": true
+    },
+    {
+     "id": "PqLNF4fdYpk",
+     "url": "https://www.youtube.com/watch?v=PqLNF4fdYpk",
+     "titulo": "🔴 TEMBLOR DE HOY EN VIVO: Sismo M 4.7 Costa Rica • México, Colombia y Chile | Sismógrafo",
+     "canal": "Sismosfera 3D • Terremotos en Vivo",
+     "publicado": "2027-01-01T23:31:37Z",
+     "live": true,
+     "score": 4.72,
      "verificado": false,
      "embeddable": true
     },
@@ -44,7 +55,7 @@
      "canal": "La Serena Drone",
      "publicado": "2027-01-01T21:36:43Z",
      "live": true,
-     "score": -2.16,
+     "score": -2.44,
      "verificado": false,
      "embeddable": true
     }
